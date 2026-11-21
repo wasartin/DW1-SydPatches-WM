@@ -294,11 +294,3 @@
   jal renderTMDModel
 
 .close
-
-.open "work/DIGIMON/ENDI_REL.BIN",0x80060000
-.psx
-
-.org 0x80060cd0
-  jal renderFXParticle
-
-.close

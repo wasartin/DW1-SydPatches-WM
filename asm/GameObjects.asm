@@ -409,23 +409,6 @@
 .close
 
 
-.open "work/DIGIMON/ENDI_REL.BIN",0x80060000
-.psx
-
-.org 0x80060548
-  jal addObject
-.org 0x80060d6c
-  jal addObject
-
-
-.org 0x800604e8
-  jal removeObject
-.org 0x80060a18
-  j removeObject
-
-.close
-
-
 .open "work/DIGIMON/EVL_REL.BIN",0x80060000
 .psx
 

@@ -554,19 +554,6 @@
 
 .close
 
-.open "work/DIGIMON/ENDI_REL.BIN",0x80060000
-.psx
-
-.org 0x800601ac
-  jal getEntityModelComponent
-
-.org 0x80060800
-  jal calculateBoneMatrix
-.org 0x80060858
-  jal calculateBoneMatrix
-
-.close
-
 .open "work/DIGIMON/FISH_REL.BIN",0x80070000
 .psx
 

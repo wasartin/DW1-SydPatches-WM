@@ -45,6 +45,8 @@ extern "C"
         BUTTERFLY            = 2062,
         STUN_EFFECT          = 2063,
         STUN_SUB_FX          = 2064,
+        ENDING               = 2066,
+        ENDING_SPARKLES      = 2067,
         HEALING_PARTICLES    = 2071,
         BTL_ITEM_PARTICLES   = 2072,
         MAP                  = 4000,

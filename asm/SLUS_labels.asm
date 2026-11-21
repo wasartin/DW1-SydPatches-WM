@@ -503,7 +503,8 @@
 .definelabel EVL_initEvoSequence, 0x8006309c
 
 // ENDI_REL
-.definelabel ENDI_tickEnding, 0x80060d00
+.definelabel ENDI_FADED_CLUT_BUFFER, 0x80134c1c
+.definelabel ENDI_BASE_CLUT_BUFFER, 0x80134c20
 
 // MURD_REL
 .definelabel MURD_tick, 0x8007d628

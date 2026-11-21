@@ -881,16 +881,6 @@
 
 .close
 
-.open "work/DIGIMON/ENDI_REL.BIN",0x80060000
-.psx
-
-.org 0x800603fc
-  jal lerp
-.org 0x8006041c
-  jal lerp
-
-.close
-
 .open "work/DIGIMON/EVL_REL.BIN",0x80060000
 .psx
 

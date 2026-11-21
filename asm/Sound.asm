@@ -454,18 +454,6 @@
 
 .close
 
-.open "work/DIGIMON/ENDI_REL.BIN",0x80060000
-.psx
-
-.org 0x800604d4
-  jal stopSound
-.org 0x80060460
-  jal playSound
-.org 0x80060d80
-  jal playSound
-
-.close
-
 .open "work/DIGIMON/EVL_REL.BIN",0x80060000
 .psx
 
