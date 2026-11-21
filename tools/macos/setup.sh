@@ -41,7 +41,7 @@ fi
     cd "$CACHE/build/binutils"
     if [ ! -f Makefile ]; then
         "$CACHE/src/binutils-2.43/configure" --prefix="$PREFIX" --target=mips --program-prefix=mips- \
-            --disable-nls --with-gnu-as --with-gnu-ld --disable-werror
+            --disable-nls --with-gnu-as --with-gnu-ld --disable-werror --with-system-zlib
     fi
     make -j"$JOBS"
     make install
@@ -51,7 +51,7 @@ fi
     if [ ! -f Makefile ]; then
         "$CACHE/src/gcc-14.2.0/configure" --prefix="$PREFIX" --target=mips --program-prefix=mips- \
             --disable-nls --disable-shared --disable-multilib --disable-threads --without-headers \
-            --enable-languages=c,c++ --with-gnu-as --with-gnu-ld \
+            --enable-languages=c,c++ --with-gnu-as --with-gnu-ld --with-system-zlib \
             --with-gmp="$BREW_PREFIX" --with-mpfr="$BREW_PREFIX" --with-mpc="$BREW_PREFIX"
     fi
     make all-gcc -j"$JOBS"
