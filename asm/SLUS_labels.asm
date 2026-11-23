@@ -510,8 +510,6 @@
 .definelabel MURD_tick, 0x8007d628
 
 // EAB_REL
-.definelabel EaB_tick, 0x80061530
-.definelabel EAB_startBuildup, 0x8006148c
 
 .definelabel EAB_MODEL_BUFFER, 0x80058000
 

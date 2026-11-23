@@ -293,17 +293,6 @@
 
 .close
 
-.open "work/DIGIMON/EAB_REL.BIN",0x80060000
-.psx
-
-.org 0x800615b0
-  jal initializeFlashData
-
-.org 0x8006169c
-  jal EFE_createFlash
-
-.close
-
 .open "work/DIGIMON/DOOA_REL.BIN",0x80080000
 .psx
 

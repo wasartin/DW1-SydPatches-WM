@@ -581,18 +581,3 @@
   jal startAnimation
 
 .close
-
-.open "work/DIGIMON/EAB_REL.BIN",0x80060000
-.psx
-
-.org 0x800606fc
-  jal startAnimation
-.org 0x80060798
-  jal startAnimation
-.org 0x80060820
-  jal startAnimation
-
-.org 0x80061078
-  jal calculateBoneMatrix
-
-.close

@@ -53,3 +53,4 @@
 .include "asm/GameState.asm"
 .include "asm/VanillaTextbox.asm"
 .include "asm/Ending.asm"
+.include "asm/MachinedramonArrival.asm"

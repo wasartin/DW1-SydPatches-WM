@@ -435,38 +435,6 @@
 
 .close
 
-.open "work/DIGIMON/EAB_REL.BIN",0x80060000
-.psx
-
-.org 0x80060200
-  jal addObject
-.org 0x80060450
-  jal addObject
-.org 0x80060ee0
-  jal addObject
-.org 0x80061500
-  jal addObject
-.org 0x8006159c
-  jal addObject
-
-
-.org 0x80060260
-  jal removeObject
-.org 0x800604b0
-  jal removeObject
-.org 0x80060664
-  jal removeObject
-.org 0x800607e0
-  jal removeObject
-.org 0x80060c08
-  jal removeObject
-.org 0x8006115c
-  jal removeObject
-.org 0x800611c8
-  jal removeObject
-
-.close
-
 
 .open "work/DIGIMON/FISH_REL.BIN",0x80070000
 .psx

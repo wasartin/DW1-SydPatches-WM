@@ -479,24 +479,6 @@
 
 .close
 
-.open "work/DIGIMON/EAB_REL.BIN",0x80060000
-.psx
-
-.org 0x800607f4
-  jal playSound2
-.org 0x80061518
-  jal playSound2
-.org 0x800607e8
-  jal stopSound
-.org 0x80060ba8
-  jal stopSound
-.org 0x80060bb4
-  jal playSound
-.org 0x800616bc
-  jal playSound
-
-.close
-
 .open "work/DIGIMON/MURD_REL.BIN",0x8007C000
 .psx
 

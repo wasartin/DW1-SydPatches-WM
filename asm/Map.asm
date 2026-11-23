@@ -325,14 +325,3 @@
   jal handleTileUpdate
 
 .close
-
-
-.open "work/DIGIMON/EAB_REL.BIN",0x80060000
-.psx
-
-.org 0x800607a8
-  jal setMapLayerEnabled
-.org 0x80060b6c
-  jal setMapLayerEnabled
-
-.close
