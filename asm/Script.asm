@@ -175,21 +175,3 @@
   jal dailyPStatTrigger
 
 .close
-
-.open "work/DIGIMON/DGET_REL.BIN",0x80080800
-.psx
-
-.org 0x80080a6c
-  jal showMapHeadTextbox
-.org 0x80081bac
-  jal showMapHeadTextbox
-.org 0x80081bd8
-  jal showMapHeadTextbox
-
-.org 0x80081c18
-  jal showMapheadSelection
-
-.org 0x80080f54
-  jal showTextboxReady
-
-.close

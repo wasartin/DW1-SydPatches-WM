@@ -493,7 +493,8 @@
 .definelabel TRN2_setupMpTraining, 0x800896b4
 
 // DGET_REL
-.definelabel DGET_initTournamentSchedule, 0x80081a80
+.definelabel TOURNAMENT_CUP_NAMES, 0x8013013c
+.definelabel TOURNAMENT_SCHEDULE, 0x80130198
 
 // DOO2_REL
 .definelabel DOO2_tickEggInput, 0x80071934

@@ -364,19 +364,3 @@
   jal terminateString
 
 .close
-
-
-.open "work/DIGIMON/DGET_REL.BIN",0x80080800
-.psx
-
-.org 0x80081684
-  jal renderHorizontalLine
-
-.org 0x80080b28
-  jal terminateString
-.org 0x80080d5c
-  jal terminateString
-.org 0x80080d6c
-  jal terminateString
-
-.close

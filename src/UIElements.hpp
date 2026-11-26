@@ -223,4 +223,5 @@ extern "C"
     void initializeUIBoxData();
     void renderUIBoxBorder(RECT* size, int32_t layer);
     void renderHorizontalLine(int32_t boxId, int32_t posX, int32_t posY, int32_t length);
+    void renderVerticalLine(int32_t boxId, int32_t posX, int32_t posY, int32_t length);
 }

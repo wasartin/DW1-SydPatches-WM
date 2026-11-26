@@ -385,32 +385,6 @@
 .close
 
 
-.open "work/DIGIMON/DGET_REL.BIN",0x80080800
-.psx
-
-.org 0x8008139c
-  jal playSound
-.org 0x80081418
-  jal playSound
-.org 0x8008142c
-  jal playSound
-.org 0x80081474
-  jal playSound
-.org 0x800814b8
-  jal playSound
-.org 0x80081500
-  jal playSound
-.org 0x80081544
-  jal playSound
-.org 0x800815a4
-  jal playSound
-.org 0x800815b4
-  jal playSound
-.org 0x8008198c
-  jal playSound
-
-.close
-
 
 .open "work/DIGIMON/DOOA_REL.BIN",0x80080000
 .psx
