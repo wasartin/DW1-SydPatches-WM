@@ -1,0 +1,145 @@
+# SCN/DG.SCN script 49
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x004a textbox]
+Welcome. I've never seen you
+before. Where are you from?
+
+[0x00c2 textbox]
+The city. Actually, I'm
+from another world.
+
+[0x0120 textbox]
+You understand my language?
+
+[0x015e textbox]
+Yes, I do.
+
+[0x017a textbox]
+Sometimes it's hard and
+I don't sell much here.
+
+[0x01e0 textbox]
+I see.
+
+[0x01f4 textbox]
+Many shoppers stopped coming.
+
+[0x0236 textbox]
+It must be the trouble
+on the island.
+
+[0x0288 textbox]
+Help me do something.
+
+[0x02ba textbox]
+What is it?
+
+[0x02d8 textbox]
+Can you work in my shop?
+
+[0x0310 textbox]
+Your shop?
+
+[0x032c textbox]
+Half day? The more you sell,
+the more I'll pay you.
+You know our language.
+
+[0x03c8 textbox]
+You might lose money.
+
+[0x03fa textbox]
+Don't worry. It'll be good
+for me. How about eight hours?
+
+[0x0474 choice]
+I'll try
+No thanks
+
+[0x05fa textbox]
+That's too bad. Come back
+when you have time.
+
+[0x065e textbox]
+You want to work?
+
+[0x06b2 textbox]
+Well, it's half way done.
+ 
+
+[0x0750 textbox]
+The way it's going, we won't
+make any money. Try harder.
+ 
+
+[0x07e2 textbox]
+The sales are good.
+We can make some money.
+
+[0x084a textbox]
+I haven't had this much
+business in a long time.
+Keep it up!
+
+[0x08d8 textbox]
+I think it's time.
+Thank you for your work.
+
+[0x0944 textbox]
+It could have been better,
+but it wasn't that bad.
+Don't give up.
+
+[0x09d4 textbox]
+I got five hund bits!
+
+[0x0a22 textbox]
+You can do better.
+I want you to work more.
+
+[0x0a86 textbox]
+I got fifteen hund bits!
+
+[0x0ace textbox]
+Your wisdom, character and
+guts are what we need to
+save this island.
+
+[0x0b60 textbox]
+What are you talking about?
+
+[0x0b9e textbox]
+I was testing you to see if
+you are capable of saving us.
+
+[0x0c18 textbox]
+It's important to be
+good in battle.
+
+[0x0c68 textbox]
+Besides power, courage and
+wisdom are also needed.
+
+[0x0cd4 textbox]
+Did we pass the test?
+
+[0x0d06 textbox]
+Yes, I'll help you
+as much as I can.
+
+[0x0d56 textbox]
+Will you come to the city?
+What will you do
+with the shop?
+
+[0x0dd2 textbox]
+I can open a shop later.
+This shop's duty is done.
+
+[0x0e42 textbox]
+Monochromon joins the city!
+
+[0x0e7e textbox]
+I got two thous bits!

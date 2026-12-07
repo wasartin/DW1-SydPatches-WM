@@ -1,0 +1,169 @@
+# SCN/DG.SCN script 54
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0056 textbox]
+Myotismon is gone.
+
+[0x009a textbox]
+Oh!
+
+[0x00b8 textbox]
+I found a key. Maybe it'll
+open some of those doors.
+
+[0x0128 textbox]
+I used the
+{color:6}Mansion Key{color:1}!
+
+[0x016e textbox]
+I gotta get rid of something.
+
+[0x01e2 textbox]
+I used the
+{color:6}Mansion Key{color:1}!
+
+[0x0246 textbox]
+It doesn't open.
+It's locked.
+
+[0x02d8 textbox]
+I used the
+{color:6}Mansion Key{color:1}!
+
+[0x033c textbox]
+It doesn't open.
+It's locked.
+
+[0x03b0 textbox]
+Yum, yum....
+
+[0x03d0 textbox]
+Well.
+
+[0x03e6 textbox]
+Listen to me.
+
+[0x0408 textbox]
+Yummy, yummy....
+
+[0x0430 textbox]
+My guys don't behave anymore.
+
+[0x0470 textbox]
+I don't think they can
+remember my orders.
+
+[0x04ca textbox]
+They don't understand now.
+They should be bringing
+me my meals, but....
+
+[0x0560 textbox]
+Yum, yum....
+
+[0x0580 textbox]
+While I was working,
+they didn't bring my meals,
+so I forgot to eat.
+
+[0x0614 textbox]
+You're too wrapped up in
+your work.
+
+[0x0662 textbox]
+I'm so embarrassed.
+
+[0x0690 textbox]
+I think there's trouble
+in the mansion.
+
+[0x06e6 textbox]
+Any problem on the island?
+Is everyone like my men?
+
+[0x0754 textbox]
+Yes, they're all
+losing their memory.
+
+[0x07a6 textbox]
+Do you think someone is
+planning this?
+
+[0x07fa textbox]
+Hmm?
+
+[0x080a textbox]
+What can I do?
+
+[0x082e textbox]
+We're building a city to
+unite the hearts of Digimon.
+
+[0x089e textbox]
+We're looking for friends.
+
+[0x08da textbox]
+What can I do? My men
+only have fighting skills.
+
+[0x0940 textbox]
+I can't leave them here.
+
+[0x0978 textbox]
+I see.
+
+[0x098c textbox]
+Let me think about it.
+I'm very sorry.
+
+[0x09e0 textbox]
+I'll come back again.
+Don't forget to eat.
+
+[0x0b9c textbox]
+Thanks for your help.
+I'll show you my research.
+
+[0x0c02 textbox]
+Sometimes, if MetalGreymon
+fades away, he'll {raw:0000}?reymon
+digivolve into SkullGreymon.
+
+[0x0cac textbox]
+Bakemon, Devimon and
+Phoenixmon also digivolve
+that way.
+
+[0x0d22 textbox]
+I don't know who they were
+at birth. The Digivolution
+Charts don't say.
+
+[0x0dc6 textbox]
+The matches have
+helped my men.
+
+[0x0e0a textbox]
+A match is a good
+break from my research.
+
+[0x0e64 textbox]
+What's the research about?
+
+[0x0eae textbox]
+An Arena has been
+made in the city!
+
+[0x0efc textbox]
+I wonder if my men
+could help?
+
+[0x0f40 textbox]
+Yes, they can be as
+forceful as they want.
+
+[0x0fa4 textbox]
+My men's condition is worse.
+It's time to leave
+the mansion.

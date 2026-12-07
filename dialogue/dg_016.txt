@@ -1,0 +1,55 @@
+# SCN/DG.SCN script 16
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0048 textbox]
+Gruun.
+
+[0x005a textbox]
+Gruun.ru.ru..
+
+[0x007e textbox]
+Something came back to life!
+
+[0x00ce textbox]
+ ? 
+
+[0x00dc textbox]
+I used to live in the city.
+You smell like the city.
+
+[0x0156 textbox]
+Wow!
+
+[0x0166 textbox]
+It's scary. I left the city
+and lost my memory.
+
+[0x01ca textbox]
+But thanks to you,
+I remember everything now.
+
+[0x022a textbox]
+I'm going back to the city,
+OK?
+
+[0x0274 textbox]
+Of course. I'm sure
+the city is now more lively
+than before.
+
+[0x02f8 textbox]
+Really? Alright!
+I'll try my best!
+
+[0x037c textbox]
+Betamon joins the city!
+
+[0x03c2 textbox]
+This is my territory!
+
+[0x0402 textbox]
+He he he. Alright!
+
+[0x043c textbox]
+Just watch!

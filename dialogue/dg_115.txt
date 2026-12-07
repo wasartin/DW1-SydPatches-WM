@@ -1,0 +1,173 @@
+# SCN/DG.SCN script 115
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x00c8 textbox]
+Welcome young man.
+
+[0x0108 textbox]
+You're Cherrymon, right?
+
+[0x0144 textbox]
+Who is it?
+
+[0x0164 textbox]
+What do you want with
+an old man like me?
+
+[0x01ca textbox]
+First, clear the fog.
+
+[0x0200 textbox]
+I can't see with the fog.
+Can you get rid of it?
+
+[0x026c textbox]
+So, that's it. I see.
+
+[0x02a6 textbox]
+... can't you do it?
+
+[0x02da textbox]
+First, listen to what I
+got to say. Now... 
+where should I begin?
+
+[0x0364 textbox]
+If you know about the
+emergency on the island,
+please tell me about it.
+
+[0x03fa textbox]
+I see, I see.
+The emergency.
+
+[0x043e textbox]
+This island began to change
+eighty years ago after the
+land changes happened.
+
+[0x04de textbox]
+The northeastern parts of
+the island suddenly
+appeared eighty years ago.
+
+[0x0574 textbox]
+Since then, Digimon
+started to move away.
+The species separated.
+
+[0x05fa textbox]
+And each species started
+to speak their own tongue.
+
+[0x066a textbox]
+They forgot the language
+they used in the city...
+
+[0x06d2 textbox]
+In the end, File City
+lost most of its
+population of Digimon.
+
+[0x0752 textbox]
+Then Digimon began to
+lose their memory!
+
+[0x07a8 textbox]
+The island's history, their
+past, their senses...
+getting worse day by day.
+
+[0x0844 textbox]
+But I have something
+important to tell you, but
+I can't remember it, either.
+
+[0x08e6 textbox]
+However, all will come
+together in the end. Someone
+compels it to be so!
+
+[0x097c textbox]
+In time, the Digimon will
+come to think of the
+emergency as normal.
+
+[0x0a08 textbox]
+The only thing that can stop
+this is you and the power of
+File City to unify Digimon!
+
+[0x0ab8 textbox]
+Gather Digimon in the city
+and create a miracle.
+It will definitely happen.
+
+[0x0b54 textbox]
+Well, I got all worked up.
+Phew, I've said it all.
+
+[0x0bd4 textbox]
+Now, let's get rid of the fog.
+
+[0x0c20 textbox]
+The reason for the forest fog
+was to be able to speak
+to you. Oh, one more thing...
+
+[0x0cd0 textbox]
+There are others
+in the forest who know
+about the past.
+
+[0x0d44 textbox]
+Go deep into the forest
+to find them, if you can.
+
+[0x0dbc textbox]
+Did you come here again
+to hear an old man talk?
+
+[0x0e24 choice]
+About the island...
+Please train {color:10}{partner}{color:1}
+Never mind
+
+[0x0e98 textbox]
+Here's what I have to say.
+
+[0x0eda textbox]
+Oh, Okay.
+
+[0x0efe textbox]
+{color:5}Training: The Teachings 
+of the Forest {color:1}
+
+[0x0f56 choice]
+Begin
+Explain
+Quit
+
+[0x0f8e choice]
+Normal
+Bonus Try
+Quit
+
+[0x0fcc textbox]
+Cherrymon will give you much
+knowledge. It'll greatly
+increase your wisdom.
+
+[0x1068 choice]
+Explain again
+Begin
+Quit
+
+[0x10c2 textbox]
+{color:7}Slot game {color:1}
+Use {color:6}{triangle} {color:1}
+to match three pictures.
+
+[0x1138 textbox]
+Ha ha ha.

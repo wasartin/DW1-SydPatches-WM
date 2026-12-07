@@ -1,0 +1,165 @@
+# SCN/DG.SCN script 145
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0054 textbox]
+Quit messing around!
+
+[0x0084 textbox]
+Alright. I don't think
+I'll do it again.
+
+[0x00e2 textbox]
+I think this is
+the last room.
+
+[0x0156 textbox]
+{color:7}??? {color:1}
+Which one?
+
+[0x0198 textbox]
+That voice...sounds like
+WaruMonzaemon!
+
+[0x01ec textbox]
+A big box or a small box.
+I can read your mind!
+
+[0x0250 choice]
+Big box
+Small box
+
+[0x0304 textbox]
+Huh? Aaahhhh!
+
+[0x04a2 textbox]
+Ha ha ha, you jerk!
+You missed!
+
+[0x052c textbox]
+Ohhhh, you found out!
+He he he. Nervous?
+
+[0x059a textbox]
+Darn, what's so funny?
+
+[0x05ce textbox]
+Wow, don't get excited.
+Why are you here today?
+Do you want to work for me?
+
+[0x0674 textbox]
+Give us back my friend
+you kidnapped!
+
+[0x06c6 textbox]
+Friend? What are you talking
+about. Do I look like I
+would do such a thing?
+
+[0x0768 textbox]
+Yeah!
+
+[0x077a textbox]
+Wow, you're correct again!
+Yes, I'm the one! I did it!
+
+[0x07ec textbox]
+But you know you can't
+have him back.
+Because I'm WaruMonzaemon.
+
+[0x0878 textbox]
+If that's what you think,
+I'll force you!
+
+[0x08d2 textbox]
+Are you kidding?
+You are going to defeat me?
+
+[0x0930 textbox]
+You know what?
+You'd better wake up and
+face reality!
+
+[0x09e0 textbox]
+Hey, give me back my
+friend you kidnapped.
+
+[0x0a4a textbox]
+Ugghhh....no way!
+I can't believe it,
+I'm losing....
+
+[0x0ae2 textbox]
+Come on!
+
+[0x0afa textbox]
+Well... I guess
+I don't have choice. Here.
+
+[0x0bd8 textbox]
+Huh? Wowww.... hey!
+
+[0x0d54 textbox]
+Hey, stop goofing off,
+that's enough!
+
+[0x0dae textbox]
+Hey, don't you get the joke?
+Here. This is the one.
+
+[0x0e2c textbox]
+What is this?
+This is a Gear.
+
+[0x0e6e textbox]
+Yeah, that's right.
+
+[0x0ea4 textbox]
+This is the friend???
+
+[0x0ed6 textbox]
+Well, I didn't take
+anything else. Really.
+
+[0x0f32 textbox]
+I guess I'll take
+this back for now.
+
+[0x0f94 textbox]
+You! Don't do anything bad
+any more, alright?!
+
+[0x0ff8 textbox]
+Alright. I don't think
+it will happen again.
+
+[0x105c textbox]
+Somehow I don't believe you,
+but I have so much stuff
+to take care of.
+
+[0x1104 textbox]
+Oh no, I have too many
+Items. I have to
+throw one away.
+
+[0x1182 textbox]
+I got a {color:6}Gear{color:1}!
+
+[0x11ba textbox]
+What? Who are you?
+
+[0x11e6 textbox]
+Who am I? Who are you?!
+
+[0x1292 textbox]
+I got a {color:4}Dimensional
+Key Chain{color:1}! I can hold
+up to twenty Items now.
+
+[0x1354 textbox]
+I got a {color:4}Dimensional
+Key Chain{color:1}! I can hold
+up to twenty Items now.

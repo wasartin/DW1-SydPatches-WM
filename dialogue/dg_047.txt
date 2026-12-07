@@ -1,0 +1,42 @@
+# SCN/DG.SCN script 47
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x001c textbox]
+Formation C!
+
+[0x00a4 textbox]
+Formation A!
+
+[0x012c textbox]
+Formation B!
+
+[0x01c6 textbox]
+Uggh!
+
+[0x01d8 textbox]
+...
+
+[0x01e6 textbox]
+Are you serious?!
+
+[0x0218 textbox]
+He's gone.
+Was that my imagination?
+
+[0x02a4 textbox]
+We dealt with him?!
+
+[0x02dc textbox]
+What?!
+
+[0x02f6 textbox]
+What?
+
+[0x0310 textbox]
+All of a sudden, I passed out.
+I'm sorry.
+
+[0x03b2 textbox]
+Is it the curse of Analogman?
+I don't care.

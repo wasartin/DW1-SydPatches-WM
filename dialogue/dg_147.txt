@@ -1,0 +1,49 @@
+# SCN/DG.SCN script 147
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x003c textbox]
+Where are you going?
+
+[0x007a textbox]
+Wait!
+
+[0x009a textbox]
+Dopeeee!
+
+[0x00c0 textbox]
+Gguhh Heyee Hee!
+
+[0x00f6 textbox]
+Who are you?
+
+[0x0114 textbox]
+I'm MetalMamemon, unbeaten
+in ninety nine battles!
+You will be one hundred!
+
+[0x01b0 textbox]
+I don't believe anyone like
+{color:6}{tamer}{color:1}would run away.
+
+[0x0214 choice]
+OK, let's fight
+Sorry, laters
+
+[0x0294 textbox]
+You're better than
+I thought.
+
+[0x02d4 textbox]
+You're a worthy rival!
+
+[0x0306 textbox]
+I'll beat you someday!
+
+[0x0372 textbox]
+MetalMamemon joins the city!
+
+[0x03c6 textbox]
+I knew you would chicken out.
+Well, let's meet when you
+get more guts.

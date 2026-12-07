@@ -1,0 +1,112 @@
+# SCN/DG.SCN script 15
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x006c textbox]
+Are you a Digimon?
+
+[0x00a6 textbox]
+Where you from Homie?!
+
+[0x00e8 textbox]
+Don't make fun of me!
+
+[0x0128 textbox]
+I'm gonna gobble you!
+
+[0x01a4 textbox]
+Oh no, if I don't do
+anything, it will dry up...
+
+[0x020a textbox]
+I hope it rains...
+
+[0x023e textbox]
+Wow, interesting.
+It's sprouting.
+
+[0x0294 textbox]
+It moved a little bit.
+Is this the mysterious plant
+everyone is talking about?
+
+[0x0340 textbox]
+It's wilting. If I don't
+do anything, it'll die.
+
+[0x03ac textbox]
+Gonna use some Items?
+
+[0x03de choice]
+Yes
+No
+
+[0x0410 textbox]
+I don't have anything now.
+
+[0x045c textbox]
+Nothing I have is useful.
+
+[0x04ae textbox]
+This won't work...
+
+[0x0800 textbox]
+He he he.
+
+[0x0818 textbox]
+Hey, I'm Vegiemon!
+
+[0x084c textbox]
+What! A plant Digimon?
+
+[0x0880 textbox]
+By the way, do you like
+veggies?
+
+[0x08d4 textbox]
+Why are you asking me
+about veggies? Well?
+
+[0x0932 choice]
+I like them
+I don't
+
+[0x09a8 textbox]
+Anyone who likes veggies
+must be a nice guy.
+
+[0x0a14 textbox]
+No, no!
+Veggies are good!
+
+[0x0a52 textbox]
+ ? ? ? 
+
+[0x0a68 textbox]
+Alright, I've decided.
+I'll come with you!
+
+[0x0acc textbox]
+What a persistent guy...
+Hey, wait!
+
+[0x0b1e textbox]
+Well, then I won't come!
+Bye!
+
+[0x0b60 textbox]
+Make up your mind!
+
+[0x0b8c textbox]
+What do you want me to do?
+
+[0x0bd0 textbox]
+Why don't you come to
+the city and help us!
+
+[0x0c36 textbox]
+Alright, sounds good.
+I've been here way too long.
+
+[0x0cea textbox]
+Vegiemon joins the city!

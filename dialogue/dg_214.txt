@@ -1,0 +1,419 @@
+# SCN/DG.SCN script 214
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0034 textbox]
+That was too bad.
+Try again next time.
+
+[0x0088 textbox]
+Participation Award :
+   {color:6}Giant Meat{color:1}!
+
+[0x00ec textbox]
+You got too much stuff.
+
+[0x0142 textbox]
+Victory Reward :
+   two thousand bits!
+Victory Prize :
+   {color:6}Double Floppy{color:1}!
+
+[0x01ee textbox]
+You got too much stuff.
+
+[0x0248 textbox]
+Victory Reward :
+   four thousand bits!
+Victory Prize :
+   {color:6}Three Sirloins{color:1}!
+
+[0x02f8 textbox]
+You got too much stuff.
+
+[0x0352 textbox]
+Victory Reward :
+   six thousand bits!
+Victory Prize :
+   {color:6}Restore Floppy{color:1}!
+
+[0x0400 textbox]
+You got too much stuff.
+
+[0x0470 textbox]
+{color:7}Tamer Level went up! {color:1}
+
+[0x04c4 textbox]
+Victory Reward :
+   eight thousand bits!
+Victory Prize :
+   {color:6}Flaming Mane {color:1}!
+
+[0x0574 textbox]
+You got too much stuff.
+
+[0x05e4 textbox]
+{color:7}Tamer Level went up! {color:1}
+
+[0x0640 textbox]
+Victory Reward :
+   ten thousand bits!
+Victory Prize :
+   {color:6}Metal Part{color:1}!
+
+[0x06e6 textbox]
+You got too much stuff.
+
+[0x0744 textbox]
+Victory Reward :
+   ten thousand bits!
+Victory Prize :
+   {color:6}Fatal Bone{color:1}!
+
+[0x07ea textbox]
+You got too much stuff.
+
+[0x0846 textbox]
+Victory Reward :
+   ten thousand bits!
+Victory Prize :
+   {color:6}Mega Hand{color:1}!
+
+[0x08ea textbox]
+You got too much stuff.
+
+[0x095e textbox]
+{color:7}Tamer Level went up! {color:1}
+
+[0x09b2 textbox]
+Victory Reward :
+   five thousand bits!
+Victory Prize :
+   {color:6}White Fang{color:1}!
+
+[0x0a5a textbox]
+You got too much stuff.
+
+[0x0ab4 textbox]
+Victory Reward :
+   five thousand bits!
+Victory Prize :
+   {color:6}Blue Crystal{color:1}!
+
+[0x0b60 textbox]
+You got too much stuff.
+
+[0x0bba textbox]
+Victory Reward :
+   five thousand bits!
+Victory Prize :
+   {color:6}Iron Hoof {color:1}!
+
+[0x0c62 textbox]
+You got too much stuff.
+
+[0x0cbc textbox]
+Victory Reward :
+   five thousand bits!
+Victory Prize :
+   {color:6}Monochrome Stone{color:1}!
+
+[0x0d70 textbox]
+You got too much stuff.
+
+[0x0dca textbox]
+Victory Reward :
+   five thousand bits!
+Victory Prize :
+   {color:6}Red Ruby{color:1}!
+
+[0x0e6e textbox]
+You got too much stuff.
+
+[0x0ec8 textbox]
+Victory Reward :
+   eight thousand bits!
+Victory Prize :
+   {color:6}Fireball{color:1}!
+
+[0x0f6e textbox]
+You got too much stuff.
+
+[0x0fc8 textbox]
+Victory Reward :
+   eight thousand bits!
+Victory Prize :
+   {color:6}Spike Club{color:1}!
+
+[0x1072 textbox]
+You got too much stuff.
+
+[0x10cc textbox]
+Victory Reward :
+   eight thousand bits!
+Victory Prize :
+   {color:6}Unihorn{color:1}!
+
+[0x1170 textbox]
+You got too much stuff.
+
+[0x11ca textbox]
+Victory Reward :
+   eight thousand bits!
+Victory Prize :
+   {color:6}North Star{color:1}!
+
+[0x1274 textbox]
+You got too much stuff.
+
+[0x12ce textbox]
+Victory Reward :
+   eight thousand bits!
+Victory Prize :
+   {color:6}Fertilizer{color:1}!
+
+[0x1378 textbox]
+You got too much stuff.
+
+[0x13d2 textbox]
+Victory Reward :
+   eight thousand bits!
+Victory Prize :
+   {color:6}Cyber Parts{color:1}!
+
+[0x147e textbox]
+You got too much stuff.
+
+[0x14d8 textbox]
+Victory Reward :
+   eight thousand bits!
+Victory Prize :
+   {color:6}Sunglasses{color:1}!
+
+[0x1582 textbox]
+You got too much stuff.
+
+[0x15dc textbox]
+Victory Reward :
+   five thousand bits!
+Victory Prize :
+   {color:6}Grew Claws{color:1}!
+
+[0x1684 textbox]
+You got too much stuff.
+
+[0x16de textbox]
+Victory Reward :
+   five thousand bits!
+Victory Prize :
+   {color:6}White Wing{color:1}!
+
+[0x1786 textbox]
+You got too much stuff.
+
+[0x17e0 textbox]
+Victory Reward :
+   five thousand bits!
+Victory Prize :
+   {color:6}Steel Drill{color:1}!
+
+[0x188a textbox]
+You got too much stuff.
+
+[0x18e4 textbox]
+Victory Reward :
+   five thousand bits!
+Victory Prize :
+   {color:6}Black Wing{color:1}!
+
+[0x198c textbox]
+You got too much stuff.
+
+[0x19e6 textbox]
+Second Place Reward :
+   five hund bits!
+Second Place Prize :
+   {color:6}Two Giant Meat{color:1}!
+
+[0x1aa2 textbox]
+You got too much stuff.
+
+[0x1af8 textbox]
+Second Place Reward :
+   one thousand bits!
+Second Place Prize :
+   {color:6}Sirloin{color:1}!
+
+[0x1bac textbox]
+You got too much stuff.
+
+[0x1c02 textbox]
+Second Place Reward :
+   two thousand bits!
+Second Place Prize :
+   {color:6}Large MP Floppy{color:1}!
+
+[0x1cc6 textbox]
+You got too much stuff.
+
+[0x1d1c textbox]
+Second Place Reward :
+   three thousand bits!
+Second Place Prize :
+   {color:6}Restore Floppy{color:1}!
+
+[0x1de2 textbox]
+You got too much stuff.
+
+[0x1e38 textbox]
+Second Place Reward :
+   four thousand bits!
+Second Place Prize :
+   {color:6}Super Restore Floppy{color:1}!
+
+[0x1f08 textbox]
+You got too much stuff.
+
+[0x1f5e textbox]
+Second Place Reward :
+   two thousand bits!
+Second Place Prize :
+   {color:6}Super Recovery Floppy{color:1}!
+
+[0x202e textbox]
+You got too much stuff.
+
+[0x2084 textbox]
+Second Place Reward :
+   two thousand bits!
+Second Place Prize :
+   {color:6}Super Recovery Floppy{color:1}!
+
+[0x2154 textbox]
+You got too much stuff.
+
+[0x21aa textbox]
+Second Place Reward :
+   two thousand bits!
+Second Place Prize :
+   {color:6}Super Recovery Floppy{color:1}!
+
+[0x227a textbox]
+You got too much stuff.
+
+[0x22d0 textbox]
+Second Place Reward :
+   two thousand bits!
+Second Place Prize :
+   {color:6}Super Recovery Floppy{color:1}!
+
+[0x23a0 textbox]
+You got too much stuff.
+
+[0x23f6 textbox]
+Second Place Reward :
+   two thousand bits!
+Second Place Prize :
+   {color:6}Super Recovery Floppy{color:1}!
+
+[0x24c6 textbox]
+You got too much stuff.
+
+[0x251c textbox]
+Second Place Reward :
+   three thousand bits!
+Second Place Prize :
+   {color:6}Omnipotent Floppy{color:1}!
+
+[0x25e8 textbox]
+You got too much stuff.
+
+[0x263e textbox]
+Second Place Reward :
+   three thousand bits!
+Second Place Prize :
+   {color:6}Omnipotent Floppy{color:1}!
+
+[0x270a textbox]
+You got too much stuff.
+
+[0x2760 textbox]
+Second Place Reward :
+   three thousand bits!
+Second Place Prize :
+   {color:6}Omnipotent Floppy{color:1}!
+
+[0x282c textbox]
+You got too much stuff.
+
+[0x2882 textbox]
+Second Place Reward :
+   three thousand bits!
+Second Place Prize :
+   {color:6}Omnipotent Floppy{color:1}!
+
+[0x294e textbox]
+You got too much stuff.
+
+[0x29a4 textbox]
+Second Place Reward :
+   three thousand bits!
+Second Place Prize :
+   {color:6}Omnipotent Floppy{color:1}!
+
+[0x2a70 textbox]
+You got too much stuff.
+
+[0x2ac6 textbox]
+Second Place Reward :
+   three thousand bits!
+Second Place Prize :
+   {color:6}Omnipotent Floppy{color:1}!
+
+[0x2b92 textbox]
+You got too much stuff.
+
+[0x2be8 textbox]
+Second Place Reward :
+   three thousand bits!
+Second Place Prize :
+   {color:6}Omnipotent Floppy {color:1}!
+
+[0x2cb6 textbox]
+You got too much stuff.
+
+[0x2d0c textbox]
+Second Place Reward :
+   two thousand bits!
+Second Place Prize :
+   {color:6}Omnipotent Disk{color:1}!
+
+[0x2dd0 textbox]
+You got too much stuff.
+
+[0x2e26 textbox]
+Second Place Reward :
+   two thousand bits!
+Second Place Prize :
+   {color:6}Omnipotent Disk{color:1}!
+
+[0x2eea textbox]
+You got too much stuff.
+
+[0x2f40 textbox]
+Second Place Reward :
+   two thousand bits!
+Second Place Prize :
+   {color:6}Omnipotent Disk{color:1}!
+
+[0x3004 textbox]
+You got too much stuff.
+
+[0x305a textbox]
+Second Place Reward :
+   two thousand bits!
+Second Place Prize :
+   {color:6}Omnipotent Disk{color:1}!
+
+[0x311e textbox]
+You got too much stuff.

@@ -1,0 +1,105 @@
+# SCN/DG.SCN script 220
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0022 textbox]
+{color:7}Poyomon {color:1}
+Poyomon. My name is Poyomon.
+
+[0x0084 textbox]
+{color:7}Poyomon {color:1}
+I'll talk about digivolution.
+Well... It's about the next
+stage after Champion Digimon.
+
+[0x014e textbox]
+{color:7}Poyomon {color:1}
+It's called Ultimate Digimon.
+But there is no guarantee a
+Champion always digivolves.
+
+[0x0214 textbox]
+{color:7}Poyomon {color:1}
+Conditions to digivolve are
+tough, but once at Ultimate,
+your life span gets longer.
+
+[0x02d8 textbox]
+{color:7}Poyomon {color:1}
+With Digivolution Items,
+life span doesn't increase.
+
+[0x0370 textbox]
+{color:7}Poyomon {color:1}
+I'll talk about digivolution.
+Well... It's about the 
+conditions to digivolve.
+
+[0x0428 textbox]
+{color:7}Poyomon {color:1}
+First, weight has to be close
+to next stage weight range.
+
+[0x04b6 textbox]
+{color:7}Poyomon {color:1}
+Next, higher parameters are
+better, but the effects of
+each are different.
+
+[0x0566 textbox]
+{color:7}Poyomon {color:1}
+Care mistakes. Depending on
+the kind of Digimon you want,
+sometimes mistakes are good.
+
+[0x062e textbox]
+{color:7}Poyomon {color:1}
+Oh yeah, there are other
+special conditions to
+become certain Digimon.
+
+[0x06d6 textbox]
+{color:7}Poyomon {color:1}
+Like, especially high
+Discipline, or many battles.
+
+[0x0756 textbox]
+{color:7}Poyomon {color:1}
+If you do this, even if the
+three basic conditions are not
+fully met, you can digivolve.
+
+[0x082a textbox]
+{color:7}Poyomon {color:1}
+Jiji told me that {color:10}{partner}{color:1}
+would be digivolving.
+
+[0x089c textbox]
+{color:7}Poyomon {color:1}
+It takes six hours from Baby
+to In-Training Digimon.
+
+[0x0920 textbox]
+{color:7}Poyomon {color:1}
+And it only takes one day to
+go to Rookie Digimon stage.
+
+[0x09ac textbox]
+{color:7}Poyomon {color:1}
+The next stage of Champion
+takes about three days.
+
+[0x0a2c textbox]
+{color:7}Poyomon {color:1}
+How long to next stage? I
+forgot, but it takes longer.
+
+[0x0ab4 textbox]
+{color:7}Poyomon {color:1}
+Weight, Parameters and Care
+Mistakes affect digivolution.
+
+[0x0b42 textbox]
+{color:7}Poyomon {color:1}
+I'm not sure on details, so
+I'll ask Jiji next time.

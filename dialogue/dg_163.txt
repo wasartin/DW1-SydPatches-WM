@@ -1,0 +1,244 @@
+# SCN/DG.SCN script 163
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x034c textbox]
+Bakke. Bah Kkea.
+
+[0x0374 textbox]
+I still don't understand him.
+
+[0x03dc textbox]
+I see. You're
+patrolling for us?!
+
+[0x0438 textbox]
+Look! It's my special
+bulletin board.
+
+[0x048a textbox]
+We need information for the
+city, so I decided to make a
+newspaper! What do you think?
+
+[0x053e textbox]
+You can count on me to
+collect information.
+
+[0x059e textbox]
+You're reading my paper.
+
+[0x05f0 textbox]
+Ah, it's cool and feels good.
+
+[0x0630 textbox]
+When you're comfortable
+it feels good.
+
+[0x069e textbox]
+What do you think of my shop?
+
+[0x06de textbox]
+I'm not good at sales, but
+there isn't anybody else
+to do it now.
+
+[0x0766 textbox]
+Bring many Digimon here, OK?
+
+[0x07c0 textbox]
+Well, what do you think?
+
+[0x07f8 textbox]
+{color:7}Coelamon {color:1}
+We have decided to help each
+other and sell all these items.
+
+[0x0912 textbox]
+Mmmm. I saw some delicious
+plants, so I decided to eat.
+
+[0x0986 textbox]
+I guess it became
+too breezy in the city.
+
+[0x09ee textbox]
+Oh, I happened to pick up a
+{color:6}Happy Mushroom {color:1}
+the other day.
+
+[0x0a6c textbox]
+I hear it's a rare kind.
+
+[0x0aa4 textbox]
+I also heard about a
+{color:6}Deluxe Mushroom{color:1}.
+It'll be nice to find.
+
+[0x0b3e textbox]
+{color:6}Blue Apple {color:1}
+from Native Forest
+tastes real good.
+
+[0x0bb0 textbox]
+{color:6}Orange Banana {color:1}
+from Tropical Jungle
+tastes real good.
+
+[0x0c2c textbox]
+{color:6}Big  Berry {color:1}
+from Mt. Panorama
+tastes real good.
+
+[0x0c98 textbox]
+{color:6}Sweet Nut {color:1}
+from Gear Savanna
+tastes real good.
+
+[0x0d02 textbox]
+{color:6}Super Veggy {color:1}
+from Overdell Cemetery
+tastes good.
+
+[0x0d70 textbox]
+{color:6}Red Berry {color:1}
+from Ancient Dino Tomb
+tastes good.
+
+[0x0dda textbox]
+{color:6}Prickly Pear Cactus {color:1}
+from Great Canyon
+tastes good.
+
+[0x0e4e textbox]
+{color:6}Digital Pine Cone {color:1}
+from Misty Trees
+tastes good.
+
+[0x0ff6 textbox]
+I got something to say.
+
+[0x102c choice]
+What is it?
+Laters!
+
+[0x106c textbox]
+Did you see the Eastern
+Bridge fixed?
+We worked so hard.
+
+[0x10f6 textbox]
+We're fixing Digital Bridge
+now. Please wait a while.
+
+[0x1166 textbox]
+I hear there's a rare Digimon
+at Coela Point in the south.
+
+[0x11e0 textbox]
+Rumor has it is that he shows
+up late afternoon everyday.
+
+[0x125c textbox]
+Say, did you know there's
+a broken bridge in
+the east part of the city?
+
+[0x12f0 textbox]
+We didn't think anyone
+would ever use it, so we
+didn't do anything about it.
+
+[0x138e textbox]
+We're thinking about
+fixing it on our own.
+
+[0x13e8 textbox]
+Until then, go check the
+west and south sections.
+Then come back and see me.
+
+[0x1496 textbox]
+Did you go to Geko Swamp?
+A mischievous
+Digimon may trick you.
+
+[0x151c textbox]
+Once a Digimon digivolves,
+remember, his Technique
+Sets will change.
+
+[0x15ae textbox]
+Well...
+
+[0x15d6 textbox]
+What do you think? I turned
+on the light. Bright enough?
+
+[0x164e textbox]
+Let's make our city
+clean and cheerful!
+
+[0x16a6 textbox]
+Does the light make
+a difference?
+
+[0x16f0 textbox]
+Well, it all depends on
+how you think.
+
+[0x1746 textbox]
+I'm the most powerful one.
+
+[0x1780 textbox]
+I don't consider myself
+a loser to you. If you come
+to the Arena, you'll see.
+
+[0x1824 textbox]
+Hey, {color:6}{tamer}{color:1}.
+I'm patrolling for shady
+looking guys in the city.
+
+[0x18a2 textbox]
+What is it? I'm not
+bothering you, am I?!
+
+[0x192a textbox]
+Welcome to my shop!
+I'll give you a great price
+{color:6}{tamer}{color:1}.
+
+[0x1998 textbox]
+I'm not good at sales,
+but neither is anyone else.
+
+[0x1a02 textbox]
+I'm in charge of sales now.
+I hope we can do business.
+
+[0x1a74 textbox]
+{color:6}{tamer}{color:1}, please bring
+as many Digimon back
+with you as you can.
+
+[0x1b10 textbox]
+What do you think
+of my shop?
+
+[0x1b50 textbox]
+I'm not good at sales,
+but no one else is,
+so I must do it.
+
+[0x1bcc textbox]
+Bring back lots
+of Digimon soon.
+
+[0x1c32 textbox]
+Well, what do you think?
+
+[0x1c6a textbox]
+{color:7}Coelamon {color:1}
+We decided to help each
+other and sell these items.

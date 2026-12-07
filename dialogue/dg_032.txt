@@ -1,0 +1,35 @@
+# SCN/DG.SCN script 32
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x007e textbox]
+Hey, it'll be open soon!
+
+[0x00e6 textbox]
+We've been waiting for this!
+The tunnel is open!
+
+[0x014e textbox]
+We don't have to go over the
+mountain anymore. Thanks.
+
+[0x01c2 textbox]
+Thanks. I couldn't have
+moved the big rock by myself.
+
+[0x0234 textbox]
+What should I do now?
+
+[0x026e textbox]
+You should come to the city.
+You'll find things to do!
+
+[0x02e6 textbox]
+I still have lots of energy.
+I gladly accept your offer.
+
+[0x0362 textbox]
+It'll be open soon!
+
+[0x03dc textbox]
+Drimogemon joins the city!

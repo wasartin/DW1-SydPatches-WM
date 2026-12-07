@@ -1,0 +1,30 @@
+# SCN/DG.SCN script 129
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x00c6 textbox]
+Hey, {color:6}{tamer}{color:1}!
+
+[0x00f4 textbox]
+Hey, {color:6}{tamer}{color:1}!
+
+[0x0122 textbox]
+Hey, {color:6}{tamer}{color:1}!
+
+[0x0154 textbox]
+Thanks for coming again.
+
+[0x0190 textbox]
+Hi, I'm Mojyamon!
+
+[0x0280 textbox]
+{color:6}{tamer}{color:1}, I'm so happy!
+You've done so much for us.
+
+[0x02e2 textbox]
+I've decided I'm going
+to the city. We'll work
+together, alright?
+
+[0x03a4 textbox]
+Mojyamon joins the city!

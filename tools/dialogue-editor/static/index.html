@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Digimon World Dialogue Editor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Digimon World <span>Dialogue Editor</span></div>
+    <div class="status" id="status"></div>
+    <button id="save" class="primary" disabled title="Save (⌘S / Ctrl+S)">Save</button>
+  </header>
+
+  <div class="layout">
+    <!-- left: every script, grouped by map -->
+    <nav class="sidebar" id="sidebar">
+      <div class="search">
+        <input id="search" type="search" placeholder="Search all dialogue…" autocomplete="off">
+        <label class="toggle"><input type="checkbox" id="editedOnly"> Edited only</label>
+      </div>
+      <div class="list" id="list"></div>
+    </nav>
+
+    <!-- middle: the lines of the open script -->
+    <main class="editor" id="editor">
+      <div class="empty">
+        <h2>Pick a map on the left</h2>
+        <p>Or search for a line you saw in the game.</p>
+      </div>
+    </main>
+
+    <!-- right: where the selected line is used -->
+    <aside class="context" id="context">
+      <div class="empty small">Click a line to see where it appears in the game.</div>
+    </aside>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

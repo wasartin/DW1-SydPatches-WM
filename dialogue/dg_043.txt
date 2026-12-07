@@ -1,0 +1,81 @@
+# SCN/DG.SCN script 43
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0060 textbox]
+Daa!
+
+[0x007e textbox]
+Haa!
+
+[0x009c textbox]
+Gghhee!
+
+[0x00c6 textbox]
+East: Elevator
+West: Danger, Cliff
+
+[0x0120 choice]
+Ogre mode : ON
+Ogre mode : OFF
+
+[0x0196 textbox]
+What?
+
+[0x01fa textbox]
+I felt the ground move.
+Was it my imagination?
+
+[0x02c8 textbox]
+What? No way!
+
+[0x0344 textbox]
+{color:6}{tamer}{color:1}Wow!!
+
+[0x0370 textbox]
+Beware of cave-ins!
+
+[0x03d6 textbox]
+I heard this road is where
+the bandits attack.
+
+[0x0438 textbox]
+Let's go, {color:10}{partner}{color:1}.
+
+[0x0480 textbox]
+You-hoo!
+
+[0x049c textbox]
+Ha ha!
+
+[0x04b0 textbox]
+Yaa-hoo!
+
+[0x050e textbox]
+Give up and leave your stuff!
+Or else!
+
+[0x0562 textbox]
+No, you give up!
+
+[0x058a textbox]
+What?! You...?
+
+[0x05ae textbox]
+It can't be.
+
+[0x05ce textbox]
+Boss, what'll we do?
+
+[0x0602 textbox]
+Don't worry, we're stronger
+and there's more of us.
+Go get'um!
+
+[0x06d2 textbox]
+I'll get even with
+you someday!
+
+[0x0724 textbox]
+Look at them go! They won't
+be back for a while.

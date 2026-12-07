@@ -1,0 +1,114 @@
+# SCN/DG.SCN script 132
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0028 textbox]
+Where are we?
+Is this a dream?
+
+[0x008c textbox]
+Wow! Who are you?
+Where is {color:10}{partner}{color:1}?
+
+[0x00e2 textbox]
+Calm down. My name is
+Frigimon. This is my house.
+I'm an Ice Snow Digimon.
+
+[0x017c textbox]
+You were out cold in the
+snow. I picked you up
+and took care of you.
+
+[0x0218 textbox]
+Oh, {color:10}{partner}{color:1}.
+I'm glad you're safe!
+
+[0x025c textbox]
+Hey, are you listening?
+If I didn't find you,
+you'd be dead by now!
+
+[0x02f6 textbox]
+Oh, sorry. Gee thanks.
+
+[0x033e textbox]
+Hey, {color:10}{partner}{color:1},
+I even hit my head when
+you suddenly fell down.
+
+[0x03be textbox]
+{digimon:103}can't stand cold.
+You are so reckless.
+It's all your fault.
+
+[0x0452 textbox]
+I didn't know.
+I'm sorry, {color:10}{partner}{color:1}.
+
+[0x049e textbox]
+Thanks, Frigimon. Can I ask
+you one more favor?
+
+[0x0504 textbox]
+What will you do if
+{digimon:103}falls down again?
+You'd better go home soon!
+
+[0x058e textbox]
+Alright, I got it.
+I'll digivolve {color:10}{partner}{color:1}
+into another Digimon.
+
+[0x062c textbox]
+Digivolve?
+
+[0x06c8 textbox]
+Hello again.
+
+[0x06e8 textbox]
+What happen to
+the other Digimon?
+
+[0x0732 textbox]
+Oh, it's the same one.
+
+[0x076a textbox]
+Huh? Is that right?
+I don't get it.
+
+[0x07bc textbox]
+I came here cuz I have
+a favor to ask. I want you
+to come to the city.
+
+[0x0850 textbox]
+What's there for me?
+Something interesting?
+
+[0x08b6 textbox]
+Well, you can open
+any shop you want.
+
+[0x0914 textbox]
+Wow, I always wanted to do
+that. Alright, I'll go!
+
+[0x0980 textbox]
+OK, that sounds good.
+Then let's go now.
+
+[0x09d8 textbox]
+A shop! Snow cones and
+ice cream. This is
+gonna be great!
+
+[0x0a94 textbox]
+Frigimon joins the city!
+
+[0x0ad6 textbox]
+That Digimon can't stand
+cold very well!
+
+[0x0b36 textbox]
+I'll be back!

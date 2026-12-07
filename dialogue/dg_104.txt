@@ -1,0 +1,171 @@
+# SCN/DG.SCN script 104
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0020 textbox]
+I want to beat Kabuterimon.
+What do I need to do to win?
+
+[0x0098 choice]
+Hmm. You gotta get stronger.
+Actually, there is a sure fire
+way.... well, hang in there.
+
+[0x015e textbox]
+I see. Alright, I'll train.
+
+[0x019e textbox]
+Really?! Then I'll train you!
+
+[0x01e8 textbox]
+Just come to the city.
+
+[0x0220 textbox]
+...
+
+[0x022c textbox]
+You're really nice.
+I'll go to the city.
+
+[0x02bc textbox]
+Kuwagamon went to the city!
+
+[0x0304 textbox]
+Man, you're not nice.
+I'm disappointed!
+
+[0x0368 textbox]
+Hey, you've been in these
+bug battle contests, right?
+
+[0x03d8 textbox]
+Well, I'll teach you
+something useful.
+
+[0x042a textbox]
+Do you know where Kunemon
+sleeps? In Native Forest?
+
+[0x0496 textbox]
+Kid Digimons sleep there.
+When they wake up, they
+become Kunemon.
+
+[0x051e textbox]
+But, sometimes they don't.
+It's a matter of luck.
+
+[0x05a8 textbox]
+Hey, you've been in these
+bug battle contests, right?
+
+[0x0618 textbox]
+Uh...The way you are now,
+you won't make it.
+
+[0x0676 textbox]
+Well, I'll teach you
+something useful.
+
+[0x06c8 textbox]
+Do you know where Kunemon
+sleeps? In Native Forest.
+
+[0x0734 textbox]
+Kid Digimons sleep there.
+When they wake up, they
+become Kunemon.
+
+[0x07bc textbox]
+But sometimes they don't.
+It's a matter of luck.
+
+[0x0826 textbox]
+Hey, do you want to enter the
+bug battle contest?
+
+[0x0890 textbox]
+What's that?
+
+[0x08b0 textbox]
+You gotta sign up by ten
+o'clock on the twenty second.
+
+[0x0924 textbox]
+Huh???
+
+[0x0938 textbox]
+You'll get the details
+the day of the contest.
+
+[0x099c textbox]
+I wonder what he's?
+talking about?
+
+[0x09ea textbox]
+We will train hard, but
+we must rest too.
+
+[0x0a42 textbox]
+Shall we rest for an hour?
+
+[0x0a7e choice]
+Let's rest
+No rest
+
+[0x0ae0 textbox]
+{color:5}Training :
+Hammer Machine {color:1}
+
+[0x0b1e choice]
+Start
+Explain
+Quit
+
+[0x0b56 choice]
+Normal
+Bonus Try
+Never mind
+
+[0x0ba0 textbox]
+Getting hit by the Hammer
+Machine makes you strong.
+Defensive Power goes up.
+
+[0x0c3e choice]
+Explain again
+Start
+Quit
+
+[0x0c98 textbox]
+{color:7}Slot Game {color:1}
+Use {color:6}{triangle} C?? 
+to match three pictures.
+
+[0x0d22 textbox]
+{color:5}Training: Treadmill {color:1}
+
+[0x0d54 choice]
+Start
+Explain
+Quit
+
+[0x0d8c choice]
+Normal
+Bonus Try
+Never mind
+
+[0x0dd6 textbox]
+Run the opposite
+way of the moving belt.
+Your Speed will go up.
+
+[0x0e5a choice]
+Explain again
+Start
+Quit
+
+[0x0eb4 textbox]
+{color:7}Slot Game {color:1}
+Use {color:6}{triangle} {color:1}
+to match three pictures.

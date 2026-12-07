@@ -1,0 +1,82 @@
+# SCN/DG.SCN script 40
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x00b8 textbox]
+Who are you? Go away!
+
+[0x00f2 textbox]
+Is this where you live?
+
+[0x012c textbox]
+I can't tell you!
+
+[0x0156 textbox]
+Are you a guard or something?
+
+[0x0198 textbox]
+Want to fight? I'll beat you!
+
+[0x01da choice]
+I guess I'll fight
+You can't bully me
+
+[0x025c textbox]
+Wow!
+
+[0x02c4 textbox]
+Oh no! Hey!
+
+[0x02e2 textbox]
+{color:7}???mon {color:1}
+Ha ha ha.
+
+[0x0310 textbox]
+Who is it?
+
+[0x032c textbox]
+{color:7}???mon {color:1}
+I have done nothing wrong.
+Don't come in my house
+without permission!
+
+[0x03d2 textbox]
+I guess I should leave now.
+
+[0x0418 textbox]
+Keep up your guard work!
+
+[0x0452 textbox]
+You are an Ogremon bandit!
+This is your hideout!
+
+[0x04ba textbox]
+What are you talking about?
+
+[0x0500 textbox]
+You were lucky last time!
+Give up!
+
+[0x0554 textbox]
+Wow!
+
+[0x05b4 textbox]
+You tricked me last time,
+but now I'll get you.
+
+[0x061a textbox]
+What are you talking about?
+
+[0x0660 textbox]
+You won't get away this time!
+
+[0x06ac textbox]
+Come on, let me in.
+
+[0x06da textbox]
+You want a piece of me?
+I'll knock you out!
+
+[0x0738 choice]
+Let's fight
+Don't bully me

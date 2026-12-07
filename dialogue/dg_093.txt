@@ -1,0 +1,68 @@
+# SCN/DG.SCN script 93
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0066 textbox]
+Wow, it looks alive!
+
+[0x0096 textbox]
+Actually, it starts to move
+when we move. Hold on!
+
+[0x0144 textbox]
+What is it, {color:10}{partner}{color:1}?
+Did you find anything?
+
+[0x01a0 textbox]
+Wow, that's great
+{color:10}{partner}{color:1}!
+
+[0x0202 textbox]
+Oh? About that statue...
+
+[0x024e textbox]
+Ah!
+
+[0x0272 textbox]
+Phew, well
+
+[0x028e textbox]
+You came back to life.
+Alright!
+
+[0x02d4 textbox]
+I'm Angemon, an angel to
+protect you. I've awakened
+to fulfill my duty.
+
+[0x036a textbox]
+What's he talking about...?
+
+[0x03a8 textbox]
+I know the truth of heaven.
+
+[0x03e4 textbox]
+I offer my soul to follow
+earthly instructions.
+
+[0x044a textbox]
+What's he talking about...?
+Are you coming to the city?
+
+[0x04c0 textbox]
+Thine mission is mine duty.
+I go.
+
+[0x050a textbox]
+I'm sorry, but can you
+speak in words I understand?
+
+[0x0578 textbox]
+I'll go to the city, so
+you must keep trying.
+
+[0x05da textbox]
+I see. Thanks!
+
+[0x0636 textbox]
+Angemon joins the city!

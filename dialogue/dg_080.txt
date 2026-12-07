@@ -1,0 +1,29 @@
+# SCN/DG.SCN script 80
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x002e textbox]
+I'm gonna get you.
+
+[0x0068 textbox]
+Did you come here to lose?
+
+[0x00b2 textbox]
+You're pretty shabby!
+
+[0x00f2 textbox]
+Hmmm, you really wanna lose?
+
+[0x0140 textbox]
+You're going down!
+
+[0x017a textbox]
+Get out of my way!
+
+[0x01ca textbox]
+This is a completely
+different time zone.
+
+[0x0226 textbox]
+We can't waste time.
+We must check for meteorites.

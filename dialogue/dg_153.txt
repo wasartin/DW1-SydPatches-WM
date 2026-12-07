@@ -1,0 +1,35 @@
+# SCN/DG.SCN script 153
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0010 textbox]
+I was waiting for you!
+
+[0x0044 textbox]
+Are you returning
+to your senses?
+
+[0x0092 textbox]
+I'm feeling
+a little bit funky.
+
+[0x00d8 textbox]
+Hey,
+this is serious, you know?
+
+[0x011e textbox]
+The factory's closed now, so
+I have lots of free time.
+I'll help you!
+
+[0x01b0 textbox]
+He regained his senses, but
+he still looks insane!
+? still looks insane!
+
+[0x024c textbox]
+Well, excuuuuuse meeee.
+See ya later!
+
+[0x02d6 textbox]
+Giromon joins the city!

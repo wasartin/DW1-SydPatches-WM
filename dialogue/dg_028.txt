@@ -1,0 +1,56 @@
+# SCN/DG.SCN script 28
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x002c textbox]
+I fixed the entrance sign.
+
+[0x0086 textbox]
+It's hot! Do something!
+
+[0x00c8 textbox]
+What's going on?
+
+[0x00f4 textbox]
+It's too hot!
+I can't take it anymore!
+
+[0x0178 textbox]
+I got weird
+because of the heat.
+
+[0x01c8 textbox]
+I know it's hot, but...
+be cool man!
+
+[0x0218 textbox]
+The more we dig, the hotter
+it gets. The tunnel
+is in a volcano.
+
+[0x02a0 textbox]
+I don't think it's the only
+reason. Maybe there's
+a fire nearby.
+
+[0x0330 textbox]
+Hmmm
+
+[0x0340 textbox]
+I don't got a choice.
+I must bear this heat
+and keep on digging.
+
+[0x03d0 textbox]
+We'll check out the cause.
+It'd be great if
+the tunnel goes thru.
+
+[0x045a textbox]
+You are a nice guy.
+I'll hurry and
+dig this tunnel!
+
+[0x050e textbox]
+Today, I'm in charge
+of cooking.

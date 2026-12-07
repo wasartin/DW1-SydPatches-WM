@@ -1,0 +1,131 @@
+# SCN/DG.SCN script 216
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0024 textbox]
+Hello, {color:6}{tamer}{color:1}.
+Surprise! I opened
+a clinic!
+
+[0x007a textbox]
+It's for treating sickness
+and injuries. It's not free,
+but it will be cheap.
+
+[0x0130 textbox]
+Your Digimon doesn't look
+well. You need to take
+care of his health.
+
+[0x01be textbox]
+I'll treat him now and
+give you a discount.
+Three hundred bits.
+
+[0x025e textbox]
+You don't have enough bits?
+Pay me what you can.
+
+[0x0304 textbox]
+Everything is OK now.
+Just be careful from now on.
+
+[0x038a textbox]
+Your Digimon looks fine.
+What do you need?
+
+[0x03e6 choice]
+Get rid of his Tiredness
+Sell me Medicine
+Nothing
+
+[0x046c textbox]
+{color:10}{partner}{color:1}'s Tiredness is very
+high, he needs to rest now.
+
+[0x04ec textbox]
+{color:10}{partner}{color:1} is tired.
+He should rest now.
+
+[0x0548 textbox]
+{color:10}{partner}{color:1} seems to be a
+bit tired. He shouldn't
+push himself.
+
+[0x05c2 textbox]
+{color:10}{partner}{color:1} is fine.
+Watch his Tiredness level.
+
+[0x0634 textbox]
+Does he feel more relaxed?
+
+[0x066e textbox]
+Still need something?
+
+[0x06a0 choice]
+We'll rest more
+Sell me Medicine
+Nothing
+
+[0x0706 textbox]
+He should be fine.
+
+[0x0732 choice]
+Bandage: four hund bits
+Medicine: twelve hund bits
+Don't buy
+
+[0x07c0 textbox]
+When he doesn't feel good,
+come see me.
+
+[0x0826 textbox]
+If he's still tired,
+train less, and make him
+eat and sleep regularly.
+
+[0x08c8 textbox]
+Staying in cold or hot
+places for too long
+can cause illness.
+
+[0x0958 textbox]
+A bandage is only good
+for wounds.
+
+[0x09b2 textbox]
+You can treat sickness
+with Medicine, but it
+won't reduce Tiredness.
+
+[0x0a50 textbox]
+If HP is low at the end
+of a battle, Digimon
+can get hurt easily.
+
+[0x0ae8 textbox]
+Keeping Happiness and
+Tiredness at good levels
+leads to long life.
+
+[0x0b8c textbox]
+You don't have enough bits.
+I can't sell you that.
+
+[0x0c0e textbox]
+You have too many Items.
+
+[0x0c62 textbox]
+You don't have enough bits.
+I can't sell you that.
+
+[0x0ce4 textbox]
+You have too many Items.
+
+[0x0d28 textbox]
+Still need something?
+
+[0x0d5a choice]
+Get rid of his Tiredness
+Sell me more Medicine
+No, nothing

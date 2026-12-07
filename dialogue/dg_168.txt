@@ -1,0 +1,295 @@
+# SCN/DG.SCN script 168
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x00e0 textbox]
+Arena Information
+
+[0x0108 choice]
+Record
+About Grade Tournament
+About Special Tournament
+
+[0x0188 textbox]
+Number of
+Championship wins {cupswon}
+{wins}Wins {losses}Losses
+
+[0x01ea textbox]
+Anybody can join a Grade
+Tournament. It's held a lot.
+
+[0x025a textbox]
+But a higher generation
+Digimon should not enter
+lower level tournaments.
+
+[0x02f2 textbox]
+If your Digimon digivolves
+between registering and
+tournament, he can't compete.
+
+[0x039c textbox]
+Special tournaments have
+set contestant rules
+and they aren't held often.
+
+[0x0434 textbox]
+If there aren't enough
+contestants in the city,
+it will not even be held.
+
+[0x04cc textbox]
+The same tournament is only
+held once or twice a year.
+Check schedule in advance.
+
+[0x058c textbox]
+{color:10}{partner}{color:1}, let me think of
+your nickname... a hero
+who has saved the world.
+
+[0x061c textbox]
+Let's see.
+
+[0x0648 textbox]
+How about
+'Invincible {color:10}{partner}{color:1}'?
+
+[0x0694 textbox]
+How about
+'Legendary Hero {color:10}{partner}{color:1}'?
+
+[0x06e8 textbox]
+How about
+'{color:10}{partner}{color:1} The Great'?
+
+[0x0732 textbox]
+How about
+'Peacemaker {color:10}{partner}{color:1}'?
+
+[0x077e textbox]
+How about
+'{color:10}{partner}{color:1} The Champ'?
+
+[0x07c8 textbox]
+How about
+'{color:10}{partner}{color:1} The Brave'?
+
+[0x0812 textbox]
+How about
+'Cool Dude, {color:10}{partner}{color:1}'?
+
+[0x085e textbox]
+How about
+'The Mighty {color:10}{partner}{color:1}'?
+
+[0x08aa textbox]
+How about
+'Augustas {color:10}{partner}{color:1}'?
+
+[0x08f2 textbox]
+How about
+'Mastermind {color:10}{partner}{color:1}'?
+
+[0x0946 textbox]
+Hey, those seats are
+for our guests.
+
+[0x0d0e textbox]
+- Grade D -
+Contest featuring
+Rookie Digimon
+{empty}
+Single match, three rounds
+eight contestants.
+Qualifications ? none.
+
+[0x0e0c textbox]
+- Grade C -
+Contest featuring
+Champion Digimon
+{empty}
+Single match, three rounds
+eight contestants.
+Qualifications ? none.
+
+[0x0f0e textbox]
+- Grade B -
+Contest featuring
+Champion Digimon
+{empty}
+Single match, three rounds
+eight contestants.
+Qualifications ? none.
+
+[0x1010 textbox]
+- Grade A -
+Contest featuring
+Ultimate Digimon
+{empty}
+Single match, three rounds
+eight contestants.
+Qualifications ? none.
+
+[0x1112 textbox]
+- Grade S -
+Contest for
+strongest Digimon
+{empty}
+Single match, three rounds
+eight contestants.
+Must be Grade A winner.
+
+[0x120c textbox]
+- Grade R -
+Battle Royal Contest:
+Tactics are key to winning
+{empty}
+Four-Person Battle Royal,
+two rounds, eight contestants.
+Qualifications ? none.
+
+[0x1340 textbox]
+- Version One Cup -
+Time-restricted match for
+top version one Digimon
+{empty}
+Single match, three rounds
+eight contestants.
+Must be version one Digimon.
+
+[0x147c textbox]
+- Version Two Cup -
+Time-restricted match for
+top version two Digimon
+{empty}
+Single match, three rounds
+eight contestants.
+Must be version two Digimon.
+
+[0x15b8 textbox]
+- Version Three Cup -
+Time-restricted match for
+top version three Digimon
+{empty}
+Single match, three rounds
+eight contestants. Must be
+version three Digimon.
+
+[0x1700 textbox]
+- Version Four Cup -
+Time-restricted match for
+top version four Digimon
+{empty}
+Single match, three rounds
+eight contestants. Must be
+version four Digimon.
+
+[0x1842 textbox]
+- Version Zero Cup -
+Time-restricted match for
+top Digimon not in
+versions one ? four.
+Single match, three rounds
+eight contestants. Digimons
+not versions one ? four.
+
+[0x19a8 textbox]
+- Fire Cup -
+Time-restricted match for
+King of Blazing Digimon
+{empty}
+Single match, three rounds
+eight contestants. Must be
+Digimon of flaming nature.
+
+[0x1ae2 textbox]
+- Grappling Cup -
+Time-restricted match for
+King of Combative Sport
+{empty}
+Single match, three rounds
+eight contestants. Digimon
+must have a combative nature.
+
+[0x1c2c textbox]
+- Thunder Cup -
+Time-restricted match for
+King of Atmospheric Digimon
+{empty}
+Single match, three rounds
+eight contestants. Must be a
+atmospheric nature Digimon.
+
+[0x1d7a textbox]
+- Cool Cup -
+Time-restricted match for
+King of cool Digimon
+{empty}
+Single match, three rounds
+eight contestants. Must be
+Digimon of an icy nature.
+
+[0x1eac textbox]
+- Nature Cup -
+Time-restricted match for the
+King of Naturalist Digimon
+{empty}
+Single match, three rounds
+eight contestants. Must be
+a nature-oriented Digimon.
+
+[0x1ff8 textbox]
+- Mech Cup -
+Timed match for King of
+Extreme Android Digimon
+{empty}
+Single match, three rounds
+eight contestants. Must be
+a mechanical nature Digimon.
+
+[0x2132 textbox]
+- Filthy Cup -
+Time-restricted match for
+King of Filthy Digimon
+{empty}
+Single match, three rounds
+eight contestants. Must be
+a filthy nature Digimon.
+
+[0x226a textbox]
+- Dino Cup -
+Time-restricted match for
+Digimon of ancient bloodline
+{empty}
+Single match, three rounds
+eight contestants.
+Qualifications --  ? ? ?
+
+[0x239a textbox]
+- Wing Cup -
+Digimon with wings
+compete for strength
+{empty}
+Single match, three rounds
+eight contestants.
+Qualifications --  ? ? ?
+
+[0x24ac textbox]
+- Animal Cup -
+Time-restricted match for
+Digimon of beastly bloodline
+{empty}
+Single match, three rounds
+eight contestants.
+Qualifications --  ? ? ?
+
+[0x25e0 textbox]
+- Humanoid Cup -
+Time-restricted match for
+humanoid Digimon
+{empty}
+Single match, three rounds
+eight contestants.
+Qualifications --  ? ? ?

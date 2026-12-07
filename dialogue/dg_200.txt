@@ -1,0 +1,445 @@
+# SCN/DG.SCN script 200
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0056 textbox]
+I sure could use
+some {color:6}Meat{color:1}.
+
+[0x0098 textbox]
+Welcome, we got some great
+{color:6}Meat{color:1}. Well, uh...
+
+[0x010e choice]
+Raise price
+Keep price at fifty bits
+Lower price
+
+[0x01f6 textbox]
+How about fifty bit {color:6}Meat{color:1}
+for seventy five bits?
+
+[0x0264 choice]
+Raise fifty to seventy five
+Let me rethink this
+
+[0x02ec textbox]
+How's fifty bit {color:6}Meat{color:1}
+for seventy bits?
+
+[0x0348 choice]
+Raise from fifty to seventy
+Let me rethink this
+
+[0x03d0 textbox]
+How about fifty bit {color:6}Meat{color:1}
+for sixty five bits?
+
+[0x043a choice]
+Raise fifty to sixty five
+Let me rethink this
+
+[0x04be textbox]
+How's fifty bit {color:6}Meat{color:1}
+for sixty bits?
+
+[0x0516 choice]
+Raise from fifty to sixty
+Let me rethink this
+
+[0x059a textbox]
+How about fifty bit {color:6}Meat{color:1}
+for fifty five bits?
+
+[0x0604 choice]
+Raise fifty to fifty five
+Let me rethink this
+
+[0x067c textbox]
+How's fifty bit {color:6}Meat{color:1}
+at regular price?
+
+[0x06d8 choice]
+Offer at regular price
+Let me rethink this
+
+[0x075a textbox]
+How about fifty bit {color:6}Meat{color:1}
+for forty five bits?
+
+[0x07c4 choice]
+Lower fifty to forty five
+Let me rethink this
+
+[0x0848 textbox]
+How's fifty bit {color:6}Meat{color:1}
+for forty bits?
+
+[0x08a0 choice]
+Lower fifty down to forty
+Let me rethink this
+
+[0x0924 textbox]
+How about fifty bit {color:6}Meat{color:1}
+for thirty five bits?
+
+[0x0990 choice]
+Lower fifty to thirty five
+Let me rethink this
+
+[0x0ad8 textbox]
+You got a deal!
+
+[0x0b1e textbox]
+Total Profit: {shopvalue}
+Profit:
+forty
+
+[0x0b74 textbox]
+Total Profit: {shopvalue}
+Profit:
+thirty five
+
+[0x0bd6 textbox]
+Total Profit: {shopvalue}
+Profit:
+thirty
+
+[0x0c2e textbox]
+Total Profit: {shopvalue}
+Profit:
+twenty five
+
+[0x0c90 textbox]
+Total Profit: {shopvalue}
+Profit:
+twenty
+
+[0x0ce8 textbox]
+Total Profit: {shopvalue}
+Profit:
+fifteen
+
+[0x0d42 textbox]
+Total Profit: {shopvalue}
+Profit:
+ten
+
+[0x0d94 textbox]
+Total Profit: {shopvalue}
+Profit:
+five
+
+[0x0dde textbox]
+Total Profit: {shopvalue}
+Profit:
+zero
+
+[0x0ea0 textbox]
+Never mind,
+I'll shop somewhere else!!
+
+[0x0f1c textbox]
+No customers, how boring.
+
+[0x0f64 textbox]
+You charge too much?
+
+[0x0f94 textbox]
+You think so? Well then...
+
+[0x0fd4 textbox]
+Man, I could sure use a
+{color:6}Portable Potty{color:1}.
+
+[0x102e textbox]
+Welcome, we got a nice
+{color:6}Portable Potty{color:1}!
+
+[0x1094 choice]
+Raise price
+Keep price at three hund bits
+Lower price
+
+[0x1180 textbox]
+How's a three hundred bit
+{color:6}Portable Potty{color:1},
+for four hundred fifty bits?
+
+[0x121c choice]
+Raise three hund to four fifty
+Let me rethink this
+
+[0x12aa textbox]
+How about a three hundred bit
+{color:6}Portable Potty{color:1},
+for four hundred twenty bits?
+
+[0x1350 choice]
+Up three hund to four twenty
+Let me rethink this
+
+[0x13da textbox]
+How's a three hundred bit
+{color:6}Portable Potty{color:1},
+for three hundred ninety bits?
+
+[0x147a choice]
+Up three hund to three ninety
+Let me rethink this
+
+[0x1506 textbox]
+How about a three hundred bit
+{color:6}Portable Potty{color:1},
+for three hundred sixty bits?
+
+[0x15ac choice]
+Up three hund to three sixty
+Let me rethink this
+
+[0x1636 textbox]
+How's a three hundred bit
+{color:6}Portable Potty{color:1},
+for three hundred thirty bits?
+
+[0x16d6 choice]
+Up three hund to three thirty
+Let me rethink this
+
+[0x1756 textbox]
+How about a three hundred bit
+{color:6}Portable Potty{color:1},
+at regular price: three hund?
+
+[0x17fc choice]
+Offer at regular price
+Let me rethink this
+
+[0x187e textbox]
+How's a three hundred bit
+{color:6}Portable Potty{color:1},
+for two hundred seventy bits?
+
+[0x191c choice]
+drop three hund to two seventy
+Let me rethink this
+
+[0x19aa textbox]
+How about a three hundred bit
+{color:6}Portable Potty{color:1},
+for two hundred forty bits?
+
+[0x1a4c choice]
+Lower three hund to two forty
+Let me rethink this
+
+[0x1ad8 textbox]
+How's a three hundred bit
+{color:6}Portable Potty{color:1},
+for two hundred ten bits?
+
+[0x1b6e choice]
+Lower three hund to two ten
+Let me rethink this
+
+[0x1cb8 textbox]
+Okay, it's a deal!
+
+[0x1d04 textbox]
+Total Profit: {shopvalue}
+Profit:
+two hundred forty
+
+[0x1d72 textbox]
+Total Profit: {shopvalue}
+Profit:
+two hundred ten
+
+[0x1ddc textbox]
+Total Profit: {shopvalue}
+Profit:
+one hundred eighty
+
+[0x1e4c textbox]
+Total Profit: {shopvalue}
+Profit:
+one hundred fifty
+
+[0x1eba textbox]
+Total Profit: {shopvalue}
+Profit:
+one hundred twenty
+
+[0x1f2a textbox]
+Total Profit: {shopvalue}
+Profit:
+ninety
+
+[0x1f82 textbox]
+Total Profit: {shopvalue}
+Profit:
+sixty
+
+[0x1fd8 textbox]
+Total Profit: {shopvalue}
+Profit:
+thirty
+
+[0x2026 textbox]
+Total Profit: {shopvalue}
+Profit:
+zero
+
+[0x20bc textbox]
+You're charge way too much.
+
+[0x20fa textbox]
+Really? Well then...
+
+[0x212e textbox]
+Boy, I really need some
+{color:6}Medicine{color:1}.
+
+[0x217c textbox]
+Uh... Welcome, you want some
+{color:6}Medicine{color:1}?
+
+[0x21e2 choice]
+Raise price
+Keep price at one thous bits
+Lower price
+
+[0x22ce textbox]
+How about one thousand bit
+{color:6}Medicine{color:1},
+for fifteen hundred bits?
+
+[0x235a choice]
+Up one thous to fifteen hund
+Let me rethink this
+
+[0x23e4 textbox]
+How's one thousand bit
+{color:6}Medicine{color:1},
+for fourteen hundred bits?
+
+[0x246a choice]
+Up one thous to fourteen hund
+Let me rethink this
+
+[0x24f6 textbox]
+How about one thousand bit
+{color:6}Medicine{color:1},
+for thirteen hundred bits?
+
+[0x2584 choice]
+Up one thous to thirteen hund
+Let me rethink this
+
+[0x2610 textbox]
+How's one thousand bit
+{color:6}Medicine{color:1},
+for twelve hundred bits?
+
+[0x2692 choice]
+Up one thous to twelve hund
+Let me rethink this
+
+[0x271a textbox]
+How about one thousand bit
+{color:6}Medicine{color:1},
+for eleven hundred bits?
+
+[0x27a4 choice]
+Up one thous to eleven hund
+Let me rethink this
+
+[0x2820 textbox]
+How's one thousand bit
+{color:6}Medicine{color:1},
+at regular price?
+
+[0x2894 choice]
+Offer at regular price
+Let me rethink this
+
+[0x2916 textbox]
+How about one thousand bit
+{color:6}Medicine{color:1},
+for nine hundred bits?
+
+[0x299c choice]
+Lower one thous to nine hund
+Let me rethink this
+
+[0x2a26 textbox]
+How's one thousand bit
+{color:6}Medicine{color:1},
+for eight hundred bits?
+
+[0x2aa6 choice]
+Lower one thous to eight hund
+Let me rethink this
+
+[0x2b32 textbox]
+How about one thousand bit
+{color:6}Medicine{color:1},
+for seven hundred bits?
+
+[0x2bba choice]
+Lower one thous to seven hund
+Let me rethink this
+
+[0x2d08 textbox]
+Dude, wrap it up for me!
+
+[0x2d60 textbox]
+Total Profit: {shopvalue}
+Profit:
+eight hundred
+
+[0x2dc6 textbox]
+Total Profit: {shopvalue}
+Profit:
+seven hundred
+
+[0x2e2c textbox]
+Total Profit: {shopvalue}
+Profit:
+six hundred
+
+[0x2e8e textbox]
+Total Profit: {shopvalue}
+Profit:
+five hundred
+
+[0x2ef2 textbox]
+Total Profit: {shopvalue}
+Profit:
+four hundred
+
+[0x2f56 textbox]
+Total Profit: {shopvalue}
+Profit:
+three hundred
+
+[0x2fbc textbox]
+Total Profit: {shopvalue}
+Profit:
+two hundred
+
+[0x301e textbox]
+Total Profit: {shopvalue}
+Profit:
+one hundred
+
+[0x3076 textbox]
+Total Profit: {shopvalue}
+Profit:
+zero
+
+[0x310c textbox]
+That's way too high!
+
+[0x313c textbox]
+Really? Well then...

@@ -1,0 +1,65 @@
+# SCN/DG.SCN script 9
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x004c textbox]
+Vending Machine
+
+[0x007a textbox]
+My gosh, it's so expensive!
+
+[0x00b6 choice]
+Meat : three hund bits
+DigiMushrooms:six hund bits
+Don't buy
+
+[0x015e textbox]
+I don't got enough money.
+
+[0x01b2 textbox]
+I don't got enough money.
+
+[0x01f6 textbox]
+{color:6}Meat {color:1}came out!
+
+[0x023e textbox]
+Oops, too many things.
+
+[0x0286 textbox]
+A {color:6}Digital Mushroom {color:1}
+came out!
+
+[0x02ec textbox]
+Oops, too many things.
+
+[0x0338 textbox]
+Explanation of fishing:
+First, get a 'rod'. You'll
+get a submenu {color:5}{cross} {color:1}
+with 'Fishing' icon. Click
+on it. Bait with {color:6}{triangle} {color:1}.
+Select something from
+the foods you have.
+
+[0x0480 textbox]
+Next, change directions with
+left or right buttons. Hold
+rod over head with {color:6}{triangle} {color:1},
+throw again using {color:6}{triangle} {color:1}.
+Wait for the float to move.
+When float moves, fish has
+bait. Pull in with {color:6}{triangle} {color:1}.
+
+[0x05f8 textbox]
+Look at gauge at upper left.
+Let go of {color:6}{triangle} {color:1}before
+gauge is full. Otherwise line
+will break, so be careful.
+If you pull the float close
+enough towards yourself, then
+you have caught the fish.
+
+[0x077a textbox]
+If you get an 'X' on the fish
+shadow, it means that you can't
+fish using the current bait.

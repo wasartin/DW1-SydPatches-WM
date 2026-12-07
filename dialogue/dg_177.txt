@@ -1,0 +1,131 @@
+# SCN/DG.SCN script 177
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x002a textbox]
+I know about Items.
+
+[0x0056 textbox]
+There are one hund and twenty
+eight kinds of Items in all.
+
+[0x00d0 textbox]
+Thirty two are food.
+
+[0x00fe textbox]
+Rare Items grow naturally
+in some areas and can't be
+found in others.
+
+[0x018e textbox]
+For example, you can
+find a Blue Apple in
+Native Forest.
+
+[0x0204 textbox]
+These foods have special
+effects, so be careful on
+the timing of eating them.
+
+[0x02b8 textbox]
+Now I'll talk about
+Digivolution Items.
+
+[0x030c textbox]
+Digivolution Items make
+Digimon digivolve, as the
+name suggests.
+
+[0x0392 textbox]
+There are many different
+kinds of Digivolution Items.
+
+[0x0402 textbox]
+Each kind causes Digimon
+to digivolve into different
+types of Digimon.
+
+[0x0494 textbox]
+For example, if you use
+Grey Claws, the Digimon
+will turn into Greymon.
+
+[0x0528 textbox]
+Digivolution Items are
+Items of legend and some
+are one of a kind.
+
+[0x05b2 textbox]
+But sometimes you don't get
+any bonus ability like
+during normal Digivolution.
+
+[0x0654 textbox]
+Also, Happiness level goes
+down, so they're not perfect.
+
+[0x06ca textbox]
+At the same time, it's nice
+to digivolve into the kind of
+Digimon you want to be.
+
+[0x0772 textbox]
+You can only digivolve from
+one generation before the
+Digimon you want to become.
+
+[0x081a textbox]
+So be careful.
+
+[0x087c textbox]
+Hey! Hola amigos!
+
+[0x08a4 textbox]
+What kind of shop is this?
+It's my shop?
+Buy something please.
+
+[0x0942 textbox]
+Look {color:6}{tamer}{color:1}! My shop
+sells interesting stuff. I
+hope you'll come here a lot.
+
+[0x09f6 textbox]
+The stuff you see here
+isn't ordinary stuff,
+so go ahead and shop!
+
+[0x0a9c textbox]
+Hey stranger! I knew
+you'd come {color:6}{tamer}{color:1}.
+Don't look so surprised.
+
+[0x0b1c textbox]
+Can you master how to use
+my Items? The answer depends
+on your ability as a Tamer.
+
+[0x0be2 textbox]
+Where am I?
+I love dark places and this
+shop shows that very well!
+
+[0x0c88 textbox]
+Alright {color:6}{tamer}{color:1}, thanks
+for coming. Since you're here,
+why don't you buy something?
+
+[0x0d48 textbox]
+Hey, {color:6}{tamer}{color:1}. You're here!
+Come on, get some of my
+very useful Items.
+
+[0x0dec textbox]
+Hey stranger!
+I knew you'd come {color:6}{tamer}{color:1}.
+Don't look so surprised.
+
+[0x0e6c textbox]
+Can you master how to use
+my Items? The answer depends
+on your ability as a Tamer.

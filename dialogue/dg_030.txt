@@ -1,0 +1,54 @@
+# SCN/DG.SCN script 30
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0060 textbox]
+Shoot! We hit a big rock!
+
+[0x0098 textbox]
+I can't drill thru.
+
+[0x00c6 textbox]
+You can't? Oh no!
+
+[0x00f0 textbox]
+We gotta figure out how to
+move it. Can you do it?
+
+[0x0164 textbox]
+I don't know.
+
+[0x0192 textbox]
+{color:10}{partner}{color:1},
+I need your help.
+
+[0x034e textbox]
+We did it!
+
+[0x036a textbox]
+Wow, amazing power!
+We moved the rock!
+
+[0x03be textbox]
+I think it's empty past
+this point.
+
+[0x041e textbox]
+It's a lava river!
+It's dangerous!
+
+[0x0468 textbox]
+There's a path along
+the river. Let's go!
+
+[0x04c2 textbox]
+Are you going inside?
+Be careful!
+
+[0x0516 textbox]
+Are you going inside?
+Be careful!
+
+[0x0576 textbox]
+Come back {color:10}{partner}{color:1}
+when you grow more.

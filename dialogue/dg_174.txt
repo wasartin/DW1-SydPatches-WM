@@ -1,0 +1,81 @@
+# SCN/DG.SCN script 174
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x004c textbox]
+Welcome to my restaurant.
+
+[0x0084 textbox]
+I've decided to be a manager
+and chef of this restaurant.
+
+[0x00fc textbox]
+Enjoy my flaming cuisine
+as much as you like.
+
+[0x0178 textbox]
+{color:6}{tamer}{color:1}, {color:10}{partner}{color:1}, won't
+you try my home cooking?
+
+[0x01ce textbox]
+Unlike Items you get, this
+is true cooking. It's my
+secret talent.
+
+[0x0274 textbox]
+{color:6}{tamer}{color:1}, {color:10}{partner}{color:1}!
+I decided to make a living
+with cooking. I'm good!
+
+[0x02f2 textbox]
+You should relax and eat at
+my restaurant sometime.
+
+[0x037a textbox]
+C???NC?? , C???MC?? .
+My restaurant finally opened!
+
+[0x03e6 textbox]
+Try the frozen dessert!
+It's my specialty.
+
+[0x045c textbox]
+{color:6}{tamer}{color:1}, I've decided
+to work as a chef
+in this restaurant.
+
+[0x04d0 textbox]
+Enjoy a hot meal here.
+
+[0x051e textbox]
+Alright!
+{color:6}{tamer}{color:1}, {color:10}{partner}{color:1}
+I'm a cook now!
+
+[0x0566 textbox]
+My cooking is so much
+better than what you can
+get anywhere else. Try it!
+
+[0x061a textbox]
+{color:6}{tamer}{color:1}, {color:10}{partner}{color:1}!
+I decided to give my life
+to cooking!
+
+[0x067e textbox]
+My special home cooking
+is very healthy! So come
+and visit me when I cook.
+
+[0x0734 textbox]
+Hey!  {color:6}{tamer}{color:1}, {color:10}{partner}{color:1}!
+
+[0x0758 textbox]
+I decided to help
+this restaurant.
+They let me make dessert.
+
+[0x07d6 textbox]
+I'm really proud of
+my dessert.
+Be sure to try it, OK?

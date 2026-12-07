@@ -18,6 +18,22 @@ Tools like VS Code should be able to run and open it.
 Once you've setup the devcontainer, run the `extract.sh <pathToDW1ROM>`/`extract.bat <pathToDW1ROM>` from within the project, to extract the US Version of the original game to use a base files.
 After that you can run `rebuild.sh` from within the devcontainer and wait for it to build a `DigimonWorldPatched.bin/cue` that contains the patched version.
 
+### Make shortcuts
+
+Run `make` to list them. The common ones:
+
+```sh
+make setup                                   # first time only (macOS): build the toolchain
+make extract DISC='/path/to/Digimon World (USA).bin'
+make check                                   # tools and extracted files in place?
+make build                                   # build DigimonWorldPatched.bin/.cue
+make play                                    # build, then open it in OpenEmu
+make editor                                  # dialogue editor at http://localhost:8765
+make verify                                  # self-checks
+```
+
+Dialogue editing is described in [dialogue/README.md](dialogue/README.md).
+
 # Contact
 
 * Discord: SydMontague, or in either the [Digimon Modding Community](https://discord.gg/cb5AuxU6su) or [Digimon Discord Community](https://discord.gg/0VODO3ww0zghqOCO)

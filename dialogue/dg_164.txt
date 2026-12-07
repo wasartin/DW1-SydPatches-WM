@@ -1,0 +1,232 @@
+# SCN/DG.SCN script 164
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0438 textbox]
+{color:1}White White White
+{color:2}Blue Blue Blue
+{color:3}Red Red Red
+{color:4}Pink {color:5}Green
+{color:6}LightBlue LightBlue
+{color:7}Yellow {color:10}Orange
+{color:10}a {color:6}b {color:4}c {color:5}d
+
+[0x051c textbox]
+Right now, {pstat:107}: {pstat:108}on
+the {pstat:106}th day of
+the {pstat:105}th month.
+
+[0x0582 textbox]
+I'm Mr. Warp.
+Where do you want to go?
+
+[0x05d6 choice]
+Near
+Far away
+Very far away
+
+[0x0620 choice]
+The peak of Mt. Panorama
+Tropical Jungle
+Drill Tunnel
+
+[0x069e choice]
+Gear Savanna
+Gray Lord's mansion
+Great Canyon
+
+[0x070c choice]
+Anc. Dino Region: gate
+Anc. Dino Region: back
+Unknown World
+
+[0x07b6 choice]
+In front of Curling Cave
+Seadra fishing
+Lava Cave
+
+[0x083e textbox]
+Life three
+
+[0x085a textbox]
+I'm Mr. Digivolution.
+What do you want to be?
+
+[0x08bc choice]
+Numemon
+Sukamon
+Botamon
+
+[0x0a50 choice]
+Half dead
+Opening mode
+Fast forward time
+
+[0x0acc choice]
+Forward one hour
+Forward six hours
+Forward ten days
+
+[0x0b76 textbox]
+Would you like some Meat?
+
+[0x0bae textbox]
+Oh, I'm sorry.
+I forgot to explain.
+
+[0x0bfa textbox]
+This is a Meat Farm.
+We grow Meat for everyone.
+
+[0x0c60 textbox]
+You grow Meat on a farm?
+
+[0x0c98 textbox]
+Yes, what's wrong?
+
+[0x0cc4 textbox]
+Nothing...it's alright.
+Please continue...
+
+[0x0d20 textbox]
+Jiji and I decided to give
+you three pieces of Meat
+a day, {color:6}{tamer}{color:1}.
+
+[0x0da4 textbox]
+So, here's today's Meat.
+
+[0x0df6 textbox]
+You got too much Meat.
+I guess you don't
+need any today.
+
+[0x0e82 textbox]
+You got too much Meat.
+I will take what
+you can't carry.
+
+[0x0efa textbox]
+I got three pieces of
+{color:6}Meat{color:1}!
+
+[0x0f52 textbox]
+You got too many Items.
+
+[0x0f8a textbox]
+I got three pieces of
+{color:6}Meat{color:1}!
+
+[0x0fea textbox]
+We harvested lots of Meat!
+So I'll give you
+five pieces of Meat.
+
+[0x1088 textbox]
+You got too much Meat.
+I guess you don't
+need any today.
+
+[0x1110 textbox]
+You got too much Meat.
+I'm happy to take
+what you can't carry
+
+[0x1192 textbox]
+I got five pieces of
+{color:6}Meat{color:1}!
+
+[0x11f0 textbox]
+I'm sorry, but
+you got too many Items.
+
+[0x1246 textbox]
+I got five pieces of
+{color:6}Meat{color:1}!
+
+[0x1286 textbox]
+I'll give you more tomorrow.
+
+[0x12d8 textbox]
+Here's today's Meat.
+
+[0x131e textbox]
+You got too much Meat.
+I guess you don't
+need any today.
+
+[0x13a6 textbox]
+You got too much Meat.
+I'm happy to take
+what you can't carry.
+
+[0x142a textbox]
+I got three pieces of
+{color:6}Meat{color:1}!
+
+[0x148a textbox]
+You have too many Items.
+
+[0x14c4 textbox]
+I got three pieces of
+{color:6}Meat{color:1}!
+
+[0x1506 textbox]
+I'll give you more tomorrow.
+
+[0x154c textbox]
+What? I gave you Meat today,
+remember?
+
+[0x159e textbox]
+If you run out of food,
+look for mushrooms
+in Native Forest.
+
+[0x1620 textbox]
+OK, I'll explain to you the
+surroundings of this city.
+
+[0x1692 textbox]
+Native Forest
+surrounds the city.
+
+[0x16da textbox]
+The Digimon around there
+are not very strong.
+
+[0x173a textbox]
+There's a Training Camp on
+the west side. I think you
+will go there often.
+
+[0x17d4 textbox]
+Tropical Jungle is on the
+east side, across the river.
+
+[0x1846 textbox]
+I don't know what's past that.
+
+[0x1888 textbox]
+There's a mountain and lake
+on the west side
+and it's a dead end.
+
+[0x1910 textbox]
+If you keep going south,
+there's an ocean.
+
+[0x196a textbox]
+And there's a high mountain
+in the north. It's also
+a dead end.
+
+[0x19ee textbox]
+Since this city is the center
+of the island, there must be 
+vast areas in the north.
+
+[0x1a9c textbox]
+I'll check out the rumors
+about the outside area.
+Come back and find out more.

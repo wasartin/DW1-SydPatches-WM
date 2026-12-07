@@ -1,0 +1,109 @@
+# SCN/DG.SCN script 183
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0034 textbox]
+Yum, Yum.
+
+[0x004e textbox]
+Uh...
+
+[0x0064 textbox]
+Please listen up.
+
+[0x008e textbox]
+Yummy, Yummy.
+
+[0x00b0 textbox]
+My men don't listen any more.
+
+[0x00f0 textbox]
+I don't think they can
+remember my orders.
+
+[0x014a textbox]
+Sometimes they don't
+even understand.
+
+[0x019a textbox]
+My men should
+bring my meals, but...
+
+[0x01ea textbox]
+Yummy...
+
+[0x0202 textbox]
+While I was working they
+didn't bring my meals,
+so I forgot to eat.
+
+[0x0294 textbox]
+You're too wrapped up in
+your work.
+
+[0x02e2 textbox]
+I'm so embarrassed.
+
+[0x0310 textbox]
+I think there's trouble
+in the mansion.
+
+[0x0366 textbox]
+Problem on the island? Is
+everyone acting like my men?
+
+[0x03da textbox]
+Yes, they're all losing
+their memory.
+
+[0x042c textbox]
+Do you think someone's
+doing this?
+
+[0x0478 textbox]
+Hmmm
+
+[0x0488 textbox]
+What can I do?
+
+[0x04ac textbox]
+We're building a city to
+unite Digimons' hearts.
+
+[0x0512 textbox]
+We're traveling
+to find friends.
+
+[0x055a textbox]
+What I can do?
+My men have only
+fighting skills.
+
+[0x05cc textbox]
+I can't leave them here.
+
+[0x0604 textbox]
+I see...
+
+[0x061c textbox]
+Let me think about it.
+I'm very sorry, but...
+
+[0x067e textbox]
+I'll come back again.
+Don't forget to eat.
+
+[0x06de textbox]
+Want to enter a match?
+
+[0x0712 textbox]
+A match? It's perfect,
+it will refresh my men.
+
+[0x0776 textbox]
+So, you want to join?
+
+[0x07a8 textbox]
+Yes, but I still have
+research to do here.
+I'll go there soon.

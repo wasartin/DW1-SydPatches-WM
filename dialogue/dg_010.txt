@@ -1,0 +1,94 @@
+# SCN/DG.SCN script 10
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0090 textbox]
+You think you're big stuff!
+
+[0x00dc textbox]
+What did I ever do to you!?
+
+[0x0156 textbox]
+{color:7}? ? ? {color:1}
+Wait!
+
+[0x02f0 textbox]
+I'm called Ninjamon!
+
+[0x033a textbox]
+You're {color:6}{tamer}{color:1}?
+And you must be {color:10}{partner}{color:1}!
+
+[0x0380 textbox]
+You're famous, even as far
+as Ninja Village.  Accept
+my challenge to fight.
+
+[0x041e choice]
+Sure
+Another time
+
+[0x0454 textbox]
+Ha, that's what you think!
+
+[0x04e0 textbox]
+You're just as strong as
+they say you are. Please
+make me your disciple!
+
+[0x0580 textbox]
+Disciple? Well, I don't
+do that. But you can help us
+make a city.
+
+[0x060a textbox]
+Okay.
+That's good training too.
+I'll work hard.
+
+[0x076c textbox]
+Ninjamon joins the city!
+
+[0x07b8 textbox]
+Hey, you!
+
+[0x07d0 textbox]
+What do you mean?
+Why are you here?
+
+[0x081c textbox]
+Hey, {color:6}{tamer}{color:1}!
+
+[0x0834 textbox]
+When I tried to make
+my own harem in the city,
+I was kicked out!
+
+[0x08ce textbox]
+I hear you're doing
+real good these days.
+I'll sell you something good!
+
+[0x0962 textbox]
+It's the extremely valuable
+{color:6}Golden Banana{color:1}.
+
+[0x09c0 textbox]
+That'll be fifty thous bits.
+No loans, please.
+
+[0x0a24 choice]
+Pay
+Don't pay
+
+[0x0a76 textbox]
+You fool! You have too much!
+
+[0x0abe textbox]
+Oops, I have too much!
+
+[0x0afe textbox]
+Thank you very much!
+
+[0x0b30 textbox]
+Humans should use live money.

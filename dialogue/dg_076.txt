@@ -1,0 +1,111 @@
+# SCN/DG.SCN script 76
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0052 textbox]
+Taaa!
+
+[0x0072 textbox]
+Alright, take that!
+
+[0x00ae textbox]
+Shaaaa!
+
+[0x00d2 textbox]
+Buooon!
+
+[0x011e textbox]
+Who are you? I won't let
+anyone mess up this place!
+
+[0x0194 textbox]
+Don't worry. We're just
+travelling through
+to save the island.
+
+[0x0220 textbox]
+I don't trust you, get lost!
+
+[0x0260 textbox]
+Wait a sec.
+
+[0x02cc textbox]
+Are you by any chance...?
+
+[0x030e textbox]
+I told you so!
+
+[0x0336 textbox]
+I'm sorry. We don't get
+visitors often, so I get
+excited about my new job.
+
+[0x03d2 textbox]
+Job?
+
+[0x03e2 textbox]
+I'm guarding a place called
+Ancient Dino Region.
+
+[0x0448 textbox]
+It's an unexplored region.
+
+[0x0484 textbox]
+Will you show me around?
+
+[0x04bc textbox]
+Ancient Dino Region is
+divided in two sections.
+
+[0x0520 textbox]
+Where we live is called
+Glacial Time Zone.
+
+[0x057a textbox]
+It's a special place
+where time goes slow.
+
+[0x05de textbox]
+Time goes slow?
+
+[0x0608 textbox]
+The other place is
+Speedy Time Zone.
+
+[0x0656 textbox]
+It's dangerous and further
+than the Glacial Time Zone.
+
+[0x06c8 textbox]
+It's dangerous cuz
+time goes very fast.
+
+[0x071c textbox]
+The land is bare. Bones
+and fossils everywhere.
+
+[0x0782 textbox]
+That's cuz time passes faster
+there than in other places?
+
+[0x07fc textbox]
+Right. Don't stay there long.
+
+[0x083c textbox]
+Since I'm blocking your
+way, you can't go there.
+
+[0x08a4 textbox]
+You lost.
+
+[0x08c2 textbox]
+I was unlucky! It doesn't
+happen often.
+
+[0x0918 textbox]
+Is that right?
+
+[0x093c textbox]
+I have to go back home.
+Ask other Digimon
+if you have questions.

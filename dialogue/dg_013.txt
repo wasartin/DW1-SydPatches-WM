@@ -1,0 +1,46 @@
+# SCN/DG.SCN script 13
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0084 textbox]
+Hey, are you the one
+building a city?
+
+[0x00d6 textbox]
+Yes.
+
+[0x00ea textbox]
+Uh, you're real lucky
+to meet me.
+
+[0x0132 textbox]
+I don't look it, but I'm an
+Ultimate Digimon. If you
+beat me, I'll help you.
+
+[0x01d6 choice]
+Okay, I accept
+No thanks
+
+[0x0258 textbox]
+Wow, I lost! Well, I'll
+see you in the city.
+
+[0x02f0 textbox]
+Piximon joins the city!
+
+[0x033a textbox]
+Oh, what a coward!
+Let's meet again!
+
+[0x03c0 textbox]
+Oh, Senorita!
+
+[0x03f0 textbox]
+Hey amigo, what's up?
+
+[0x0430 textbox]
+Wooki, wooki!
+
+[0x0460 textbox]
+Huh?

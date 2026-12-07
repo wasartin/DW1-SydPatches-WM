@@ -1,0 +1,12 @@
+# SCN/DG.SCN script 46
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0038 textbox]
+Attack!
+
+[0x0058 textbox]
+Attack!
+
+[0x0078 textbox]
+Attack!

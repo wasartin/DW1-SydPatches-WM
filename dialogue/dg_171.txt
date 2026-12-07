@@ -1,0 +1,112 @@
+# SCN/DG.SCN script 171
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0034 textbox]
+Welcome! My new business
+is 'Item Keeper'.
+I keep Items for people.
+
+[0x00c0 textbox]
+I'll keep your Items for
+free as a special service.
+
+[0x0144 textbox]
+About Digivolution...
+Regarding the next generation
+after Champion Digimon...
+
+[0x01e4 textbox]
+It's the Ultimate Digimon.
+He doesn't always digivolve
+after Champion Digimon.
+
+[0x0286 textbox]
+In order to digivolve,
+certain conditions have
+to be met exactly.
+
+[0x030e textbox]
+But once it digivolves to
+Ultimate Digimon, the life
+expectancy will grow.
+
+[0x03a8 textbox]
+But if you digiolve by eating
+an Digivolution Item, life
+expectancy stays the same.
+
+[0x0464 textbox]
+More about digivolution.
+About the conditions.
+
+[0x04c6 textbox]
+First of all, I hear that
+the weight has to be close
+to the target weight.
+
+[0x0560 textbox]
+And the higher the parameters
+the better.
+
+[0x05b8 textbox]
+But depending on which
+parameter is higher
+the result is different.
+
+[0x0644 textbox]
+About care mistakes,
+in some cases, it works
+better to fail on purpose.
+
+[0x06d8 textbox]
+Depending on the digivolution
+target, some conditions
+have to be met.
+
+[0x0768 textbox]
+There are some situations
+that can cause digivolution.
+
+[0x07da textbox]
+Like the number of battles or
+how well he's disciplined.
+
+[0x0850 textbox]
+If those conditions are met,
+even if some others are
+not, he still can digivolve.
+
+[0x08fc textbox]
+I heard from Jiji that
+{color:10}{partner}{color:1} will digivolve.
+
+[0x0956 textbox]
+From Fresh Digimon to
+In-Training Digimon,
+it only takes six hours.
+
+[0x09e2 textbox]
+From there to Rookie
+Digimon, it takes about
+a day to digivolve.
+
+[0x0a68 textbox]
+Then to the next Champion
+Digimon, it takes about
+three days to digivolve.
+
+[0x0b02 textbox]
+And what was the next
+generation? I forgot,
+but there's more.
+
+[0x0b82 textbox]
+Digivolution is related to
+weight, parameters,
+and care mistakes.
+
+[0x0c0a textbox]
+I don't understand
+very well. I'll ask Jiji
+my next chance.

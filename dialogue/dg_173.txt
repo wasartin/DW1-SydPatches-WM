@@ -1,0 +1,90 @@
+# SCN/DG.SCN script 173
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0030 textbox]
+Rest as much as possible.
+That's the key to
+your Digimon's health.
+
+[0x00ca textbox]
+Alright. Let me tell you
+how the city will
+grow and prosper...
+
+[0x014c textbox]
+When a Rookie Digimon
+comes to the city,
+it's plus one point.
+
+[0x01cc textbox]
+And when a Champion
+Digimon comes to the city,
+it's plus two points.
+
+[0x025a textbox]
+If an Ultimate Digimon
+comes to city,
+it's plus three points.
+
+[0x02da textbox]
+However, there are three
+Champion Digimon that
+are not very useful.
+
+[0x0366 textbox]
+When one of them comes,
+it's only plus one point.
+
+[0x03de textbox]
+Let me tell you a little
+bit about Types.
+
+[0x0436 textbox]
+If an opponent is the
+same Type as your Digimon
+partner, he may not battle.
+
+[0x04d2 textbox]
+And if your Digimon's Type
+is not compatible, he can be
+refused at a door.
+
+[0x056c textbox]
+Other than that, maybe
+you don't have to
+worry about it.
+
+[0x05f2 textbox]
+Let me tell you about
+Tamer Level.
+
+[0x063c textbox]
+Tamer Level will increase
+if you can raise Digimon
+to Ultimate Digimon.
+
+[0x06d0 textbox]
+And winning a championship
+in a high level tournament
+is very good.
+
+[0x075c textbox]
+It will go up naturally.
+You don't have to worry
+about it too much.
+
+[0x07e8 textbox]
+On the other hand,
+you have to pay attention
+not to let it go down.
+
+[0x0874 textbox]
+If your Digimon fades away,
+your Tamer Level
+will go down for sure.
+
+[0x0900 textbox]
+If you regularly have
+care mistakes, it might
+go down. Be careful.

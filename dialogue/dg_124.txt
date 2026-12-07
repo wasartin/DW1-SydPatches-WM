@@ -1,0 +1,74 @@
+# SCN/DG.SCN script 124
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x008e textbox]
+Hmm
+
+[0x00b4 textbox]
+It looks like a bird's nest.
+What do you think?
+
+[0x012e textbox]
+I hear noise.
+
+[0x01bc textbox]
+You're good.
+
+[0x01dc textbox]
+So it was your nest.
+
+[0x020c textbox]
+Yeah.
+
+[0x0222 textbox]
+Sorry to enter without asking.
+
+[0x026a textbox]
+Oh, don't worry about it.
+
+[0x02a4 textbox]
+?
+
+[0x02ae textbox]
+I've heard of you.
+
+[0x02da textbox]
+I didn't know I was famous.
+
+[0x0318 textbox]
+You're probably the only
+human left on the island.
+
+[0x0388 textbox]
+Left...? There've been
+others before me?
+
+[0x03e0 textbox]
+Aren't you going to
+invite me to the city?
+
+[0x0440 textbox]
+Oh, yeah, won't you come
+to the city?
+
+[0x0492 textbox]
+Okay. Then let's get down
+to business. Hold on tight.
+
+[0x0534 textbox]
+Birdramon joins the city!
+
+[0x066a textbox]
+Elevator
+
+[0x0682 choice]
+Press Down once
+Press Down twice
+Don't get on
+
+[0x074e textbox]
+Huh?
+
+[0x075c textbox]
+No good. It doesn't work.

@@ -1,0 +1,150 @@
+# SCN/DG.SCN script 78
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x006e textbox]
+There was someone who wanted
+to become a merchant. I heard
+he has a store somewhere.
+
+[0x011c textbox]
+He's more useful than me.
+
+[0x015c textbox]
+Why is time different here
+than other areas?
+
+[0x01ba textbox]
+I'm sure this place is
+easy to live in, but...
+
+[0x0240 textbox]
+I've been looking around
+from the sky.
+
+[0x0292 textbox]
+To the north, there's ice
+and snow. Living in such a
+cold place is crazy.
+
+[0x0332 textbox]
+I've been looking around
+from the sky.
+
+[0x0384 textbox]
+There's a small city made
+of iron to the west.
+
+[0x03e6 textbox]
+But the entrance and exit
+are closed. I can fly there.
+
+[0x0460 textbox]
+I've been looking around
+from the sky.
+
+[0x04b2 textbox]
+There are groups of Digimon
+that have horns or claws.
+
+[0x0522 textbox]
+I heard they make their
+homes by carving out wood.
+
+[0x0594 textbox]
+I've been looking around
+from the sky.
+
+[0x05e6 textbox]
+In the northwest is a forest
+with buildings.
+
+[0x0644 textbox]
+It's very far.
+
+[0x066e textbox]
+I've been looking around
+from the sky.
+
+[0x06c0 textbox]
+Have you been past the Great
+Canyon? It's like a maze.
+
+[0x073a textbox]
+I've been looking around
+from the sky.
+
+[0x078c textbox]
+I can't see the middle of the
+island. I see only clouds.
+
+[0x0812 textbox]
+You heard this already.
+
+[0x0858 textbox]
+Time is slow here.
+Half a day here is
+like a day out there.
+
+[0x08de textbox]
+For those who want to rest,
+it's perfect.
+
+[0x094e textbox]
+Time goes fast in the
+Speedy Time Zone.
+It's just beyond here.
+
+[0x09d0 textbox]
+Two days pass instead
+of one there.
+
+[0x0a26 textbox]
+Your Digimon grows faster,
+but fades away faster too.
+
+[0x0aaa textbox]
+Vending Machine
+
+[0x0ad0 textbox]
+I wonder what'll come out?
+Two hund bits each?
+Should I buy it?
+
+[0x0b54 choice]
+Try
+Cancel
+
+[0x0b96 textbox]
+I don't got enough money.
+
+[0x0bec textbox]
+{color:6}Meat {color:1}came out!
+
+[0x0c24 textbox]
+I got too many Items.
+Must get rid of some.
+
+[0x0cac textbox]
+A {color:6}Small Recovery
+Floppy {color:1}came out!
+
+[0x0d0a textbox]
+I got too many Items.
+Must get rid of some.
+
+[0x0d92 textbox]
+{color:6}Steak {color:1}
+came out!
+
+[0x0dce textbox]
+I got too many Items.
+Must get rid of some.
+
+[0x0e56 textbox]
+An {color:6}MP floppy {color:1}
+came out!
+
+[0x0e9c textbox]
+I got too many Items.
+Must get rid of some.

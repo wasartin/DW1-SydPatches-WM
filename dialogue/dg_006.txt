@@ -1,0 +1,90 @@
+# SCN/DG.SCN script 6
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0122 textbox]
+I'm gonna win!
+
+[0x0150 textbox]
+Don't come here! Go away!
+
+[0x0194 textbox]
+Now I'm really angry!
+
+[0x01d0 textbox]
+Hit me and I'll hit back!
+
+[0x0214 textbox]
+Try it, if you can!
+
+[0x02f4 textbox]
+Oh, it's you, {color:6}{tamer}{color:1}.
+The bridge is fixed.
+
+[0x0348 textbox]
+I hear you're making a city.
+
+[0x0386 textbox]
+I got a request.
+I want you to help me
+just like I helped you.
+
+[0x040a textbox]
+?
+
+[0x0414 textbox]
+Making a city means
+saving this island.
+Everyone will be saved.
+
+[0x04a2 textbox]
+Does that mean you'll
+come to the city?
+
+[0x04fc textbox]
+Yes. I'll go to your city.
+
+[0x0596 textbox]
+Coelamon joins the city!
+
+[0x06b0 textbox]
+Hey, are you human?
+
+[0x06dc textbox]
+I am Coelamon,
+the fish Digimon.
+Did you come to see me?
+
+[0x0758 choice]
+Yes, we looked all over
+Now that you mention it
+
+[0x07d0 textbox]
+Ha-ha, is that so!
+
+[0x080c textbox]
+I already know what
+you want.
+
+[0x084e textbox]
+The bridge upstream is
+broken and you want to go
+across. Right?
+
+[0x08f2 textbox]
+I see.
+Fine, I'll help you.
+
+[0x093c textbox]
+Aa-ha, you've come again.
+
+[0x0a0a textbox]
+Now, walk on our heads.
+Don't worry.
+
+[0x0a7a textbox]
+Okay, here we go!
+
+[0x0b94 textbox]
+This world needs more
+teamwork. Let's meet again.

@@ -12,3 +12,6 @@ compiled/
 
 syms.txt
 .macos-toolchain
+dialogue-context.json
+__pycache__/
+.DS_Store

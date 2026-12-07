@@ -1,0 +1,68 @@
+# SCN/DG.SCN script 123
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0058 textbox]
+Hey!
+
+[0x0076 textbox]
+Haaaa!
+
+[0x0098 textbox]
+Wow!
+
+[0x00bc textbox]
+East: Elevator
+West: Danger!!
+Beware of cliff.
+
+[0x012e choice]
+Ogre Mode:ON
+Ogre Mode:OFF
+
+[0x018a textbox]
+Beware of cave-ins!
+
+[0x01f0 textbox]
+Rumor is that this is the
+road where bandits attack.
+
+[0x025e textbox]
+Alright, let's go {color:10}{partner}{color:1}.
+
+[0x02b6 textbox]
+Yoo-hoo!
+
+[0x02d2 textbox]
+Ha ha ha!
+
+[0x02ec textbox]
+Yaa-hoo!
+
+[0x034a textbox]
+Give up and leave your stuff
+here or you'll regret it!
+
+[0x03c6 textbox]
+Give up!
+
+[0x03e2 textbox]
+What?! You...
+
+[0x0404 textbox]
+It can't be!
+
+[0x0424 textbox]
+Boss, what'll we do?
+
+[0x0458 textbox]
+Don't panic! We are
+stronger and there are more
+of us! Go get 'em!
+
+[0x0530 textbox]
+I'll get even someday!
+
+[0x0570 textbox]
+Look at them go! They won't
+be back for a while.

@@ -1,0 +1,50 @@
+# SCN/DG.SCN script 156
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0042 textbox]
+We are going to remodel.
+The fee is two thous bits.
+
+[0x00be textbox]
+The style is different.
+We can't remodel.
+
+[0x011a choice]
+Do it
+No thanks
+
+[0x015a textbox]
+You don't have enough bits.
+
+[0x01a0 textbox]
+Wait a minute.
+
+[0x01d4 textbox]
+It didn't work, but...
+
+[0x0214 textbox]
+Wow, it turned into Giromon!
+
+[0x0262 textbox]
+It was successful!
+
+[0x029a textbox]
+Wow, it turned into
+MetalMamemon!
+
+[0x02e6 textbox]
+It didn't work.
+
+[0x030c textbox]
+That's awful!
+
+[0x032e textbox]
+I'm sorry...
+
+[0x0350 textbox]
+Addition, elimination!
+
+[0x0392 textbox]
+The number one goal is
+to destroy hardware.

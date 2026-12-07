@@ -1,0 +1,303 @@
+# SCN/DG.SCN script 159
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0082 textbox]
+You again! Get out of here!
+
+[0x00c8 textbox]
+Uhh...
+
+[0x00e0 textbox]
+You... you're a pest!
+Is that okay now?!
+
+[0x0154 textbox]
+You again! Get out of here
+right now!
+
+[0x01ba textbox]
+Good to see you, my friends.
+If you want to live here,
+I give you permission.
+
+[0x0260 choice]
+We want to live here
+We want to return
+
+[0x02c6 textbox]
+Hmmm, that's good. What?
+But you are analog,
+so you can't live here.
+
+[0x0356 textbox]
+We have to be together!
+
+[0x038c textbox]
+Then, get out of here
+with him!
+
+[0x03de textbox]
+What? What are you saying?
+
+[0x0422 textbox]
+He's not originally Sukamon.
+King, please return him
+to his original form!
+
+[0x04c2 textbox]
+Isn't it great that
+he became Sukamon?
+
+[0x0516 textbox]
+No, it's not very good
+right now. Please.
+
+[0x0570 textbox]
+Only way to become Sukamon
+is to try hard.
+
+[0x05cc textbox]
+He became a Sukamon
+naturally and
+that's the problem.
+
+[0x0642 textbox]
+You guys are unbelievable!
+
+[0x06aa textbox]
+Wow! King, thank you!
+
+[0x06e0 textbox]
+Get out of here right now!
+
+[0x072c textbox]
+Did you come here for
+something?
+
+[0x0774 textbox]
+Well...
+
+[0x078a textbox]
+If you have a request,
+forget it. Because
+I am King of Sukamon!
+
+[0x0810 textbox]
+I guess I won't be able
+to invite him to the city.
+
+[0x0890 textbox]
+I am collecting
+Digimon cards myself.
+
+[0x08e0 textbox]
+I really want a King of
+Sukamon card. Will you trade
+for my Etemon card?
+
+[0x0986 choice]
+Trade
+Don't trade
+
+[0x09ba textbox]
+Sorry, but I don't have it.
+
+[0x0a02 textbox]
+Wow it stinks! Is this
+Trash Pile?
+
+[0x0a4c textbox]
+I didn't know there's one
+in Digimon World.
+
+[0x0aca textbox]
+I'm glad you came.
+We welcome new friends.
+
+[0x0b26 textbox]
+Is this a community for
+the Sukamon Tribe?
+
+[0x0b82 textbox]
+Exactly. This is a paradise
+for the Sukamon Tribe,
+it's called Dust Kingdom.
+
+[0x0c20 textbox]
+King of Sukamon is here, too.
+
+[0x0c62 textbox]
+King of Sukamon...?
+
+[0x0c90 textbox]
+King of Sukamon is amazing!
+If you don't listen to him,
+you'll be digivolved!
+
+[0x0d32 textbox]
+Do you mean we turn into
+something besides Sukamon?
+
+[0x0d9e textbox]
+That means we return
+to our original form?!
+
+[0x0dfc textbox]
+Yeah, it's scary. Creepy.
+
+[0x0e36 textbox]
+I learned something useful...
+
+[0x0ea2 textbox]
+Oh, Sukamon?!
+
+[0x0ec4 textbox]
+Huh? Do you know about me?
+
+[0x0f00 textbox]
+Well, kind of.
+Do we need to take Sukamon
+to the city as well?
+
+[0x0f92 textbox]
+Wow, this is interesting!
+I've never seen anything
+like this!
+
+[0x1014 textbox]
+Oh my goodness! The poop
+are moving and talking!
+
+[0x107c textbox]
+Are you talking about me?
+I'm Sukamon...
+I'm a Mutant Digimon.
+
+[0x1100 textbox]
+You are not poop?
+
+[0x112a textbox]
+In a way, you are right,
+cuz we are made from
+Digital Waste.
+
+[0x11aa textbox]
+Should we ask him to come
+to the city, too? We
+shouldn't be prejudiced.
+
+[0x1240 textbox]
+Are you planning to
+live here?
+
+[0x1284 textbox]
+What? I never thought
+about it.
+
+[0x12ca textbox]
+Well, this is a paradise
+only for the Sukamon Tribe.
+Others can't live here.
+
+[0x136a textbox]
+Then you can't live
+in other places?
+
+[0x13ba textbox]
+Of course not!
+What do you think?
+
+[0x1404 textbox]
+I see. That's
+what I thought.
+
+[0x1446 textbox]
+Well, although you
+can't live here,
+you can look around.
+
+[0x14be textbox]
+Oh, just to look.Okay.
+
+[0x14f2 textbox]
+Oh, by the way, don't
+ever make the King mad.
+
+[0x1552 textbox]
+You'll be turned into
+something miserable by the
+King's Digivolve technique.
+
+[0x1610 textbox]
+Hey, you have too many
+Etemon cards!
+Don't do it.
+
+[0x167c textbox]
+Oh, thank you!
+
+[0x16bc textbox]
+Hey guys, are you from ...
+what-cha-ma-call-it...city?
+
+[0x172e textbox]
+This is just between
+you and me. I'm interested
+a little bit.
+
+[0x17ae textbox]
+I'll visit you guys
+there some day.
+
+[0x17fe textbox]
+Hey, guys, do you know
+the Sukamon Tribe's
+special Technique?
+
+[0x187e textbox]
+We absorb poop on the ground
+into our bodies and
+turn them into energy!
+
+[0x1916 textbox]
+Huh? This is Dust Kingdom.
+I know this is just
+a trash pile for you.
+
+[0x19a4 textbox]
+But we may find something
+useful. I saw a long rod-like
+thing over there.
+
+[0x1a4c textbox]
+Wow, it's an
+{color:6}Old Fishrod{color:1}!
+
+[0x1aba textbox]
+ {color:5}Training: Hide In Trash {color:1}
+
+[0x1af6 choice]
+Begin
+Explain
+Quit
+
+[0x1b2e choice]
+Normal
+Bonus Try
+Quit
+
+[0x1b6c textbox]
+Mental training by putting
+yourself in dirty trash.
+Max MP is greatly boosted.
+
+[0x1c0e choice]
+Explain again
+Begin
+Quit
+
+[0x1c68 textbox]
+ {color:7}Slot Game {color:1}
+Use {color:6}{triangle} {color:1}
+to match three pictures.

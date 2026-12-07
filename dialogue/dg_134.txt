@@ -1,0 +1,61 @@
+# SCN/DG.SCN script 134
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0092 textbox]
+Shaka shaka!
+
+[0x00c0 textbox]
+Shreau!
+
+[0x00e4 textbox]
+Ribbit!
+
+[0x0104 textbox]
+If we don't knock them out,
+we'll get knocked out.
+
+[0x017a textbox]
+Bird brain!
+
+[0x0198 textbox]
+Numbskull!
+
+[0x01b4 textbox]
+Dimwit!
+
+[0x01ca textbox]
+Chowder head!
+
+[0x01ec textbox]
+Dumb, dumb!
+
+[0x020a textbox]
+Eau de Geek!
+
+[0x022a textbox]
+What did you say?!
+
+[0x0254 choice]
+That gets me mad
+I'll just ignore them
+
+[0x02de textbox]
+They aren't nice!
+
+[0x034e textbox]
+Wait, what is it?
+
+[0x0396 textbox]
+!
+
+[0x03b4 textbox]
+My master is calling me.
+Come with me. Ribbit.
+
+[0x0420 textbox]
+Oh no!
+
+[0x0440 textbox]
+Ha ha ha, he's bluffing.
+I won't deal with kids.

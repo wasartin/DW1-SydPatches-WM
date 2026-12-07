@@ -1,0 +1,36 @@
+# SCN/DG.SCN script 154
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x003e textbox]
+Somebody's here! Who is it?!
+
+[0x00c4 textbox]
+He he, I'll crash the bad
+computer! He he he!
+
+[0x0284 textbox]
+He's the one... Hey!
+Hey, what are you doing?!
+
+[0x02f0 textbox]
+Yeah! I'll destroy!
+I'll destroy everything.
+All bad things!
+
+[0x04b2 textbox]
+Oh no, he's crazy.
+He is an Ultimate Digimon,
+but, we have to stop him!
+
+[0x054c textbox]
+He he he,
+I'll destroy you all!
+
+[0x06c4 textbox]
+Ugghhh! I'm losing power.
+
+[0x0702 textbox]
+We're losing electricity.
+Let's ask Andromon to stop
+the factory waste water.

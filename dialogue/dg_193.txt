@@ -1,0 +1,225 @@
+# SCN/DG.SCN script 193
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0050 textbox]
+He arrived! It worked! 
+
+[0x0094 textbox]
+A foolish human.
+Just like you said, Jiji.
+
+[0x00e8 textbox]
+Mmmm.
+
+[0x0102 textbox]
+Shhh, he's getting up.
+
+[0x0140 textbox]
+Huh? Where am I?
+
+[0x0170 textbox]
+Welcome to Digimon World!
+
+[0x01ae textbox]
+What?
+
+[0x01d0 textbox]
+Yikes!
+
+[0x01ec textbox]
+What's the matter?
+
+[0x0220 textbox]
+Who are you guys?
+
+[0x0266 textbox]
+These are Digimon.
+
+[0x0296 textbox]
+Digi... What?
+
+[0x02c0 textbox]
+Huh? I thought you knew
+about Digimon.
+
+[0x0320 textbox]
+I got it, this is a dream.
+
+[0x0364 textbox]
+It's not a dream.
+
+[0x039a textbox]
+Hey wait, you're Tokomon.
+This is a realistic dream.
+
+[0x0412 textbox]
+{color:6}{tamer}{color:1}, this isn't
+a dream, but it's not
+real either.
+
+[0x048a textbox]
+What are you talking about?
+Who are you?
+
+[0x04ea textbox]
+I am Jijimon.
+
+[0x0514 textbox]
+I don't know of any
+Digimon by that name.
+
+[0x0576 textbox]
+There are more Digimon
+than you know of.
+This is Digimon World.
+
+[0x0600 textbox]
+Digimon World?!
+
+[0x0636 textbox]
+This world is not a
+dream nor is it real.
+It's our world.
+
+[0x06b8 textbox]
+Gee... It looks too real
+to be a dream.
+
+[0x071e textbox]
+Look behind you,
+you'll see what I mean.
+
+[0x077a textbox]
+What?
+
+[0x07b6 textbox]
+Is this {color:10}{partner}{color:1}?
+
+[0x07e2 textbox]
+I remember now! I got sucked
+into that Digimon key chain.
+
+[0x0864 textbox]
+That's right.
+
+[0x0892 textbox]
+Why am I here?
+
+[0x08be textbox]
+Come to my house,
+I'll explain.
+
+[0x0a62 textbox]
+I invited you here
+to save us.
+
+[0x0aaa textbox]
+Save you from what?
+
+[0x0ae0 textbox]
+We are in File City, it's
+the center of File Island.
+
+[0x0b58 textbox]
+A city? Here?
+
+[0x0b86 textbox]
+Well, it was a city.
+There used to be all kinds of
+Digimon who lived here.
+
+[0x0c2e textbox]
+Digimon started to lose heart
+and moved out of the city.
+
+[0x0ca6 textbox]
+What do you mean?
+
+[0x0cdc textbox]
+I'm not sure what caused it.
+Digimon started losing their
+speaking skills.
+
+[0x0d84 textbox]
+Some of them still talk, but
+they all forgot that they
+lived here.
+
+[0x0e14 textbox]
+That's what you meant
+by losing heart.
+
+[0x0e70 textbox]
+It's dangerous if
+we do nothing.
+
+[0x0ebc textbox]
+But why me?
+
+[0x0ee2 textbox]
+You are good at raising
+Digimon, right?
+
+[0x0f3c textbox]
+I'm good at it, alright!
+
+[0x0f7c textbox]
+Don't you realize that
+you're speaking Digimon?
+
+[0x0fe6 textbox]
+Huh? No way. I'm speaking
+plain old English.
+
+[0x104e textbox]
+To us, it sounds like Digimon.
+
+[0x10a2 textbox]
+That's right!
+
+[0x10d4 textbox]
+In this world, your love
+for Digimon will give
+you strength.
+
+[0x1158 textbox]
+Thanks.
+
+[0x1176 textbox]
+That's why I chose you.
+You can rally all the
+Digimon on the island!
+
+[0x120a textbox]
+What?
+
+[0x121c textbox]
+Hmm?
+
+[0x122c textbox]
+You can count on me!
+
+[0x126c textbox]
+Alright!
+
+[0x1294 textbox]
+Thanks, you're our only hope.
+
+[0x12da textbox]
+Where do I start?
+
+[0x130c textbox]
+Take {color:10}{partner}{color:1} and
+explore the island.
+
+[0x1360 textbox]
+Find the cause of this
+danger and get Digimon
+to come back.
+
+[0x13f6 textbox]
+Let's go {color:10}{partner}{color:1}!
+
+[0x1444 textbox]
+Wait, I haven't finished yet.

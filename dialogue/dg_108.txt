@@ -1,0 +1,348 @@
+# SCN/DG.SCN script 108
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x004e textbox]
+{color:5}Training:
+Boulder Moving, revision {color:1}
+
+[0x00a4 textbox]
+{color:5}Training:
+Boulder Moving {color:1}
+
+[0x00e0 choice]
+Begin
+Explain
+Quit
+
+[0x0116 choice]
+Normal
+Bonus Try
+Quit
+
+[0x0152 textbox]
+Boost power by pushing
+against boulder. Boosts Max
+HP and Offensive Power.
+
+[0x01ec choice]
+Explain again
+Begin
+Quit
+
+[0x0246 textbox]
+{color:7}Slot Game {color:1}
+Use {color:6}{triangle} {color:1}
+to match three pictures.
+
+[0x02d6 textbox]
+{color:5}Training:
+Waterfall, revision {color:1}
+
+[0x0322 textbox]
+{color:5}Training: Waterfall {color:1}
+
+[0x0354 choice]
+Begin
+Explain
+Quit
+
+[0x038c choice]
+Normal
+Bonus Try
+Quit
+
+[0x03ca textbox]
+Get hit by Waterfall.
+Boosts maximum MP
+and Defensive Power.
+
+[0x0448 choice]
+Explain again
+Begin
+Quit
+
+[0x04a2 textbox]
+{color:7}Slot Game {color:1}
+Use {color:6}{triangle} {color:1}
+to match three pictures.
+
+[0x0532 textbox]
+{color:5}Training:
+Tree Striking, revise {color:1}
+
+[0x0582 textbox]
+{color:5}Training: Tree Striking {color:1}
+
+[0x05bc choice]
+Begin
+Explain
+Quit
+
+[0x05f4 choice]
+Normal
+Bonus Try
+Quit
+
+[0x0632 textbox]
+Strike a tree for practice.
+Greatly boosts Offensive
+Power and Speed.
+
+[0x06c2 choice]
+Explain again
+Begin
+Quit
+
+[0x071c textbox]
+{color:7}Slot Game {color:1}
+Use {color:6}{triangle} {color:1}
+to match three pictures
+
+[0x07aa textbox]
+{color:5}Training: Punching Glove,
+revision {color:1}
+
+[0x0800 textbox]
+{color:5}Training: Punching Glove {color:1}
+
+[0x083c choice]
+Begin
+Explain
+Quit
+
+[0x0874 choice]
+Normal
+Bonus Try
+Quit
+
+[0x08b2 textbox]
+Gain strength with punching
+machine. Boosts Defensive
+Power and Brains.
+
+[0x0946 choice]
+Explain again
+Begin
+Quit
+
+[0x09a0 textbox]
+{color:7}Slot Game {color:1}
+Use {color:6}{triangle} {color:1}
+to match three pictures.
+
+[0x0a30 textbox]
+{color:5}Training:
+Running, revision {color:1}
+
+[0x0a78 textbox]
+{color:5}Training: Running {color:1}
+
+[0x0aa6 choice]
+Begin
+Explain
+Quit
+
+[0x0ade choice]
+Normal
+Bonus Try
+Quit
+
+[0x0b1c textbox]
+Run around course.
+Greatly boosts
+Speed and Max HP.
+
+[0x0b88 choice]
+Explain again
+Begin
+Quit
+
+[0x0be2 textbox]
+{color:7}Slot Game {color:1}
+Use {color:6}{triangle} {color:1}
+to match three pictures.
+
+[0x0c72 textbox]
+{color:5}Training:
+{color:6}{tamer}{color:1}'s {color:5}Classroom,
+revision {color:1}
+
+[0x0ccc textbox]
+{color:5}Training:
+{color:6}{tamer}{color:1}'s {color:5}Classroom {color:1}
+
+[0x0d0c choice]
+Begin
+Explain
+Quit
+
+[0x0d44 choice]
+Normal
+Bonus Try
+Quit
+
+[0x0d82 textbox]
+{color:6}{tamer}{color:1} will teach many
+things. Boosts
+Brains and Max MP.
+
+[0x0df2 choice]
+Explain again
+Begin
+Quit
+
+[0x0e4c textbox]
+{color:7}Slot Game {color:1}
+Use {color:6}{triangle} {color:1}
+to match three pictures.
+
+[0x0ece textbox]
+Hey, here's new info.
+
+[0x0efe textbox]
+For Fresh or In-Training
+Digimon, try to repeat
+the same training.
+
+[0x0f88 textbox]
+Something good will happen.
+
+[0x0fd4 textbox]
+Here's new info.
+
+[0x0ffa textbox]
+For Bonus try, if you line
+up the same pictures, his
+ability is boosted greatly.
+
+[0x10b0 textbox]
+Oh, I was supposed to
+talk about Techniques.
+
+[0x110e textbox]
+Techniques that an enemy
+uses can be mastered
+if you win a battle.
+
+[0x1198 textbox]
+But Techniques are limited
+to those which can be
+added at that time.
+
+[0x1226 textbox]
+You can't master everything.
+But battling is the fastest
+way to master Techniques.
+
+[0x12d0 textbox]
+You can also master them thru
+training, but chances are low.
+
+[0x134e textbox]
+When you get smarter, take
+{color:6}{tamer}{color:1}'s classroom and you
+may learn a Technique.
+
+[0x13e6 textbox]
+Chances of you learning are
+low, so don't expect too much.
+Train with balance!
+
+[0x148c textbox]
+Hey, I'm Koromon.
+Jiji told me to tell you
+about training.
+
+[0x1506 textbox]
+Wanna ask me something?
+
+[0x153c choice]
+What training?
+Teach me how to train
+No, nothing
+
+[0x15b2 textbox]
+If you train here,
+you can boost your
+Digimon's abilities.
+
+[0x162c textbox]
+Training makes you tired,
+but you'll get more out of
+it than actual battle.
+
+[0x16c8 textbox]
+Also, though very rare, you
+can master new Techniques.
+
+[0x173a textbox]
+I'll tell you more about
+Techniques next time.
+
+[0x17a0 textbox]
+There are six training
+stations here and they
+have signs near by.
+
+[0x182a textbox]
+Try pushing {color:6}{triangle} {color:1}
+in front of the sign.
+
+[0x187c textbox]
+Read the signs, and you'll
+know which abilities
+you can boost.
+
+[0x18fe textbox]
+Depending on your Digimon's
+Specialty, some abilities are
+boosted more than others.
+
+[0x19aa textbox]
+You won't know for sure
+until you try though.
+
+[0x1a0a textbox]
+After 'Begin'
+choose 'Normal' and
+train for one hour.
+
+[0x1a7a textbox]
+While training, with
+{color:5}{cross} {color:1}you can
+fast forward time.
+
+[0x1ae6 textbox]
+Oh yeah, I have to tell you
+about 'Bonus Try'.
+
+[0x1b48 textbox]
+If successful, Bonus Try
+greatly boosts your power,
+but little if you fail.
+
+[0x1be4 textbox]
+Try it once and you'll see.
+
+[0x1c24 textbox]
+Well, I'll get more new
+info for you soon.
+
+[0x1d7c textbox]
+I've been to the city. But
+it was too city-like for
+me, so I came here.
+
+[0x1e10 textbox]
+I modified the equipment.
+It's better now. Train hard!
+
+[0x1e86 textbox]
+I've been to the city. But
+it was too city-like for
+me, so I came here.
+
+[0x1f1a textbox]
+I modified the equipment.
+It's better now. Train hard!

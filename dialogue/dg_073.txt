@@ -1,0 +1,48 @@
+# SCN/DG.SCN script 73
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x00cc textbox]
+What is it?
+
+[0x00f4 textbox]
+HELP ME!
+
+[0x0114 textbox]
+He's in trouble,
+I gotta help him!
+
+[0x0174 textbox]
+{color:7}??? {color:1}
+Pick on someone
+your own size!
+
+[0x01e4 textbox]
+Who is that?
+
+[0x0270 textbox]
+Are you alright?
+
+[0x0298 textbox]
+Thank you.
+
+[0x02b4 textbox]
+Call me anytime you're
+in trouble. I will
+come right away!
+
+[0x032e textbox]
+See you again!
+
+[0x035e textbox]
+Hey, wait up!
+
+[0x039a textbox]
+He's like a hero.
+He gets all the credit.
+
+[0x0404 textbox]
+This is my house. Leave!
+
+[0x044a textbox]
+I'm Sharmamon. Who are you?

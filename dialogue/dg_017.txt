@@ -1,0 +1,30 @@
+# SCN/DG.SCN script 17
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0028 textbox]
+Shaaa Shaaa!
+
+[0x0056 textbox]
+Boom, boom!
+
+[0x0082 textbox]
+Ha ha, are you alright?
+
+[0x00c6 textbox]
+Hmmm?
+
+[0x00e6 textbox]
+Oh! Ha ha ha!
+
+[0x0116 textbox]
+Jungle Mojya.
+
+[0x0156 textbox]
+{color:3}Warning {color:1}
+I will shoot any trespassers:
+Centarumon
+
+[0x01c8 textbox]
+I have moved. New address,
+File City: Centarumon

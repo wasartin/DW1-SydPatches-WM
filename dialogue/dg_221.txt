@@ -1,0 +1,357 @@
+# SCN/DG.SCN script 221
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x001e textbox]
+{color:6}{tamer}{color:1}, you did it!
+
+[0x0044 textbox]
+Agumon came to the city.
+He started a business
+over there.
+
+[0x00be textbox]
+Hopefully more Digimon
+will be like him!
+
+[0x012c textbox]
+Palmon came here, and plans
+to expand the Meat field.
+
+[0x019c textbox]
+Then we can get lots of Meat!
+
+[0x01f4 textbox]
+Kunemon came here, and
+wants to eat grass.
+
+[0x024e textbox]
+I hope he'll eat the weeds!
+
+[0x02a2 textbox]
+Centarumon came here, and
+plans to open up a clinic.
+
+[0x0310 textbox]
+No more worrying about
+getting sick or hurt!
+
+[0x0386 textbox]
+Coelamon came here and
+he wants to start a shop.
+
+[0x03ec textbox]
+The city will flourish!
+
+[0x0438 textbox]
+Betamon came here and said
+he'd like to start a shop.
+
+[0x04a8 textbox]
+The city will flourish!
+
+[0x04f4 textbox]
+Bakemon came here and said
+something I didn't understand.
+
+[0x056c textbox]
+Yes, well that's okay.
+
+[0x05b6 textbox]
+Vegiemon came here. He plans
+to expand the Meat field more.
+
+[0x0632 textbox]
+No more worries about food.
+
+[0x0686 textbox]
+Tyrannomon came here and
+said his cooking is the best.
+
+[0x06f8 textbox]
+Well, it has its appeal.
+
+[0x0746 textbox]
+Meramon came here and said
+that he is the chief of flames.
+
+[0x07c0 textbox]
+He's fueled with motivation!
+
+[0x0816 textbox]
+Frigimon came here and said
+something about snacks.
+
+[0x0882 textbox]
+I love snacks.
+
+[0x08bc textbox]
+Garurumon came here and
+said that he can cook.
+
+[0x091e textbox]
+He's quite skillful.
+
+[0x0964 textbox]
+Birdramon came saying
+he will be a Messenger.
+
+[0x09c4 textbox]
+Sounds good.
+
+[0x09fa textbox]
+Shellmon came here saying
+he will build bulletin boards.
+
+[0x0a70 textbox]
+A step towards
+an information society!
+
+[0x0ada textbox]
+Elecmon came here and will
+turn on the electricity.
+
+[0x0b46 textbox]
+I hope the city is well lit.
+
+[0x0b9c textbox]
+Kokatorimon came here and
+talked about making a statue.
+
+[0x0c10 textbox]
+A place where you can relax.
+
+[0x0c66 textbox]
+Monochromon came here talking
+about working as an{raw:0000}? talking
+Item Shop manager.
+
+[0x0d08 textbox]
+He's a professional.
+
+[0x0d4e textbox]
+Unimon came here talking
+about being useful in business.
+
+[0x0dc4 textbox]
+A good attitude to have.
+
+[0x0e12 textbox]
+Patamon came here asking
+about interesting jobs.
+
+[0x0e78 textbox]
+I suggested an Item Shop.
+
+[0x0ec8 textbox]
+Biyomon came here asking
+about jobs that I'd recommend.
+
+[0x0f3c textbox]
+I suggested an Item Shop.
+
+[0x0f8c textbox]
+Greymon came here talking
+about making an Arena.
+
+[0x0ff2 textbox]
+I definitely want
+to see that.
+
+[0x104c textbox]
+Penguinmon came here
+talking about making
+a Curling stadium.
+
+[0x10ca textbox]
+We're getting a big variety.
+
+[0x1120 textbox]
+Angemon came here talked
+about recording
+conversations.
+
+[0x1194 textbox]
+He's close by.
+
+[0x11ce textbox]
+Drimogemon came here and
+talked about making treasure
+hunting a full-time job.
+
+[0x1270 textbox]
+A big job!
+
+[0x12a2 textbox]
+Gabumon came here and
+talked about being worried
+over doing something.
+
+[0x1334 textbox]
+I told him to choose
+a large scale job.
+
+[0x13a0 textbox]
+Ninjamon came here and
+talked about training.
+
+[0x1400 textbox]
+It's good to see hard workers.
+
+[0x145a textbox]
+Whamon came here talking
+about taking the
+place of a ferry boat.
+
+[0x14e0 textbox]
+Great!
+
+[0x150a textbox]
+Mojyamon came here taking
+about opening
+an Everything Shop.
+
+[0x1586 textbox]
+Something is different
+about it, though.
+
+[0x15f4 textbox]
+Mamemon came here talking
+about selling treasured Items.
+
+[0x166a textbox]
+I wonder what
+'treasured' means?
+
+[0x16c8 textbox]
+Numemon came here talking
+about opening a shop.
+but it's a secret.
+
+[0x1752 textbox]
+It's no longer a secret.
+
+[0x17a0 textbox]
+Kabuterimon came here talking
+about training and remodeling.
+
+[0x181e textbox]
+Did he go to the Green Gym?
+
+[0x1872 textbox]
+Kuwagamon came here asking
+where Kabuterimon is.
+
+[0x18d8 textbox]
+Where did he go?
+
+[0x1916 textbox]
+Giromon came here and said
+to make a request!
+
+[0x1976 textbox]
+So make a request.
+
+[0x19b8 textbox]
+Ogremon came here, and
+asked me to buy his arm.
+
+[0x1a1c textbox]
+His eyes were glaring!
+
+[0x1a66 textbox]
+Leomon came here and asked
+a lot about the city.
+
+[0x1acc textbox]
+It seems the Savanna Patrol
+is still going!
+
+[0x1b40 textbox]
+Piximon came here, and asked:
+'Mister, do you want a
+secret item?'
+
+[0x1bca textbox]
+He worries me.
+
+[0x1c04 textbox]
+Etemon came here talking
+about opening a cool shop.
+
+[0x1c70 textbox]
+Sounds suspicious.
+
+[0x1cb2 textbox]
+MetalMamemon came here
+asking if there were any jobs
+that compete with {color:6}{tamer}{color:1}.
+
+[0x1d4e textbox]
+He's got competitive spirit.
+
+[0x1da4 textbox]
+Vademon came here, and
+wait, did he come?
+
+[0x1dfc textbox]
+I can't seem to remember.
+
+[0x1e4c textbox]
+MetalGreymon came here
+and talked about modeling
+
+[0x1eb2 textbox]
+Thinks he's big stuff!
+
+[0x1efc textbox]
+Nanimon came and then left.
+
+[0x1f38 textbox]
+I wonder where he is?
+
+[0x1f80 textbox]
+Monzaemon came here or
+should I say his outer shell
+suddenly appeared.
+
+[0x2012 textbox]
+He decided to leave it at home.
+
+[0x206e textbox]
+Devimon came here talking
+about a really fantastic Item.
+
+[0x20e4 textbox]
+I guess it's fantastic.
+
+[0x2130 textbox]
+Airdramon is healed now,
+and talked about working.
+
+[0x219a textbox]
+It's good he's back to normal.
+
+[0x21f4 textbox]
+Digitamamon came here and
+left at the speed of light.
+
+[0x2264 textbox]
+He's still somewhere
+in the city.
+
+[0x22c4 textbox]
+SkullGreymon came here,
+saying he'll compete
+in the Arena.
+
+[0x233e textbox]
+Myotismon interpreted for me.
+
+[0x2396 textbox]
+Andromon came here,
+saying it was nice to meet.
+
+[0x23fa textbox]
+He can't seem to
+stay for a very long.

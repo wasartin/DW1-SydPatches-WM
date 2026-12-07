@@ -1,0 +1,71 @@
+# SCN/DG.SCN script 48
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x004e textbox]
+Ah!
+
+[0x006a textbox]
+Ah!
+
+[0x0096 textbox]
+Is the elevator causing
+the ground to rise?
+
+[0x0102 choice]
+Get in
+Don't get in
+
+[0x0190 textbox]
+Hey!
+
+[0x01b0 textbox]
+What?
+
+[0x01c0 textbox]
+Did you come here to lose?
+
+[0x0208 textbox]
+That's my line!
+
+[0x0232 textbox]
+I'm holding nothing back
+this time. I'll make you cry!
+
+[0x02d6 textbox]
+Wow!
+
+[0x02e6 textbox]
+Oh no!
+
+[0x0312 textbox]
+Darn it!
+
+[0x03b6 textbox]
+What is it?
+
+[0x0460 textbox]
+Bye, dumb guys!
+
+[0x0496 textbox]
+Darn, he got away!
+
+[0x04de textbox]
+There is an escape elevator.
+Chasing him will do no good.
+
+[0x05a8 textbox]
+Who are you?
+
+[0x05c8 textbox]
+Who am I? Who are you?
+
+[0x0672 textbox]
+I got a {color:4}Dimensional
+Key Chain{color:1}!
+I can carry twenty Items!
+
+[0x0722 textbox]
+I got a {color:4}Dimensional
+Key Chain{color:1}!
+I can carry thirty Items!

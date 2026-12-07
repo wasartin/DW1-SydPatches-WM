@@ -1,0 +1,208 @@
+# SCN/DG.SCN script 206
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0034 textbox]
+Hey, do you want to play a
+match with me? If you win,
+I'll do whatever you say.
+
+[0x00da textbox]
+What kind of match?
+
+[0x0108 textbox]
+What I call...
+Digimon Curling! 
+I'll tell you more inside.
+
+[0x0186 textbox]
+Hmm, what happens if I lose?
+
+[0x01c6 textbox]
+Nothing the first time.
+But next time you have to
+give me a fish first.
+
+[0x025c textbox]
+Then if I win, you come to
+the city with me. OK?{raw:0000}? to
+Then, let's do it.
+
+[0x02f4 textbox]
+Alright, that's fine. 
+Let's go inside.
+
+[0x0384 textbox]
+Hey, do you want to play a
+match with me? Give me a
+fish and you can play me.
+
+[0x0426 choice]
+I'll get you
+No thanks
+
+[0x0474 textbox]
+Hey bro! I made a
+skating rink here.
+
+[0x04c2 textbox]
+One fish for one match.
+But if you win, I'll give
+you a nice prize.
+
+[0x0554 textbox]
+Hey dude, don't you want to
+have a match with me? You can
+challenge me with one fish.
+
+[0x0606 choice]
+You're on
+No thanks
+
+[0x0642 textbox]
+Shoot, that's no fun.
+
+[0x0676 textbox]
+Give me a fish!
+
+[0x06ae textbox]
+I don't got anything now...
+
+[0x0738 textbox]
+Oh no, giving you this
+doesn't do any good.
+
+[0x079a textbox]
+Wow, it looks tasty. Ooops,
+we have to have a match first.
+Let's go inside.
+
+[0x0842 textbox]
+Oh come on, dude.
+Why don't you go fishing
+at Dragon Eye Lake.
+
+[0x08d6 textbox]
+Sorry bro. Come back again
+to challenge me. And don't
+forget to bring another fish.
+
+[0x0992 textbox]
+Impressive! Perfect score!
+Are you by any chance...
+a professional?
+
+[0x0a34 textbox]
+{color:7}Congratulations!
+Here's a Medal for your
+great competition! {color:1}
+
+[0x0ab8 textbox]
+Amazing dude. I lost a
+match for the first time.
+
+[0x0b20 textbox]
+Alright, now come to the city
+with me as you promised.
+
+[0x0b94 textbox]
+Oh well, I guess I have to.
+But I already decided what
+I'm going to do in the city.
+
+[0x0c7a textbox]
+Penguinmon joins the city!
+
+[0x0cd2 textbox]
+Sorry bro. Come back again
+to challenge me. And don't
+forget to bring a fish.
+
+[0x0d82 textbox]
+Impressive! Perfect score!
+Are you by any chance...
+a professional?
+
+[0x0e24 textbox]
+{color:7}Congratulations!
+Here's a Medal for your
+great competition! {color:1}
+
+[0x0ea8 textbox]
+Wow, you're amazing, man. 
+I lost again.
+
+[0x0f00 textbox]
+Well, what can I say.
+Here's your prize.
+
+[0x0ff8 textbox]
+You have too many Items!
+
+[0x103c textbox]
+I got a {color:6}{item:110}{color:1}!
+
+[0x106a textbox]
+Hey {color:6}{tamer}{color:1}. I'm watching
+the shop now as a favor for
+Penguinmon.
+
+[0x10ea textbox]
+Have a match with me!
+If you win, I'll give you my
+special prize. How's that?
+
+[0x118c choice]
+Alright, let's do it
+No thanks
+
+[0x11da textbox]
+Let me get the fish
+before the match.
+
+[0x123e textbox]
+Oh, I don't have
+anything right now.
+
+[0x12da textbox]
+Giving this to you
+won't do any good.
+
+[0x1330 textbox]
+Well, this time, I'm gonna
+win. Let's go inside.
+
+[0x13a2 textbox]
+I can't have a match
+without a fish. Come back
+again some other time.
+
+[0x1436 textbox]
+What? Are you
+turning me down?
+
+[0x1488 textbox]
+If you want to win against
+me, you better use your head!
+I'll see you again someday.
+
+[0x1546 textbox]
+You got a perfect score
+against me!! Are you
+a Curling genius?!
+
+[0x15e0 textbox]
+{color:7}Congratulations!
+Here's a Medal for your
+great competition! {color:1}
+
+[0x1664 textbox]
+You are good, {color:6}{tamer}{color:1}!
+Here's the prize
+I promised you!
+
+[0x17a2 textbox]
+You have too many Items.
+
+[0x17e6 textbox]
+I got a {color:6}{item:110}{color:1}!

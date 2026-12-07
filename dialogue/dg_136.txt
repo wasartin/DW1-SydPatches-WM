@@ -1,0 +1,95 @@
+# SCN/DG.SCN script 136
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x014c textbox]
+I hear a voice coming from
+behind. The voice is...!
+
+[0x01f6 textbox]
+Wait!
+
+[0x0208 textbox]
+Why should I wait?!
+
+[0x023e textbox]
+Ha ha ha!
+
+[0x02bc textbox]
+Wow, what a surprise!
+
+[0x02ee textbox]
+Whamon, nice! Wow!
+
+[0x033e textbox]
+Give up!
+
+[0x0364 textbox]
+Ugghh!
+
+[0x0378 textbox]
+Come to the city and work,
+so you can repay your sins.
+
+[0x03ec textbox]
+Alright, got it.
+I'll go to the city.
+
+[0x0452 textbox]
+Ha ha ha, Just kidding! Bye.
+
+[0x08fa textbox]
+Darn, he tricked me!
+
+[0x092a textbox]
+Well, we got the cave back.
+I guess it's OK.
+
+[0x099a textbox]
+I think this cave is OK now.
+
+[0x09da textbox]
+You seem to be a really nice
+person. I'm sure they'll
+realize their mistake someday.
+
+[0x0a8a textbox]
+I'll give you my treasure.
+It's in the back.
+
+[0x0aea textbox]
+Wait, wait.
+That's your treasure, right?
+I can't accept it.
+
+[0x0b68 textbox]
+No, I don't need it. I want
+to go to your city.
+
+[0x0bce textbox]
+Then what did we have to
+get this cave back for?
+For nothing...?
+
+[0x0c56 textbox]
+I'm sorry, but I really
+want to help you now.
+
+[0x0cb8 textbox]
+I see. Thanks.
+You're really nice.
+
+[0x0d04 textbox]
+I'm going straight to
+the city. I'll give you
+a ride if you want.
+
+[0x0d92 textbox]
+Whamon joins the city!
+
+[0x0dd4 textbox]
+Going back to the city?
+
+[0x0e0a choice]
+I'm going back
+I'm not
