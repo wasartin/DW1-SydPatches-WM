@@ -38,6 +38,9 @@ stat changes in `asm/EvoReqs.asm` and `asm/EvoGains.asm`.
 
 ### Evolution page on GitHub Pages
 
+**[Open the evolution tree](https://wasartin.github.io/DW1-SydPatches-WM/)**: what evolves into what, and what each
+evolution takes.
+
 `make pages` writes a read-only copy of the evolution page to `docs/` (the page, its data as `evolution.json`, no
 editing). `make pages-preview` builds it and serves it at http://localhost:8766 so you can check it first.
 
