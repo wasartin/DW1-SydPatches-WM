@@ -18,6 +18,7 @@ from urllib.parse import parse_qs, urlparse
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, os.path.join(ROOT, "tools", "scripts"))
+import dw1cards  # noqa: E402
 import dw1context  # noqa: E402
 import dw1evolution  # noqa: E402
 import dw1script as d  # noqa: E402
@@ -252,6 +253,7 @@ def main():
     if not os.path.exists(os.path.join(EXTRACT, "SCN", "DG.SCN")):
         sys.exit("Extract a US Digimon World disc with bash extract.sh <disc.bin> first.")
     Handler.project = Project()
+    dw1cards.export(os.path.join(HERE, "static", "pictures"))  # Digimon card art for the evolution page
     try:
         server = ThreadingHTTPServer(("127.0.0.1", args.port), Handler)
     except OSError:

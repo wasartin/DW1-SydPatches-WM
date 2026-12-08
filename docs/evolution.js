@@ -21,6 +21,15 @@ const nameOf = (id) => state.byId.get(id)?.name ?? `#${id}`;
 const levelIndex = (d) => LEVELS.indexOf(d.level);
 const tree = () => state.data.digimon.filter((d) => d.inTree);
 
+/** The Digimon's card art, or its initials for the Digimon that have no card (Fresh, In-Training, most Rookies). */
+function picture(d, size) {
+  if (d.picture) {
+    return el("img", { class: `pic ${size}`, src: `pictures/${d.id}.png`, alt: "", loading: "lazy", draggable: "false" });
+  }
+  return el("span", { class: `pic ${size} none t-${d.type.toLowerCase()}`, title: "No card picture in the game" },
+    d.name.slice(0, 2));
+}
+
 // The editor server answers /api/evolution. The static copy made by `make pages` (for GitHub Pages) has no server:
 // its <body data-static> tells the page to read evolution.json next to it and hide editing.
 async function load() {
@@ -92,8 +101,8 @@ function renderTree() {
         id: `d-${d.id}`,
         title: `${d.name} · ${d.level} · ${d.type}`,
         onclick: (e) => { e.stopPropagation(); select(d.id); },
-      }, el("span", { class: "nm" }, d.name),
-        d.items.length ? el("span", { class: "badge", title: `Item: ${d.items.join(", ")}` }, "item") : null,
+      }, picture(d, "sm"), el("span", { class: "nm" }, d.name),
+        d.items.length ? el("span", { class: "badge", title: `Evolution item: ${d.items.join(", ")}` }, "◆") : null,
         d.special.length ? el("span", { class: "badge sp", title: "Has a special evolution" }, "★") : null));
     }
     host.append(column);
@@ -186,9 +195,10 @@ function renderList() {
         href: `#${d.id}`,
       });
       const itemMatch = q && !d.name.toLowerCase().includes(q) ? d.items.find((i) => i.toLowerCase().includes(q)) : "";
-      item.innerHTML = `<div class="row"><span class="evo-dot t-${d.type.toLowerCase()}"></span>
+      item.innerHTML = `<div class="row"><span class="pic-slot"></span>
         <span>${d.name}</span><span class="count">${d.type}</span></div>
         ${itemMatch ? `<div class="preview">item: ${itemMatch}</div>` : ""}`;
+      item.querySelector(".pic-slot").replaceWith(picture(d, "xs"));
       list.append(item);
     }
   }
@@ -229,7 +239,11 @@ function bonusCheck(r) {
   if (r.happiness !== -1) out.push(`happiness ≥ ${r.happiness}`);
   if (r.battles !== -1) out.push((r.flags & 1) ? `at most ${r.battles} battles` : `${r.battles}+ battles`);
   if (r.techs !== -1) out.push(`${r.techs}+ techniques learned`);
-  return out.length ? [out.join(" · "), ""] : ["none listed", "never"];
+  // values every partner meets: discipline runs 0 to 100, happiness -100 to 100, battles and techniques from 0
+  const trivial = (r.discipline !== -1 && r.discipline <= 0) || (r.happiness !== -1 && r.happiness <= -100) ||
+    (r.battles !== -1 && !(r.flags & 1) && r.battles <= 0) || (r.techs !== -1 && r.techs <= 0);
+  if (!out.length) return ["none listed", "never"];
+  return [out.join(" · "), trivial ? "always" : ""];
 }
 
 function chip(id, extra = "") {
@@ -252,11 +266,13 @@ function renderContext() {
   const rules = state.data.rules;
 
   ctx.append(el("div", { class: "ctx-section evo-head" },
-    el("h2", {}, d.name),
-    el("div", { class: "chips" },
-      el("span", { class: "chip" }, d.level),
-      el("span", { class: `chip t-${d.type.toLowerCase()}` }, d.type),
-      el("span", { class: "chip mono" }, `#${d.id}`))));
+    picture(d, "lg"),
+    el("div", {},
+      el("h2", {}, d.name),
+      el("div", { class: "chips" },
+        el("span", { class: "chip" }, d.level),
+        el("span", { class: `chip t-${d.type.toLowerCase()}` }, d.type),
+        el("span", { class: "chip mono" }, `#${d.id}`)))));
 
   // what it becomes
   const specialsOut = specialEdges().filter(([f]) => f === d.id);
