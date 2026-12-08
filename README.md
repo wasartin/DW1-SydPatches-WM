@@ -28,11 +28,27 @@ make extract DISC='/path/to/Digimon World (USA).bin'
 make check                                   # tools and extracted files in place?
 make build                                   # build DigimonWorldPatched.bin/.cue
 make play                                    # build, then open it in OpenEmu
-make editor                                  # dialogue editor at http://localhost:8765
+make editor                                  # dialogue + evolution editor at http://localhost:8765
 make verify                                  # self-checks
 ```
 
 Dialogue editing is described in [dialogue/README.md](dialogue/README.md).
+The editor's Evolution tab shows the evolution tree, what each evolution needs, and lets you edit the requirements and
+stat changes in `asm/EvoReqs.asm` and `asm/EvoGains.asm`.
+
+### Evolution page on GitHub Pages
+
+`make pages` writes a read-only copy of the evolution page to `docs/` (the page, its data as `evolution.json`, no
+editing). `make pages-preview` builds it and serves it at http://localhost:8766 so you can check it first.
+
+To publish it from your own fork:
+
+1. Run `make pages` and commit `docs/`. Run it again whenever the evolution tables change.
+2. Push to your fork, then on GitHub open Settings → Pages, pick "Deploy from a branch", your branch and the `/docs`
+   folder.
+3. The page appears at `https://<your-user>.github.io/<repo>/` after a minute.
+
+Only the evolution page is exported. The dialogue page is left out because it would publish the game's script text.
 
 # Contact
 

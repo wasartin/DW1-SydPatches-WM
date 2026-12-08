@@ -12,7 +12,7 @@ SCN      := extract/DIGIMON/SCN
 
 .DEFAULT_GOAL := help
 .PHONY: help setup extract build rebuild editor play open verify dialogue-verify dialogue-extract \
-        context check clean clean-tests
+        context check clean clean-tests pages pages-preview
 
 help: ## Show this list
 	@echo "Digimon World patches"
@@ -62,7 +62,7 @@ open: ## Open the last built disc in OpenEmu without building
 # ---------------------------------------------------------------------------------------------------------------------
 # dialogue
 
-editor: ## Start the dialogue editor at http://localhost:8765
+editor: ## Start the dialogue and evolution editor at http://localhost:8765
 	$(PYTHON) tools/dialogue-editor/server.py --port $(PORT)
 
 verify: dialogue-verify ## Run the self-checks
@@ -88,3 +88,13 @@ clean: ## Remove build output (work/, compiled/, syms.txt), keeps extract/ and t
 
 clean-tests: ## Remove the test discs (DigimonWorldEndingTest/, DigimonWorldDialogueTest/)
 	rm -rf DigimonWorldEndingTest DigimonWorldDialogueTest
+
+# ---------------------------------------------------------------------------------------------------------------------
+# static site
+
+pages: ## Write a read-only copy of the evolution page to docs/ for GitHub Pages
+	$(PYTHON) tools/scripts/build_pages.py docs
+
+pages-preview: pages ## Build docs/ and serve it at http://localhost:8766 to check it like GitHub Pages would
+	@echo "Serving docs/ at http://localhost:8766 (Ctrl+C to stop)"
+	$(PYTHON) -m http.server 8766 --directory docs

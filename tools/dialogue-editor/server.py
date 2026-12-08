@@ -1,4 +1,4 @@
-"""Local web editor for the dialogue files in dialogue/.
+"""Local web editor for the dialogue files in dialogue/ and the evolution tables in asm/Evo*.asm.
 
     python3 tools/dialogue-editor/server.py [--port 8765]
 
@@ -19,6 +19,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, os.path.join(ROOT, "tools", "scripts"))
 import dw1context  # noqa: E402
+import dw1evolution  # noqa: E402
 import dw1script as d  # noqa: E402
 
 EXTRACT = os.path.join(ROOT, "extract", "DIGIMON")
@@ -161,6 +162,17 @@ class Project:
         return out
 
 
+def save_evolution(digimon_id, body):
+    """body: {"reqs": {field: value}, "gains": {field: value}}, written to asm/EvoReqs.asm and asm/EvoGains.asm."""
+    try:
+        for kind in ("reqs", "gains"):
+            if body.get(kind):
+                dw1evolution.save_block(kind, digimon_id, body[kind])
+    except (ValueError, TypeError) as e:
+        return {"ok": False, "error": str(e)}
+    return {"ok": True}
+
+
 class Handler(SimpleHTTPRequestHandler):
     project = None
 
@@ -197,6 +209,8 @@ class Handler(SimpleHTTPRequestHandler):
                 return self.send_json(self.project.index())
             if url.path.startswith("/api/script/"):
                 return self.send_json(self.project.script(self.name_from(url.path)))
+            if url.path == "/api/evolution":
+                return self.send_json(dw1evolution.build())
             if url.path == "/api/search":
                 q = parse_qs(url.query).get("q", [""])[0]
                 return self.send_json(self.project.search(q) if len(q) >= 2 else [])
@@ -214,6 +228,8 @@ class Handler(SimpleHTTPRequestHandler):
             body = json.loads(self.rfile.read(length) or b"{}")
             if url.path.startswith("/api/script/"):
                 return self.send_json(self.project.save(self.name_from(url.path), body.get("changes", {})))
+            if url.path.startswith("/api/evolution/"):
+                return self.send_json(save_evolution(int(url.path.rsplit("/", 1)[-1]), body))
             if url.path == "/api/check":
                 return self.send_json({"error": self.project.check(body.get("lines", []))})
         except KeyError:
