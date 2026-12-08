@@ -36,7 +36,7 @@ async function load() {
   let res = null;
   if (!("static" in document.body.dataset)) res = await fetch("/api/evolution").catch(() => null);
   if (!res?.ok) {
-    res = await fetch("evolution.json");
+    res = await fetch("evolution.json", { cache: "no-cache" });  // GitHub Pages lets browsers keep it 10 minutes
     state.readOnly = true;
   }
   state.data = await res.json();
