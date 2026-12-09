@@ -20,6 +20,7 @@ import dw1sprites
 
 ROOT = dw1evolution.ROOT
 EXTRACT = os.path.join(ROOT, "extract", "DIGIMON")
+NO_LEVEL = "No level"  # shown as its own group
 SPECIALTIES = {0: "Fire", 1: "Combat", 2: "Air", 3: "Nature", 4: "Ice", 5: "Machine", 6: "Filth"}  # dw1.hpp Special
 
 
@@ -58,7 +59,11 @@ def build():
 
     merged = {}
     for d in evolution:
-        if d["level"] == "Undefined" or d["id"] == 0:
+        if d["id"] == 0 or not d["name"]:
+            continue
+        # some characters have no level in the game data (Cherrymon, Jijimon, ShogunGekomon...): keep those that
+        # the game can show, i.e. that have a model
+        if d["level"] == "Undefined" and not dw1sprites.has_model(slus, d["id"]):
             continue
         o = base + d["id"] * dw1evolution.DIGIMON_DATA_SIZE
         specials = [SPECIALTIES[s] for s in data[o + 30:o + 33] if s in SPECIALTIES]
@@ -66,7 +71,8 @@ def build():
         entry = merged.get(d["name"])
         if entry is None:
             entry = merged[d["name"]] = {
-                "id": d["id"], "name": d["name"], "level": d["level"], "type": d["type"],
+                "id": d["id"], "name": d["name"], "level": d["level"] if d["level"] != "Undefined" else NO_LEVEL,
+                "type": d["type"],
                 "specialties": specials, "inTree": d["name"] in in_tree, "maps": [], "drops": [],
                 "sprite": dw1sprites.has_model(slus, d["id"]), "ids": [],
             }

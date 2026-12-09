@@ -3,7 +3,7 @@
 // The "Other Digimon" page: Digimon in the game that you can't raise. Data from /api/digimon (the editor server,
 // tools/scripts/dw1digimon.py) or digimon.json next to the page in the static copy made by `make pages`.
 
-const LEVELS = ["Fresh", "In-Training", "Rookie", "Champion", "Ultimate"];
+const LEVELS = ["Fresh", "In-Training", "Rookie", "Champion", "Ultimate", "No level"];  // no level: Cherrymon, Jijimon...
 const state = { data: [], byId: new Map(), selected: null, query: "", showTree: false };
 
 const $ = (sel, root = document) => root.querySelector(sel);
@@ -84,7 +84,7 @@ function renderContext() {
     el("div", {},
       el("h2", {}, d.name),
       el("div", { class: "chips" },
-        el("span", { class: "chip" }, d.level),
+        el("span", { class: "chip", title: d.level === "No level" ? "The game data gives it no level" : null }, d.level),
         d.type !== "Undefined" ? el("span", { class: `chip ${typeClass(d)}` }, d.type) : null,
         el("span", { class: "chip mono" }, `#${d.ids.join(", #")}`)))));
 

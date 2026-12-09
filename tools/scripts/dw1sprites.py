@@ -140,7 +140,7 @@ class _Table:
 
 
 def load_model(slus, digimon):
-    """List of triangles: [(3 vertices, 3 normals, 3 uvs, clut row, semi-transparent, double-sided)]."""
+    """List of triangles: [(3 vertices, 3 normals, 3 uvs or None, clut row or RGB, semi-transparent, double-sided)]."""
     m = open(model_path(slus, digimon), "rb").read()
     tmd_off, anim_off = struct.unpack_from("<II", m, 0)
     nobj = struct.unpack_from("<I", m, tmd_off + 8)[0]
@@ -158,9 +158,13 @@ def load_model(slus, digimon):
             ilen, mode = m[p + 1], m[p + 3]
             quad = mode & 8
             n = 4 if quad else 3
-            uvs = [(m[p + 4 + i * 4], m[p + 5 + i * 4]) for i in range(n)]
-            clut = (struct.unpack_from("<H", m, p + 6)[0] >> 6) - CLUT_Y
-            nv_pairs = _indices(m, p + 4 + n * 4, mode, m[p + 2], n)
+            if mode & 4:  # textured
+                uvs = [(m[p + 4 + i * 4], m[p + 5 + i * 4]) for i in range(n)]
+                clut = (struct.unpack_from("<H", m, p + 6)[0] >> 6) - CLUT_Y
+                nv_pairs = _indices(m, p + 4 + n * 4, mode, m[p + 2], n)
+            else:  # plain color (ShogunGekomon): one RGB word instead of the UVs; clut holds the color
+                uvs, clut = None, tuple(m[p + 4:p + 7])
+                nv_pairs = _indices(m, p + 8, mode, m[p + 2], n)
             # mode bit 1: semi-transparent (ClearAgumon); flag bit 1: drawn from both sides
             prims.append((uvs, clut, nv_pairs, bool(mode & 2), bool(m[p + 2] & 2)))
             p += 4 + ilen * 4
@@ -197,8 +201,8 @@ def load_model(slus, digimon):
             pts = [[a + b for a, b in zip(apply(mat, verts[v]), trans)] for _, v in nv_pairs]
             nrm = [apply(mat, norms[n]) if n is not None else UNLIT for n, _ in nv_pairs]
             for a, b, c in ((0, 1, 2), (1, 3, 2)) if len(pts) == 4 else ((0, 1, 2),):
-                tris.append(([pts[a], pts[b], pts[c]], [nrm[a], nrm[b], nrm[c]], [uvs[a], uvs[b], uvs[c]], clut,
-                             semi, double))
+                uv = [uvs[a], uvs[b], uvs[c]] if uvs else None
+                tris.append(([pts[a], pts[b], pts[c]], [nrm[a], nrm[b], nrm[c]], uv, clut, semi, double))
     return tris
 
 
@@ -243,7 +247,10 @@ def rasterize(tris, size, texture, shade=True):
             lum.append(max(0.0, -sum(a / ln * b for a, b in zip(n, light))) if ln else 0.5)
         x0, x1 = max(0, int(min(q[0] for q in p))), min(size - 1, int(max(q[0] for q in p)) + 1)
         y0, y1 = max(0, int(min(q[1] for q in p))), min(size - 1, int(max(q[1] for q in p)) + 1)
-        palette = palettes[clut] if 0 <= clut < len(palettes) else palettes[0]
+        if uvs is None:
+            plain = (*clut, False)
+        else:
+            palette = palettes[clut] if 0 <= clut < len(palettes) else palettes[0]
         for y in range(y0, y1 + 1):
             py = y + 0.5
             for x in range(x0, x1 + 1):
@@ -256,9 +263,12 @@ def rasterize(tris, size, texture, shade=True):
                 z = w0 * p[0][2] + w1 * p[1][2] + w2 * p[2][2]
                 if z >= depth[y][x]:
                     continue
-                u = int(w0 * uvs[0][0] + w1 * uvs[1][0] + w2 * uvs[2][0]) & 255
-                v = int(w0 * uvs[0][1] + w1 * uvs[1][1] + w2 * uvs[2][1]) % len(rows)
-                c = palette[rows[v][u]]
+                if uvs is None:
+                    c = plain
+                else:
+                    u = int(w0 * uvs[0][0] + w1 * uvs[1][0] + w2 * uvs[2][0]) & 255
+                    v = int(w0 * uvs[0][1] + w1 * uvs[1][1] + w2 * uvs[2][1]) % len(rows)
+                    c = palette[rows[v][u]]
                 if c is None:
                     continue
                 rgb = c[:3]
