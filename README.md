@@ -38,10 +38,12 @@ stat changes in `asm/EvoReqs.asm` and `asm/EvoGains.asm`.
 The Other Digimon tab lists the Digimon you meet but can't raise (Tentomon, Gekomon, Machinedramon and so on), with
 the maps they are placed on and what they drop.
 
-### Evolution page on GitHub Pages
+### Evolution and Other Digimon pages on GitHub Pages
 
-**[Open the evolution tree](https://wasartin.github.io/DW1-SydPatches-WM/)**: what evolves into what, and what each
-evolution takes.
+- **[Evolution tree](https://wasartin.github.io/DW1-SydPatches-WM/)**: what evolves into what, and what each
+  evolution takes.
+- **[Other Digimon](https://wasartin.github.io/DW1-SydPatches-WM/others.html)**: the Digimon you meet but can't
+  raise, where they are and what they drop.
 
 `make pages` writes a read-only copy of the Evolution and Other Digimon pages to `docs/` (the pages, their data as
 `evolution.json` and `digimon.json`, the sprites, no editing). `make pages-preview` builds it and serves it at http://localhost:8766 so you can check it first.
@@ -58,10 +60,3 @@ pose of its first animation frame, with its own texture, at 24, 32 and 48 pixels
 and an outline. The look (size, angle, light, colors) is set by the constants at the top of that script.
 
 Only these two pages are exported. The dialogue page is left out because it would publish the game's script text.
-
-# Contact
-
-* Discord: SydMontague, or in either the [Digimon Modding Community](https://discord.gg/cb5AuxU6su) or [Digimon Discord Community](https://discord.gg/0VODO3ww0zghqOCO)
-* directly on GitHub
-* E-Mail: sydmontague@web.de
-* Reddit: [/u/Sydmontague](https://reddit.com/u/sydmontague)
