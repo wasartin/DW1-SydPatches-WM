@@ -11,6 +11,8 @@ Short version:
   size, and all of Tentomon's battle and tech animations exist.
 - **The real work is field animations.** Tentomon lacks 31 of the 51 animation slots, and the partner code waits
   for some of them to finish. Without a fallback table, feeding, sleeping or using the toilet can softlock the game.
+- **Audio needs one change.** The battle voice already works. Field sounds fall back to Monzaemon's bank and
+  should use bank 1, like every other Rookie (section 6).
 - **First test:** start a new game with Tentomon as the starter, with Tentomon borrowing Kunemon's table rows, and walk
   around in OpenEmu (milestone at the end).
 
@@ -49,7 +51,7 @@ with the raw type. Those overlay instructions would need patching too. Full wide
 | `src/Tamer.cpp:672` `hasAllDigimonRaised` | loops `BOTAMON..WEREGARURUMON` | Leave it. The "raised all" medal stays as in vanilla. |
 | `src/Tamer.cpp:684` `hasAllCards` | loops 66 **card** ids, not types | Nothing. Card #53 is already Tentomon (`CARD_DATA` holds type 111). |
 | `src/DigimonData.hpp:8` `itemTakeDistance[67]` | read with the partner type in `Partner.cpp:1182,1195,1202` (feeding) | **Out of bounds.** Add a guard or a row. Use 10, like the other Rookies. |
-| `src/Sound.cpp:155` `getSoundBank`, `:404` `loadVLALL` | partner voice bank, falls back to bank 15 for `type > METALETEMON` / `> 65` | Works (generic voice). For a proper voice, special-case 111 → bank 8 (Kabuterimon) or 1 (Kunemon). |
+| `src/Sound.cpp:155` `getSoundBank`, `:404` `loadVLALL` | field sound bank (`DIGIMON_VLALL_SOUND_ID[66]`), falls back to bank 15 for `type > METALETEMON` / `> 65` | **Wrong bank:** 15 is Monzaemon's. Use bank 1, like every other Rookie. See section 6. |
 | `src/DigimonData.cpp` `digimonSprites` | chart and stats sprite | Already has Tentomon (`uvX 0xA0, uvV 0x60, tpage 24`). Nothing. |
 | `src/PlayerChartView.cpp` chart | 12 columns × 9 rows. The Rookie column (Agumon … Penguinmon) is full, and a 10th row (y = 43 + 19·9) runs off the 240-line screen | Needs a layout decision: a second Rookie column, or two narrower columns. The detail view (`renderDetail`) only needs `EVO_PATHS_DATA[111]`. The chart can wait until the end. |
 | `src/StatsView.cpp:629`, `src/Entity.cpp:745` | 3D view of the partner in the stats screen, uses `RaiseData.viewX/Y/Z` | Covered by the new Raise row. Copy Kunemon's or Agumon's camera values and tune them. |
@@ -198,12 +200,40 @@ that they accept a row at id 111 once the tables are widened, so the data can be
   finisher move id to its list. That also needs animation 51, which TENT.MMD lacks (see the animation options).
 - All battle animations are present (33–37, 40–44), because Tentomon is already fought as an enemy. VS-mode and
   tournament code use the same ids.
-- Voice: falls back to bank 15 (see the `getSoundBank` row above). Optionally special-case it.
+- Battle voice: Tentomon has its own battle bank (68), so nothing is needed. See section 6.
 - Battle music, AI, `entityGetTechFromAnim` and `hasAttackEquipped`: nothing id-limited.
 - Not checked: whether the vanilla BTL overlay (not yet reimplemented in `src/`) indexes any per-partner table by
   type. Watch for it during the battle test.
 
-## 6. Work order
+## 6. Audio
+
+Each Digimon's sounds come from two files in `SOUND/VHB/`:
+
+| File | Holds | Bank chosen by | Tentomon |
+|---|---|---|---|
+| `VBALL.VHB` | battle voice, 71 banks of 7 sectors | `DIGIMON_VBALL_SOUND_ID[180]` (`loadDigimonSounds`, `readVBALLSection`) | **Works.** It has its own bank (68), the one used when you fight it. `loadPartnerSounds` loads it into vab 4 for the partner too. |
+| `VLALL.VHB` | field sounds, 16 banks of 15 sectors, shared by groups | `DIGIMON_VLALL_SOUND_ID[66]` | **Wrong.** Ids above 65 fall back to bank 15, which only Monzaemon uses. |
+
+Field banks are grouped by stage and body type. Bank 1 is every Rookie (Agumon, Betamon, Gabumon, Elecmon, Patamon,
+Kunemon, Biyomon, Palmon, Penguinmon). Bank 8 is the beetles (Kabuterimon, Kuwagamon, H-Kabuterimon). Bank 15 is
+Monzaemon alone.
+
+**Change:** use **bank 1** for Tentomon. It then sounds like the other Rookies, and the step up to bank 8 when it
+becomes Kabuterimon matches Kunemon's line. The lookup happens in two places in `src/Sound.cpp`, and both need it:
+
+- `getSoundBank` (line 155): partner load (new game, map change), via `loadPartnerSounds`.
+- `loadVLALL` (line 404): the evolution scene (`Partner.cpp:1574`), so evolving *into* Tentomon gets the right bank.
+
+Replace both range checks with one helper, for example `fieldSoundBank(type)`: return 1 for `TENTOMON`, 15 for other
+ids out of range, and the table value otherwise.
+
+Nothing else is needed. Battle music already covers id 111 (section 1), technique sound effects come with the move,
+not the Digimon, and Kabuterimon already has bank 8.
+
+Check by ear in OpenEmu: feed, praise and scold Tentomon and listen to its cries. If bank 1 sounds wrong for it, bank
+8 is the other good choice.
+
+## 7. Work order
 
 1. Milestone 0 (below): Tentomon as a starter, borrowing Kunemon's rows.
 2. Fallback table in `startAnimation` for the partner, plus the `itemTakeDistance` guard. Test feeding, sleeping,
@@ -212,7 +242,7 @@ that they accept a row at id 111 once the tables are widened, so the data can be
    `255` / zeros, the same as unused ids now). Build, and check that nothing changed for existing partners.
 4. Real rows for 111: Raise, Reqs, Gains, Paths. Add Tentomon to an In-Training `to` list and to Kabuterimon's
    `from`. Remove the Kunemon alias.
-5. Raised flag (trigger mapping), voice bank.
+5. Raised flag (trigger mapping).
 6. Chart layout.
 7. Better animations (retarget or author), and a finisher.
 
@@ -227,8 +257,10 @@ Smallest change that puts Tentomon on screen as your partner, on a throwaway bra
 2. In `src/Main.cpp:718`, make the new-game starter `DigimonType::TENTOMON`.
 3. In `startAnimation`, when the animation is missing and the entity is the partner, play 0 instead of returning.
    This is a crude form of option 1, enough to avoid softlocks while you look around.
-4. `make build`, delete the old copy from OpenEmu's library, re-import, start a new game.
+4. Field sound bank 1 for Tentomon in `src/Sound.cpp` (section 6). It's two lines, and the real fix, not a stand-in.
+5. `make build`, delete the old copy from OpenEmu's library, re-import, start a new game.
 
 What to check: the model and texture load in the partner slot. Tentomon follows you and walks and runs. The stats
-screen shows its name, sprite and 3D view. Feeding finishes instead of hanging. A wild battle starts, Tentomon idles,
-attacks with its techs, and wins or loses cleanly. If all of that works, the rest of the plan is data and polish.
+screen shows its name, sprite and 3D view. Feeding finishes instead of hanging, and the cries sound like a Rookie, not
+Monzaemon. A wild battle starts, Tentomon idles, attacks with its techs, uses its own battle voice, and wins or loses
+cleanly. If all of that works, the rest of the plan is data and polish.
