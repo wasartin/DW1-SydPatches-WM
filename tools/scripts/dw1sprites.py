@@ -35,6 +35,7 @@ SUPER = 4             # rendered at size * SUPER, then reduced by majority vote 
 YAW, PITCH = 28, 12   # degrees: turned a bit to the side, seen a bit from above
 LIGHT = (-0.5, -0.8, -0.6)  # towards the light, in view space (x right, y down, z into the screen)
 BANDS = (0.72, 0.94, 1.14)  # shading levels: shadow, mid, lit
+CULL = 1              # which screen winding is a front face (1 or -1, 0 draws both sides)
 COLORS = 14           # palette size per sprite (plus outline and transparent)
 OUTLINE = (24, 20, 32)
 
@@ -104,9 +105,10 @@ def load_texture(digimon):
 
 
 def _color(c):
+    """(r, g, b, stp) or None for the transparent color 0. stp: drawn see-through on semi-transparent polygons."""
     if c == 0:
         return None
-    return ((c & 31) * 255 // 31, (c >> 5 & 31) * 255 // 31, (c >> 10 & 31) * 255 // 31)
+    return ((c & 31) * 255 // 31, (c >> 5 & 31) * 255 // 31, (c >> 10 & 31) * 255 // 31, bool(c & 0x8000))
 
 
 UNLIT = [0, 0, 0]  # normal of polygons the game draws without lighting
@@ -138,7 +140,7 @@ class _Table:
 
 
 def load_model(slus, digimon):
-    """List of triangles: [(3 view-space vertices, 3 normals, 3 uvs, clut row)] in model space."""
+    """List of triangles: [(3 vertices, 3 normals, 3 uvs, clut row, semi-transparent, double-sided)]."""
     m = open(model_path(slus, digimon), "rb").read()
     tmd_off, anim_off = struct.unpack_from("<II", m, 0)
     nobj = struct.unpack_from("<I", m, tmd_off + 8)[0]
@@ -159,7 +161,8 @@ def load_model(slus, digimon):
             uvs = [(m[p + 4 + i * 4], m[p + 5 + i * 4]) for i in range(n)]
             clut = (struct.unpack_from("<H", m, p + 6)[0] >> 6) - CLUT_Y
             nv_pairs = _indices(m, p + 4 + n * 4, mode, m[p + 2], n)
-            prims.append((uvs, clut, nv_pairs))
+            # mode bit 1: semi-transparent (ClearAgumon); flag bit 1: drawn from both sides
+            prims.append((uvs, clut, nv_pairs, bool(mode & 2), bool(m[p + 2] & 2)))
             p += 4 + ilen * 4
         objects.append((verts, norms, prims))
 
@@ -190,11 +193,12 @@ def load_model(slus, digimon):
             continue
         mat, trans = world[bone]
         verts, norms, prims = objects[obj]
-        for uvs, clut, nv_pairs in prims:
+        for uvs, clut, nv_pairs, semi, double in prims:
             pts = [[a + b for a, b in zip(apply(mat, verts[v]), trans)] for _, v in nv_pairs]
             nrm = [apply(mat, norms[n]) if n is not None else UNLIT for n, _ in nv_pairs]
             for a, b, c in ((0, 1, 2), (1, 3, 2)) if len(pts) == 4 else ((0, 1, 2),):
-                tris.append(([pts[a], pts[b], pts[c]], [nrm[a], nrm[b], nrm[c]], [uvs[a], uvs[b], uvs[c]], clut))
+                tris.append(([pts[a], pts[b], pts[c]], [nrm[a], nrm[b], nrm[c]], [uvs[a], uvs[b], uvs[c]], clut,
+                             semi, double))
     return tris
 
 
@@ -207,11 +211,14 @@ def view(tris, yaw, pitch):
     cp, sp = math.cos(math.radians(pitch)), math.sin(math.radians(pitch))
     turn = mul([[1, 0, 0], [0, cp, -sp], [0, sp, cp]], [[cy, 0, sy], [0, 1, 0], [-sy, 0, cy]])
     m = turn  # the models face the camera as they are
-    return [([apply(m, v) for v in vs], [apply(m, n) for n in ns], uvs, clut) for vs, ns, uvs, clut in tris]
+    return [([apply(m, v) for v in vs], [apply(m, n) for n in ns], *rest) for vs, ns, *rest in tris]
 
 
 def rasterize(tris, size, texture, shade=True):
-    """Orthographic z-buffered render to (rgb or None) rows, fitted into size x size with a small margin."""
+    """Orthographic z-buffered render to rows of (r, g, b, a) or None, fitted into size x size.
+
+    Like the PS1, texels whose color has the STP bit are drawn at 50% over what is behind them when the polygon is
+    semi-transparent (blend mode 0). Opaque fragments are drawn first, then the see-through ones back to front."""
     rows, palettes = texture
     xs = [v[0] for t in tris for v in t[0]]
     ys = [v[1] for t in tris for v in t[0]]
@@ -223,11 +230,13 @@ def rasterize(tris, size, texture, shade=True):
 
     color = [[None] * size for _ in range(size)]
     depth = [[1e30] * size for _ in range(size)]
-    for vs, ns, uvs, clut in tris:
+    glass = {}  # (x, y): [(z, rgb)] of see-through fragments
+
+    def fragments(vs, ns, uvs, clut, double):
         p = [(v[0] * scale + ox, v[1] * scale + oy, v[2]) for v in vs]
         area = (p[1][0] - p[0][0]) * (p[2][1] - p[0][1]) - (p[2][0] - p[0][0]) * (p[1][1] - p[0][1])
-        if abs(area) < 1e-9:
-            continue
+        if abs(area) < 1e-9 or (CULL and not double and area * CULL < 0):  # back face, the PS1 skips it
+            return
         lum = []
         for n in ns:
             ln = math.sqrt(sum(c * c for c in n))
@@ -252,12 +261,32 @@ def rasterize(tris, size, texture, shade=True):
                 c = palette[rows[v][u]]
                 if c is None:
                     continue
+                rgb = c[:3]
                 if shade:
                     l = w0 * lum[0] + w1 * lum[1] + w2 * lum[2]
                     k = BANDS[0] if l < 0.25 else BANDS[1] if l < 0.65 else BANDS[2]
-                    c = tuple(min(255, int(ch * k)) for ch in c)
-                depth[y][x] = z
-                color[y][x] = c
+                    rgb = tuple(min(255, int(ch * k)) for ch in rgb)
+                yield x, y, z, rgb, c[3]
+
+    for vs, ns, uvs, clut, semi, double in tris:  # opaque pass
+        for x, y, z, rgb, stp in fragments(vs, ns, uvs, clut, double):
+            if semi and stp:
+                continue
+            depth[y][x] = z
+            color[y][x] = (*rgb, 255)
+    for vs, ns, uvs, clut, semi, double in tris:  # see-through pass, against the finished depth buffer
+        if semi:
+            for x, y, z, rgb, stp in fragments(vs, ns, uvs, clut, double):
+                if stp:
+                    glass.setdefault((x, y), []).append((z, rgb))
+    for (x, y), layers in glass.items():
+        base = color[y][x]
+        alpha = 1.0 if base else 0.0
+        acc = [ch * alpha for ch in base[:3]] if base else [0.0, 0.0, 0.0]  # premultiplied
+        for _, rgb in sorted(layers, key=lambda f: -f[0]):  # far to near
+            acc = [0.5 * c + 0.5 * a for c, a in zip(rgb, acc)]
+            alpha = 0.5 + 0.5 * alpha
+        color[y][x] = (*(round(a / alpha) for a in acc), round(alpha * 255))
     return color
 
 
@@ -268,34 +297,33 @@ def reduce(img, factor):
     out = [[None] * n for _ in range(n)]
     for y in range(n):
         for x in range(n):
-            votes = {}
-            for yy in range(y * factor, y * factor + factor):
-                for xx in range(x * factor, x * factor + factor):
-                    c = img[yy][xx]
-                    votes[c] = votes.get(c, 0) + 1
-            filled = factor * factor - votes.pop(None, 0)
-            if filled * 2 < factor * factor or not votes:  # mostly empty
+            block = [img[yy][xx] for yy in range(y * factor, y * factor + factor)
+                     for xx in range(x * factor, x * factor + factor) if img[yy][xx] is not None]
+            if len(block) * 2 < factor * factor:  # mostly empty
                 continue
-            out[y][x] = tuple(round(sum(c[i] * n for c, n in votes.items()) / filled) for i in range(3))
+            weight = sum(c[3] for c in block)
+            rgb = tuple(round(sum(c[i] * c[3] for c in block) / weight) for i in range(3))
+            alpha = weight / len(block)
+            out[y][x] = (*rgb, 255 if alpha > 225 else 190 if alpha > 150 else 130)  # a few glass levels
     return out
 
 
 def quantize(img, count):
-    """Median cut down to count colors."""
+    """Median cut down to count colors (alpha counts as a fourth channel)."""
     pixels = [c for row in img for c in row if c is not None]
     if not pixels:
         return img
     boxes = [pixels]
     while len(boxes) < count:
-        boxes.sort(key=lambda b: max(max(c[i] for c in b) - min(c[i] for c in b) for i in range(3)) * (len(b) > 1))
+        boxes.sort(key=lambda b: max(max(c[i] for c in b) - min(c[i] for c in b) for i in range(4)) * (len(b) > 1))
         box = boxes.pop()
         if len(box) < 2:
             boxes.append(box)
             break
-        ch = max(range(3), key=lambda i: max(c[i] for c in box) - min(c[i] for c in box))
+        ch = max(range(4), key=lambda i: max(c[i] for c in box) - min(c[i] for c in box))
         box.sort(key=lambda c: c[ch])
         boxes += [box[:len(box) // 2], box[len(box) // 2:]]
-    palette = [tuple(sum(c[i] for c in b) // len(b) for i in range(3)) for b in boxes if b]
+    palette = [tuple(sum(c[i] for c in b) // len(b) for i in range(4)) for b in boxes if b]
     cache = {}
 
     def nearest(c):
@@ -316,23 +344,24 @@ def outline(img):
             near = [img[y + dy][x + dx] for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1))
                     if 0 <= x + dx < n and 0 <= y + dy < n and img[y + dy][x + dx] is not None]
             if near:
-                c = max(near, key=sum)
-                out[y][x] = tuple(int(o * 0.6 + v * 0.3) for o, v in zip(OUTLINE, c)) if sum(c) > 150 else \
+                c = max(near, key=lambda c: sum(c[:3]))
+                rgb = tuple(int(o * 0.6 + v * 0.3) for o, v in zip(OUTLINE, c)) if sum(c[:3]) > 150 else \
                     tuple(min(255, v + 46) for v in OUTLINE)
+                out[y][x] = (*rgb, 255)
     return out
 
 
 def lift(img):
     """Lift the shadows a little: PS1 textures are made for a TV, they look murky at icon size."""
     curve = [round(255 * (v / 255) ** 0.8) for v in range(256)]
-    return [[tuple(curve[v] for v in c) if c else None for c in row] for row in img]
+    return [[(*(curve[v] for v in c[:3]), c[3]) if c else None for c in row] for row in img]
 
 
 def png(img):
     def chunk(kind, body):
         return struct.pack(">I", len(body)) + kind + body + struct.pack(">I", zlib.crc32(kind + body) & 0xFFFFFFFF)
     h, w = len(img), len(img[0])
-    raw = b"".join(b"\0" + bytes(v for c in row for v in ((*c, 255) if c else (0, 0, 0, 0))) for row in img)
+    raw = b"".join(b"\0" + bytes(v for c in row for v in (c if c else (0, 0, 0, 0))) for row in img)
     return (b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", struct.pack(">IIBBBBB", w, h, 8, 6, 0, 0, 0)) +
             chunk(b"IDAT", zlib.compress(raw, 9)) + chunk(b"IEND", b""))
 
