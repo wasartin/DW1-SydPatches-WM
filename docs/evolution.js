@@ -21,13 +21,14 @@ const nameOf = (id) => state.byId.get(id)?.name ?? `#${id}`;
 const levelIndex = (d) => LEVELS.indexOf(d.level);
 const tree = () => state.data.digimon.filter((d) => d.inTree);
 
-/** The Digimon's card art, or its initials for the Digimon that have no card (Fresh, In-Training, most Rookies). */
+/** Pixel sprite rendered from the Digimon's 3D model (tools/scripts/dw1sprites.py): xs 24px, sm 32px, lg 48px. */
+const SPRITE_SIZES = { xs: 24, sm: 32, lg: 48 };
 function picture(d, size) {
-  if (d.picture) {
-    return el("img", { class: `pic ${size}`, src: `pictures/${d.id}.png`, alt: "", loading: "lazy", draggable: "false" });
+  if (d.sprite) {
+    return el("img", { class: `pic ${size}`, src: `sprites/${d.id}-${SPRITE_SIZES[size]}.png`, alt: "",
+      loading: "lazy", draggable: "false" });
   }
-  return el("span", { class: `pic ${size} none t-${d.type.toLowerCase()}`, title: "No card picture in the game" },
-    d.name.slice(0, 2));
+  return el("span", { class: `pic ${size} none t-${d.type.toLowerCase()}` }, d.name.slice(0, 2));
 }
 
 // The editor server answers /api/evolution. The static copy made by `make pages` (for GitHub Pages) has no server:
@@ -358,7 +359,7 @@ function requirementsTable(d) {
   if (never > 1) summary += ` ${d.name} can't reach 3 points through normal evolution with these values.`;
   else if (never === 1) summary += " The other three rows must all score.";
   else if (always >= 3) summary += ` With these values ${d.name} always has 3 points.`;
-  else if (always) summary += ` ${always === 1 ? "One row scores" : `${always} rows score`} by itself.`;
+  else if (always) summary += always === 1 ? " One row scores by itself." : ` ${always} rows score by themselves.`;
   return el("div", {},
     el("table", { class: "evo-req" }, rows.map(([k, [text, note], tip]) => el("tr", {},
       el("th", {}, k),

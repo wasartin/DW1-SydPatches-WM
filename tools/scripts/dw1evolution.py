@@ -16,7 +16,7 @@ import re
 import struct
 import sys
 
-import dw1cards
+import dw1sprites
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 ASM = os.path.join(ROOT, "asm")
@@ -194,7 +194,7 @@ def build():
     for d in digimon:  # NPC copies of some Digimon come later, prefer the partner one
         by_name.setdefault(d["name"].lower(), d["id"])
     item_map = evo_items(items)
-    cards = dw1cards.card_digimon()
+    slus = dw1sprites.Slus()
 
     out = []
     for d in digimon:
@@ -209,7 +209,7 @@ def build():
         entry["gains"] = gains.get(i)
         entry["items"] = item_map.get(i, [])
         entry["special"] = []
-        entry["picture"] = i in cards  # card art, written by dw1cards.export as pictures/<id>.png
+        entry["sprite"] = dw1sprites.has_model(slus, i)  # dw1sprites.export writes sprites/<id>-<size>.png
         out.append(entry)
 
     for s in SPECIAL:

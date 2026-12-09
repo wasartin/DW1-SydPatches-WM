@@ -18,10 +18,10 @@ from urllib.parse import parse_qs, urlparse
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, os.path.join(ROOT, "tools", "scripts"))
-import dw1cards  # noqa: E402
 import dw1context  # noqa: E402
 import dw1evolution  # noqa: E402
 import dw1script as d  # noqa: E402
+import dw1sprites  # noqa: E402
 
 EXTRACT = os.path.join(ROOT, "extract", "DIGIMON")
 DIALOGUE = os.path.join(ROOT, "dialogue")
@@ -253,7 +253,9 @@ def main():
     if not os.path.exists(os.path.join(EXTRACT, "SCN", "DG.SCN")):
         sys.exit("Extract a US Digimon World disc with bash extract.sh <disc.bin> first.")
     Handler.project = Project()
-    dw1cards.export(os.path.join(HERE, "static", "pictures"))  # Digimon card art for the evolution page
+    # pixel sprites for the evolution page, rendered from the game's models (only new or outdated ones)
+    tree = [e["id"] for e in dw1evolution.build()["digimon"] if e["inTree"]]
+    dw1sprites.export(os.path.join(HERE, "static", "sprites"), tree, keep_fresh=True)
     try:
         server = ThreadingHTTPServer(("127.0.0.1", args.port), Handler)
     except OSError:

@@ -51,8 +51,9 @@ To publish it from your own fork:
    folder.
 3. The page appears at `https://<your-user>.github.io/<repo>/` after a minute.
 
-The Digimon pictures are the game's card art (`CARD/CARD.ALL`, cut out by `tools/scripts/dw1cards.py`). The game has
-no card for Fresh, In-Training and most Rookie Digimon, so those show their initials instead.
+The Digimon sprites are rendered from the game's own 3D models by `tools/scripts/dw1sprites.py`: each model in the
+pose of its first animation frame, with its own texture, at 24, 32 and 48 pixels, with a small palette, banded shading
+and an outline. The look (size, angle, light, colors) is set by the constants at the top of that script.
 
 Only the evolution page is exported. The dialogue page is left out because it would publish the game's script text.
 

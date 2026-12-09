@@ -13,7 +13,7 @@ import re
 import shutil
 import sys
 
-import dw1cards
+import dw1sprites
 import dw1evolution
 
 ROOT = dw1evolution.ROOT
@@ -45,9 +45,10 @@ def build(out_dir):
         f.write(page_html())
     for name in ("evolution.js", "style.css"):
         shutil.copyfile(os.path.join(STATIC, name), os.path.join(out_dir, name))
-    pictures = os.path.join(out_dir, "pictures")
-    shutil.rmtree(pictures, ignore_errors=True)
-    dw1cards.export(pictures, {d["id"] for d in data["digimon"]})
+    shutil.rmtree(os.path.join(out_dir, "pictures"), ignore_errors=True)  # the old card art
+    sprites = os.path.join(out_dir, "sprites")
+    shutil.rmtree(sprites, ignore_errors=True)
+    dw1sprites.export(sprites, [d["id"] for d in data["digimon"]])
     open(os.path.join(out_dir, ".nojekyll"), "w").close()  # serve the files as they are
     return data
 

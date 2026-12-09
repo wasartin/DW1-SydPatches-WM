@@ -15,4 +15,5 @@ syms.txt
 dialogue-context.json
 __pycache__/
 .DS_Store
+tools/dialogue-editor/static/sprites/
 tools/dialogue-editor/static/pictures/

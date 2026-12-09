@@ -460,21 +460,17 @@ a.chip:hover { border-color: var(--accent-2); }
 .evo-note.never { background: rgba(210, 80, 70, .16); color: #c0473d; }
 .evo-about { margin: -4px 0 10px; font-size: 11px; }
 
-/* Digimon pictures (card art) */
-.pic { flex: none; display: inline-block; border-radius: 5px; object-fit: cover; object-position: 50% 35%;
-  background: #0e1117; border: 1px solid var(--line); }
-.pic.xs { width: 20px; height: 20px; border-radius: 4px; }
-.pic.sm { width: 30px; height: 30px; }
-.pic.lg { width: 96px; height: 104px; border-radius: 8px; }
-.pic.none { display: inline-flex; align-items: center; justify-content: center; font-weight: 700;
+/* Digimon sprites (rendered from the game's models at these exact sizes, shown 1:1 or 2:1) */
+.pic { flex: none; display: inline-block; image-rendering: pixelated; object-fit: contain; }
+.pic.xs { width: 24px; height: 24px; }
+.pic.sm { width: 32px; height: 32px; }
+.pic.lg { width: 96px; height: 96px; border-radius: 8px; background: rgba(255, 255, 255, 0.04); }
+.pic.none { display: inline-flex; align-items: center; justify-content: center; font-weight: 700; border-radius: 5px;
   color: var(--t, var(--muted)); background: color-mix(in srgb, var(--t, #888) 14%, transparent); }
 .pic.xs.none { font-size: 9px; }
 .pic.sm.none { font-size: 12px; }
 .pic.lg.none { font-size: 30px; }
-.evo-card { padding: 4px 8px 4px 5px; }
+.evo-card { padding: 2px 8px 2px 4px; gap: 4px; }
 .evo-head { display: flex; gap: 12px; align-items: center; }
 .evo-tree { gap: 0 20px; }
-.pic.sm { width: 24px; height: 24px; }
-.pic.sm.none { font-size: 10px; }
-.evo-card { gap: 5px; }
 .evo-card .badge { padding: 0 3px; }
