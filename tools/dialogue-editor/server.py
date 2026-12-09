@@ -19,6 +19,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, os.path.join(ROOT, "tools", "scripts"))
 import dw1context  # noqa: E402
+import dw1digimon  # noqa: E402
 import dw1evolution  # noqa: E402
 import dw1script as d  # noqa: E402
 import dw1sprites  # noqa: E402
@@ -212,6 +213,8 @@ class Handler(SimpleHTTPRequestHandler):
                 return self.send_json(self.project.script(self.name_from(url.path)))
             if url.path == "/api/evolution":
                 return self.send_json(dw1evolution.build())
+            if url.path == "/api/digimon":
+                return self.send_json(dw1digimon.build())
             if url.path == "/api/search":
                 q = parse_qs(url.query).get("q", [""])[0]
                 return self.send_json(self.project.search(q) if len(q) >= 2 else [])
@@ -254,8 +257,8 @@ def main():
         sys.exit("Extract a US Digimon World disc with bash extract.sh <disc.bin> first.")
     Handler.project = Project()
     # pixel sprites for the evolution page, rendered from the game's models (only new or outdated ones)
-    tree = [e["id"] for e in dw1evolution.build()["digimon"] if e["inTree"]]
-    dw1sprites.export(os.path.join(HERE, "static", "sprites"), tree, keep_fresh=True)
+    ids = [e["id"] for e in dw1digimon.build()["digimon"]]  # every Digimon, the evolution tree ones included
+    dw1sprites.export(os.path.join(HERE, "static", "sprites"), ids, keep_fresh=True)
     try:
         server = ThreadingHTTPServer(("127.0.0.1", args.port), Handler)
     except OSError:

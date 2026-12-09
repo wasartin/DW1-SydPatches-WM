@@ -109,6 +109,25 @@ def _color(c):
     return ((c & 31) * 255 // 31, (c >> 5 & 31) * 255 // 31, (c >> 10 & 31) * 255 // 31)
 
 
+UNLIT = [0, 0, 0]  # normal of polygons the game draws without lighting
+
+
+def _indices(m, pos, mode, flag, n):
+    """[(normal index or None, vertex index)] of a textured TMD polygon, after its n UV words.
+
+    Partner models only use gouraud polygons (mode 0x34/0x3C: normal, vertex per corner). Some NPC models also use
+    flat ones (0x24/0x2C: one normal, then the vertices two per word) and unlit ones (flag 1: a color word, then the
+    vertices two per word)."""
+    if flag & 1:
+        packed = struct.unpack_from(f"<{n + (n & 1)}H", m, pos + 4)
+        return [(None, v) for v in packed[:n]]
+    if mode & 0x10:
+        return [struct.unpack_from("<HH", m, pos + i * 4) for i in range(n)]
+    normal, first = struct.unpack_from("<HH", m, pos)
+    rest = struct.unpack_from(f"<{(n - 1) + ((n - 1) & 1)}H", m, pos + 4)
+    return [(normal, first)] + [(normal, v) for v in rest[:n - 1]]
+
+
 class _Table:
     """SVECTOR array in a file, indexed without bounds like the game does."""
     def __init__(self, data, offset):
@@ -139,8 +158,7 @@ def load_model(slus, digimon):
             n = 4 if quad else 3
             uvs = [(m[p + 4 + i * 4], m[p + 5 + i * 4]) for i in range(n)]
             clut = (struct.unpack_from("<H", m, p + 6)[0] >> 6) - CLUT_Y
-            idx = p + 4 + n * 4
-            nv_pairs = [struct.unpack_from("<HH", m, idx + i * 4) for i in range(n)]  # (normal, vertex)
+            nv_pairs = _indices(m, p + 4 + n * 4, mode, m[p + 2], n)
             prims.append((uvs, clut, nv_pairs))
             p += 4 + ilen * 4
         objects.append((verts, norms, prims))
@@ -174,7 +192,7 @@ def load_model(slus, digimon):
         verts, norms, prims = objects[obj]
         for uvs, clut, nv_pairs in prims:
             pts = [[a + b for a, b in zip(apply(mat, verts[v]), trans)] for _, v in nv_pairs]
-            nrm = [apply(mat, norms[n]) for n, _ in nv_pairs]
+            nrm = [apply(mat, norms[n]) if n is not None else UNLIT for n, _ in nv_pairs]
             for a, b, c in ((0, 1, 2), (1, 3, 2)) if len(pts) == 4 else ((0, 1, 2),):
                 tris.append(([pts[a], pts[b], pts[c]], [nrm[a], nrm[b], nrm[c]], [uvs[a], uvs[b], uvs[c]], clut))
     return tris
@@ -212,8 +230,8 @@ def rasterize(tris, size, texture, shade=True):
             continue
         lum = []
         for n in ns:
-            ln = math.sqrt(sum(c * c for c in n)) or 1
-            lum.append(max(0.0, -sum(a / ln * b for a, b in zip(n, light))))
+            ln = math.sqrt(sum(c * c for c in n))
+            lum.append(max(0.0, -sum(a / ln * b for a, b in zip(n, light))) if ln else 0.5)
         x0, x1 = max(0, int(min(q[0] for q in p))), min(size - 1, int(max(q[0] for q in p)) + 1)
         y0, y1 = max(0, int(min(q[1] for q in p))), min(size - 1, int(max(q[1] for q in p)) + 1)
         palette = palettes[clut] if 0 <= clut < len(palettes) else palettes[0]

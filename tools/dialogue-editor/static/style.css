@@ -474,3 +474,21 @@ a.chip:hover { border-color: var(--accent-2); }
 .evo-head { display: flex; gap: 12px; align-items: center; }
 .evo-tree { gap: 0 20px; }
 .evo-card .badge { padding: 0 3px; }
+
+/* Other Digimon page */
+.gal-title { margin: 14px 0 8px; }
+.gal-title:first-child { margin-top: 0; }
+.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(112px, 1fr)); gap: 8px; }
+.gal-card {
+  display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 8px 4px 6px;
+  border-radius: 8px; background: var(--panel); border: 1px solid var(--line);
+  border-bottom: 3px solid var(--t, var(--line)); transition: border-color 0.15s;
+}
+.gal-card:hover { border-color: var(--accent-2); }
+.gal-card.selected { border-color: var(--accent-2); box-shadow: 0 0 0 2px var(--accent-2); }
+.gal-card.raisable { opacity: 0.6; }
+.gal-card .nm { font-size: 12px; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pic.gal { width: 96px; height: 96px; }
+.pic.gal.none { font-size: 30px; }
+ul.plain { margin: 0; padding-left: 18px; }
+ul.plain li { margin: 2px 0; }

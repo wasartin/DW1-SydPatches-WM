@@ -35,14 +35,16 @@ make verify                                  # self-checks
 Dialogue editing is described in [dialogue/README.md](dialogue/README.md).
 The editor's Evolution tab shows the evolution tree, what each evolution needs, and lets you edit the requirements and
 stat changes in `asm/EvoReqs.asm` and `asm/EvoGains.asm`.
+The Other Digimon tab lists the Digimon you meet but can't raise (Tentomon, Gekomon, Machinedramon and so on), with
+the maps they are placed on and what they drop.
 
 ### Evolution page on GitHub Pages
 
 **[Open the evolution tree](https://wasartin.github.io/DW1-SydPatches-WM/)**: what evolves into what, and what each
 evolution takes.
 
-`make pages` writes a read-only copy of the evolution page to `docs/` (the page, its data as `evolution.json`, no
-editing). `make pages-preview` builds it and serves it at http://localhost:8766 so you can check it first.
+`make pages` writes a read-only copy of the Evolution and Other Digimon pages to `docs/` (the pages, their data as
+`evolution.json` and `digimon.json`, the sprites, no editing). `make pages-preview` builds it and serves it at http://localhost:8766 so you can check it first.
 
 To publish it from your own fork:
 
@@ -55,7 +57,7 @@ The Digimon sprites are rendered from the game's own 3D models by `tools/scripts
 pose of its first animation frame, with its own texture, at 24, 32 and 48 pixels, with a small palette, banded shading
 and an outline. The look (size, angle, light, colors) is set by the constants at the top of that script.
 
-Only the evolution page is exported. The dialogue page is left out because it would publish the game's script text.
+Only these two pages are exported. The dialogue page is left out because it would publish the game's script text.
 
 # Contact
 
