@@ -35,6 +35,20 @@
 
 namespace
 {
+    void pushScriptStack(const ScriptStackEntry& data)
+    {
+        GAME_STATE_DATA.scriptStack[SCRIPT_STACK_OFFSET++] = data;
+    }
+
+    ScriptStackEntry popScriptStack()
+    {
+        if (SCRIPT_STACK_OFFSET == 0) {
+            return {.type = 0};
+        }
+
+        return GAME_STATE_DATA.scriptStack[--SCRIPT_STACK_OFFSET];
+    }
+
     int32_t dateToSeconds(int32_t year, int32_t day, int32_t hour, int32_t minute)
     {
         return ((((year * 30) + day) * 24) + hour) * 60 + minute;
@@ -576,7 +590,7 @@ namespace
         }
         else {
             auto id = scriptIdToEntityId(actor);
-            if (id != 0xFF) startAnimation(ENTITY_TABLE.getEntityById(id), (speed + 1) * 2);
+            startAnimation(ENTITY_TABLE.getEntityById(id), (speed + 1) * 2);
             // vanilla calls setActiveAnim, but seems unused
         }
     }
@@ -592,7 +606,7 @@ namespace
         }
         else {
             auto id = scriptIdToEntityId(actor);
-            if (id != 0xFF) startAnimation(ENTITY_TABLE.getEntityById(id), animId);
+            startAnimation(ENTITY_TABLE.getEntityById(id), animId);
             // vanilla calls setActiveAnim, but seems unused
         }
     }
@@ -663,11 +677,7 @@ namespace
             SCRIPT_PARAM_1              = PREVIOUS_SCREEN;
             SCRIPT_STATE_2              = PREVIOUS_EXIT;
             PREVIOUS_EXIT               = CURRENT_EXIT;
-            ScriptStackEntry entry{
-                .type    = 4,
-                .trigger = 0xFF,
-            };
-            pushScriptStack(&entry);
+            pushScriptStack({.type = 4, .trigger = 0xFF});
             return 3;
         }
 
@@ -819,6 +829,7 @@ namespace
         SCRIPT_MOVEMENT[id + 12].targetId   = target;
         SCRIPT_MOVEMENT[id + 12].unk1       = param3;
         SCRIPT_MOVEMENT[id + 12].unk2       = param4;
+        SCRIPT_MOVEMENT[id + 12].posX       = id; // not vanilla, give the tick the ID information
         return 1;
     }
     int32_t entityMoveToAxis(uint32_t)
@@ -914,11 +925,7 @@ namespace
     int32_t scriptSectionOnExit(uint32_t)
     {
         auto section = readScriptUByte();
-        ScriptStackEntry entry{
-            .type    = 4,
-            .trigger = section,
-        };
-        pushScriptStack(&entry);
+        pushScriptStack({.type = 4, .trigger = section});
         writePStat(0, TIMESPEED);
         return 1;
     }
@@ -1000,11 +1007,7 @@ namespace
         SCRIPT_PARAM_1 = mapId;
         SCRIPT_STATE_2 = spawnPoint;
         consumeMapChangeShowName();
-        ScriptStackEntry entry{
-            .type    = 4,
-            .trigger = trigger,
-        };
-        pushScriptStack(&entry);
+        pushScriptStack({.type = 4, .trigger = trigger});
         return 3;
     }
     int32_t entityLookAtEntity(uint32_t)
@@ -1161,11 +1164,7 @@ namespace
         SCRIPT_PARAM_1 = readPStat(stat);
         SCRIPT_STATE_2 = readPStat((stat + 1) % 256);
         consumeMapChangeShowName();
-        ScriptStackEntry entry{
-            .type    = 4,
-            .trigger = 0xFF,
-        };
-        pushScriptStack(&entry);
+        pushScriptStack({.type = 4, .trigger = 0xFF});
         return 3;
     }
     int32_t scriptPlaySound(uint32_t)
@@ -1402,13 +1401,12 @@ namespace
         readScriptUByte();
         auto offset = readScriptUShort();
 
-        ScriptStackEntry entry{
+        pushScriptStack({
             .scriptPointer   = SCRIPT_POINTER,
             .activeMapScript = ACTIVE_MAP_SCRIPT,
             .type            = 1,
             .trigger         = 0,
-        };
-        pushScriptStack(&entry);
+        });
         SCRIPT_POINTER = ACTIVE_SCRIPT + offset;
         return 1;
     }
@@ -1419,13 +1417,12 @@ namespace
         auto script  = readScriptUShort();
         auto section = readScriptUShort();
 
-        ScriptStackEntry entry{
+        pushScriptStack({
             .scriptPointer   = SCRIPT_POINTER,
             .activeMapScript = ACTIVE_MAP_SCRIPT,
             .type            = 1,
             .trigger         = 0,
-        };
-        pushScriptStack(&entry);
+        });
         ACTIVE_SCRIPT  = getScript(script);
         SCRIPT_POINTER = getScriptSection(ACTIVE_SCRIPT, section);
         return 1;
@@ -1434,8 +1431,7 @@ namespace
     int32_t jumpReturn(uint32_t)
     {
         readScriptUByte();
-        ScriptStackEntry entry;
-        popScriptStack(&entry);
+        auto entry     = popScriptStack();
         ACTIVE_SCRIPT  = getScript(entry.activeMapScript);
         SCRIPT_POINTER = entry.scriptPointer;
         return 1;
@@ -1597,9 +1593,7 @@ namespace
         CURRENT_SCRIPT_ID = readScriptUShort();
         CURRENT_SCREEN_ID = readScriptUShort();
 
-        ScriptStackEntry entry;
-        entry.type = 3;
-        pushScriptStack(&entry);
+        pushScriptStack({.type = 3});
         // vanilla sets 0x80134FEC to 1 here, but the value is never used
         resetBGM();
         loadMap(CURRENT_SCREEN_ID);
@@ -1609,8 +1603,7 @@ namespace
     int32_t returnFromScriptFile(uint32_t)
     {
         while (true) {
-            ScriptStackEntry entry;
-            popScriptStack(&entry);
+            auto entry = popScriptStack();
 
             if (entry.type == 0) {
                 IS_SCRIPT_PAUSED = 1;
@@ -1642,10 +1635,66 @@ namespace
         }
     }
 
+    bool tickScriptedMovement(const ScriptEntityMovement& movement)
+    {
+        switch (movement.type) {
+            case ScriptMovement::LOOK_AT_ENTITY: return tickLookAtEntity(movement.selfEntity, movement.targetId);
+            case ScriptMovement::SET_ROTATION: return tickEntitySetRotation(movement.selfEntity, movement.posX);
+            case ScriptMovement::WALK_TO_POS:
+                return tickEntityWalkTo(movement.selfEntity, 0xFF, movement.posX, movement.posY, false);
+            case ScriptMovement::WALK_TO_ENTITY:
+                return tickEntityWalkTo(movement.selfEntity, movement.targetId, 0, 0, false);
+            case ScriptMovement::WALK_TO_POS_CAMERA:
+                return tickEntityWalkTo(movement.selfEntity, 0xFF, movement.posX, movement.posY, true);
+            case ScriptMovement::WALK_TO_ENTITY_CAMERA:
+                return tickEntityWalkTo(movement.selfEntity, movement.targetId, 0, 0, true);
+            case ScriptMovement::MOVE_CAMERA_TO_POS:
+                return tickCameraMoveTo(movement.posX, movement.posY, movement.speed);
+            case ScriptMovement::MOVE_CAMERA_TO_ENTITY:
+                return tickCameraMoveToEntity(movement.selfEntity, movement.speed);
+            case ScriptMovement::MOVE_TO_POS:
+                return tickEntityMoveTo(movement.selfEntity, 0xFF, movement.posX, movement.posY, movement.speed, false);
+            case ScriptMovement::MOVE_TO_ENTITY:
+                return tickEntityMoveTo(movement.selfEntity, movement.targetId, 0, 0, movement.speed, false);
+            case ScriptMovement::MOVE_TO_POS_CAMERA:
+                return tickEntityMoveTo(movement.selfEntity, 0xFF, movement.posX, movement.posY, movement.speed, true);
+            case ScriptMovement::MOVE_TO_ENTITY_CAMERA:
+                return tickEntityMoveTo(movement.selfEntity, movement.targetId, 0, 0, movement.speed, true);
+            case ScriptMovement::ROTATE_OBJECT:
+                return tickRotateDoor(movement.selfEntity, static_cast<int8_t>(movement.targetId));
+            case ScriptMovement::MOVE_OBJECT_TO_POS:
+                return tickMoveObjectTo(movement.selfEntity,
+                                        movement.posX, // not vanilla, avoids having to know the actor ID
+                                        movement.targetId,
+                                        movement.unk1,
+                                        movement.unk2);
+            case ScriptMovement::MOVE_TO_AXIS:
+                return tickEntityMoveToAxis(movement.selfEntity,
+                                            movement.posX,
+                                            movement.targetId,
+                                            movement.speed,
+                                            false);
+            case ScriptMovement::MOVE_TO_AXIS_CAMERA:
+                return tickEntityMoveToAxis(movement.selfEntity,
+                                            movement.posX,
+                                            movement.targetId,
+                                            movement.speed,
+                                            true);
+            default:
+            case ScriptMovement::NONE: return false;
+        }
+    }
+
     void tickScriptedMovements()
     {
         for (auto i = 0; i < SCRIPT_MOVEMENT.size(); i++) {
-            if (SCRIPT_MOVEMENT[i].type != ScriptMovement::NONE) tickScriptedMovement(i);
+            auto& movement = SCRIPT_MOVEMENT[i];
+            if (tickScriptedMovement(movement)) {
+                if (i < 10 && movement.type < ScriptMovement::MOVE_TO_POS)
+                    startAnimation(ENTITY_TABLE.getEntityById(i), 0);
+
+                movement.type = ScriptMovement::NONE;
+            }
         }
     }
 

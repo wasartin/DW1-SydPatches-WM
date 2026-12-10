@@ -12,6 +12,7 @@
 #include "Helper.hpp"
 #include "Inventory.hpp"
 #include "InventoryUI.hpp"
+#include "ItemSprite.hpp"
 #include "MapData.hpp"
 #include "MapName.hpp"
 #include "MapObjects.hpp"
@@ -556,7 +557,7 @@ namespace
     {
         if (!MAP_LAYER_ENABLED) return;
 
-        renderOverworldItem(&DROPPED_ITEMS[instanceId]);
+        renderItemSprite(DROPPED_ITEMS[instanceId].type, DROPPED_ITEMS[instanceId].spriteLocation);
         renderDroppedItemShadow(&DROPPED_ITEMS[instanceId]);
     }
 
@@ -933,8 +934,8 @@ extern "C"
 
     void spawnSpriteAtEntity(int32_t scriptId, int32_t nodeId, int32_t sprite)
     {
-        auto* entity = getEntityFromScriptId(scriptId).first;
-        auto* pos    = entity->posData[nodeId].posMatrix.work.t;
+        auto* entity    = getEntityFromScriptId(scriptId).first;
+        const auto& pos = entity->posData[nodeId].posMatrix.work.t;
 
         spawnSpriteAtLocation(pos[0], pos[1], pos[2], sprite, 1);
     }
@@ -992,31 +993,9 @@ extern "C"
         setImpassableRect(tileX - radius, tileY - radius, radius * 2, radius * 2);
     }
 
-    void renderOverworldItem(WorldItem* item)
-    {
-        auto mapPos = getMapPosition(item->spriteLocation);
-        auto width  = (VIEWPORT_DISTANCE << 7) / mapPos.depth;
-        auto layer  = mapPos.depth >> 4;
-
-        if (layer >= 0x1000 && layer <= 0) return;
-
-        POLY_FT4* prim = reinterpret_cast<POLY_FT4*>(libgs_GsGetWorkBase());
-        libgpu_SetPolyFT4(prim);
-        prim->r0    = 0x80;
-        prim->g0    = 0x80;
-        prim->b0    = 0x80;
-        prim->tpage = 5;
-        setItemTexture(prim, item->type);
-        // vanilla modifies the UV when width is larger than 32, but that seems to be redundant?
-
-        setPosDataPolyFT4(prim, mapPos.screenX - width / 2, mapPos.screenY - width / 2, width, width);
-        libgpu_AddPrim(ACTIVE_ORDERING_TABLE->origin + layer, prim);
-        libgs_GsSetWorkBase(prim + 1);
-    }
-
     void initializeDroppedItems()
     {
-        TAMER_ITEM.type = ItemType::NONE;
+        THROWN_ITEM.type = ItemType::NONE;
         for (auto& item : DROPPED_ITEMS)
             item.type = ItemType::NONE;
     }

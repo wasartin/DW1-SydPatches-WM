@@ -5,6 +5,7 @@
 #include "Math.hpp"
 #include "Model.hpp"
 #include "Partner.hpp"
+#include "Script.hpp"
 #include "Tamer.hpp"
 #include "extern/STD.hpp"
 #include "extern/dw1.hpp"
@@ -409,17 +410,6 @@ extern "C"
         // }
     }
 
-    void startNPCAnimation(uint32_t scriptId, uint8_t animId)
-    {
-        for (int32_t i = 0; i < 8; i++) {
-            NPCEntity* entity = reinterpret_cast<NPCEntity*>(ENTITY_TABLE.getEntityById(i + 2));
-            if (entity != nullptr && entity->scriptId == scriptId) {
-                startAnimation(entity, animId);
-                return;
-            }
-        }
-    }
-
     void setLoopCountToOne(uint32_t scriptId)
     {
         auto* entity = getEntityFromScriptId(scriptId).first;
@@ -482,8 +472,8 @@ extern "C"
         }
 
         for (int32_t i = 0; i < 8; i++) {
-            if (LOADED_DIGIMON_MODELS[i] == -1) continue;
-            unloadModel(LOADED_DIGIMON_MODELS[i], EntityType::NPC);
+            if (LOADED_DIGIMON_MODELS[i] == DigimonType::INVALID) continue;
+            unloadModel(static_cast<int32_t>(LOADED_DIGIMON_MODELS[i]), EntityType::NPC);
         }
 
         initializeLoadedNPCModels();

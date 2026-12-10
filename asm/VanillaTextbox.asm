@@ -1,15 +1,6 @@
 .open "work/DIGIMON/SLUS_010.32",0x80090000
 .psx
 
-;.org 0x800ef200
-;  jal initializeTextbox
-;.org 0x80104728
-;  jal initializeTextbox
-;.org 0x80104764
-;  jal initializeTextbox
-.org 0x80105bbc
-  jal initializeTextbox
-
 ;.org 0x800fde44
 ;  jal getVRAMModeCoords
 ;.org 0x800ff240
@@ -39,18 +30,18 @@
 ;  jal registerTextbox
 ;.org 0x80101ee0
 ;  jal registerTextbox
-.org 0x801071c4
-  jal registerTextbox
-.org 0x801076d8
-  jal registerTextbox
-.org 0x80107754
-  jal registerTextbox
-.org 0x8010796c
-  jal registerTextbox
-.org 0x80107c10
-  jal registerTextbox
-.org 0x80107dcc
-  jal registerTextbox
+;.org 0x801071c4
+;  jal registerTextbox
+;.org 0x801076d8
+;  jal registerTextbox
+;.org 0x80107754
+;  jal registerTextbox
+;.org 0x8010796c
+;  jal registerTextbox
+;.org 0x80107c10
+;  jal registerTextbox
+;.org 0x80107dcc
+;  jal registerTextbox
 .org 0x80109d00
   jal registerTextbox
 .org 0x80109ea8
@@ -145,18 +136,18 @@
 ;  jal createTextbox
 ;.org 0x80101ec8
 ;  jal createTextbox
-.org 0x801071ac
-  jal createTextbox
-.org 0x801076c0
-  jal createTextbox
-.org 0x8010773c
-  jal createTextbox
-.org 0x80107954
-  jal createTextbox
-.org 0x80107bf8
-  jal createTextbox
-.org 0x80107db4
-  jal createTextbox
+;.org 0x801071ac
+;  jal createTextbox
+;.org 0x801076c0
+;  jal createTextbox
+;.org 0x8010773c
+;  jal createTextbox
+;.org 0x80107954
+;  jal createTextbox
+;.org 0x80107bf8
+;  jal createTextbox
+;.org 0x80107db4
+;  jal createTextbox
 .org 0x80109ce8
   jal createTextbox
 .org 0x80109e90
@@ -190,18 +181,18 @@
 ;  jal setupBoxOrigin
 ;.org 0x80101e10
 ;  jal setupBoxOrigin
-.org 0x8010713c
-  jal setupBoxOrigin
-.org 0x80107674
-  jal setupBoxOrigin
-.org 0x801076fc
-  jal setupBoxOrigin
-.org 0x80107908
-  jal setupBoxOrigin
-.org 0x80107bac
-  jal setupBoxOrigin
-.org 0x80107d68
-  jal setupBoxOrigin
+;.org 0x8010713c
+;  jal setupBoxOrigin
+;.org 0x80107674
+;  jal setupBoxOrigin
+;.org 0x801076fc
+;  jal setupBoxOrigin
+;.org 0x80107908
+;  jal setupBoxOrigin
+;.org 0x80107bac
+;  jal setupBoxOrigin
+;.org 0x80107d68
+;  jal setupBoxOrigin
 
 .org 0x80109ccc
   li v0, tickScriptDialogueBox

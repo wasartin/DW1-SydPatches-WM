@@ -2,7 +2,6 @@
 .include "asm/SLUS_labels.asm"
 
 .include "asm/GameData.asm"
-.include "asm/Jukebox.asm"
 .include "asm/RaiseDataReloc.asm"
 .include "asm/EvoDataReloc.asm"
 .include "asm/Softlocks.asm"
@@ -25,6 +24,7 @@
 .include "asm/Fade.asm"
 .include "asm/Effects.asm"
 .include "asm/EFE.asm"
+.include "asm/EFEDAT.asm"
 .include "asm/NPCEntity.asm"
 .include "asm/UIElements.asm"
 .include "asm/Sound.asm"
@@ -37,7 +37,6 @@
 .include "asm/InventoryUI.asm"
 .include "asm/GameTime.asm"
 .include "asm/Script.asm"
-.include "asm/MapObjects.asm"
 .include "asm/Matrix.asm"
 .include "asm/Fishing.asm"
 .include "asm/VanillaText.asm"

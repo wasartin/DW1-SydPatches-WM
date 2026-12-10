@@ -35,12 +35,13 @@ FLAGS="-O3 -std=c++23 -T linker.ld -mabi=32 -march=r3000 -r -mel -nostdlib -mexp
 "$MIPS_CXX" CustomUI.cpp -o ../compiled/CustomUI.lib $FLAGS
 "$MIPS_CXX" GameData.cpp -o ../compiled/GameData.lib $FLAGS
 "$MIPS_CXX" MapData.cpp -o ../compiled/MapData.lib $FLAGS
+"$MIPS_CXX" MusicNameList.cpp -o ../compiled/MusicNameList.lib $FLAGS
 
-"$MIPS_CXX" UIBox.cpp BuffModel.cpp ThrownItem.cpp Pause.cpp Input.cpp dw1.cpp GameTime.cpp InventoryUI.cpp Timestamp.cpp FixedNumbers.cpp Fade.cpp GameObjects.cpp Helper.cpp NPCEntity.cpp Entity.cpp Tamer.cpp Effects.cpp HealingParticles.cpp CloudFX.cpp ParticleFX.cpp EntityParticleFX.cpp MeramonShake.cpp -o ../compiled/Cave1.lib $FLAGS
+"$MIPS_CXX" ItemSprite.cpp UIBox.cpp BuffModel.cpp ThrownItem.cpp Pause.cpp Input.cpp dw1.cpp GameTime.cpp InventoryUI.cpp Timestamp.cpp FixedNumbers.cpp Fade.cpp GameObjects.cpp Helper.cpp NPCEntity.cpp Entity.cpp Tamer.cpp Effects.cpp HealingParticles.cpp CloudFX.cpp ParticleFX.cpp EntityParticleFX.cpp MeramonShake.cpp -o ../compiled/Cave1.lib $FLAGS
 "$MIPS_CXX" NinjamonEffect.cpp MapName.cpp Map.cpp Model.cpp ItemEffects.cpp ItemFunctions.cpp GameMenu.cpp PlayerMenu.cpp StatsView.cpp TechView.cpp PlayerInfoView.cpp PlayerChartView.cpp PlayerMedalView.cpp PlayerCardView.cpp -o ../compiled/Cave2.lib $FLAGS
 "$MIPS_CXX" MenuTab.cpp ConditionBubble.cpp VanillaText.cpp Fishing.cpp Matrix.cpp Utils.cpp Files.cpp EFE.cpp MapObjects.cpp Partner.cpp DOOA/DOOA.cpp CombatCommon.cpp Inventory.cpp Sound.cpp Math.cpp Camera.cpp Battle.cpp Tournament.cpp DigimonData.cpp Transformation.cpp Evolution.cpp DigimonMenu.cpp -o ../compiled/Cave3.lib $FLAGS
 "$MIPS_CXX" Butterfly.cpp -o ../compiled/Cave4.lib $FLAGS
-"$MIPS_CXX" Textbox.cpp AtlasFont.cpp Main.cpp BattleEndBox.cpp VS/Intro.cpp VS/InitVS.cpp VS/DigimonAI.cpp VS/TimeoutWindow.cpp VS/SelectDigimon.cpp VS/SelectMapMode.cpp ItemMenu.cpp MonochromonMoodBubble.cpp Misc.cpp RecycleShop.cpp BitsBox.cpp ItemMenuAmountBox.cpp SingleCardConfirmMenu.cpp ItemDescriptionBox.cpp Script.cpp GameState.cpp VanillaTextbox.cpp ScriptEngine.cpp -o ../compiled/Cave5.lib $FLAGS
+"$MIPS_CXX" CardShop.cpp Textbox.cpp AtlasFont.cpp Main.cpp BattleEndBox.cpp VS/Intro.cpp VS/InitVS.cpp VS/DigimonAI.cpp VS/TimeoutWindow.cpp VS/SelectDigimon.cpp VS/SelectMapMode.cpp ItemMenu.cpp MonochromonMoodBubble.cpp Misc.cpp RecycleShop.cpp BitsBox.cpp ItemMenuAmountBox.cpp SingleCardConfirmMenu.cpp ItemDescriptionBox.cpp Script.cpp GameState.cpp VanillaTextbox.cpp ScriptEngine.cpp -o ../compiled/Cave5.lib $FLAGS
 "$MIPS_CXX" DebugMenu.cpp -o ../compiled/Cave6.lib $FLAGS
 "$MIPS_CXX" \
     KAR/CurlingAimScroll.cpp \
@@ -81,13 +82,10 @@ FLAGS="-O3 -std=c++23 -T linker.ld -mabi=32 -march=r3000 -r -mel -nostdlib -mexp
 
 # Shared control source is emitted into each overlay's disjoint owned regions.
 "$MIPS_CXX" BTL/EFEDispatch.cpp -o ../compiled/BTLEFEDispatch.lib $FLAGS
-"$MIPS_CXX" BTL/EFEControl.cpp -o ../compiled/BTLEFEControl.lib $FLAGS
 "$MIPS_CXX" BTL/EFERun.cpp -o ../compiled/BTLEFERun.lib $FLAGS
 "$MIPS_CXX" STD/EFEDispatch.cpp -o ../compiled/STDEFEDispatch.lib $FLAGS
-"$MIPS_CXX" STD/EFEControl.cpp -o ../compiled/STDEFEControl.lib $FLAGS
 "$MIPS_CXX" STD/EFERun.cpp -o ../compiled/STDEFERun.lib $FLAGS
 "$MIPS_CXX" VS/EFEDispatch.cpp -o ../compiled/VSEFEDispatch.lib $FLAGS
-"$MIPS_CXX" VS/EFEControl.cpp -o ../compiled/VSEFEControl.lib $FLAGS
 "$MIPS_CXX" VS/EFERun.cpp -o ../compiled/VSEFERun.lib $FLAGS
 
 # Shared EFE source; each overlay owns one emitted copy and its borrowed pointer.
@@ -101,8 +99,14 @@ done
 
 # Shared engine source, emitted only in its owning overlay.
 for mode in BTL STD VS; do
+    "$MIPS_CXX" "${mode}/EFEControl.cpp" -o "../compiled/${mode}EFEControl.lib" $FLAGS "-DEFE_ENTRY(name)=${mode}_##name"
     "$MIPS_CXX" EFE/Arithmetic.cpp -o "../compiled/${mode}EFEArithmetic.lib" $FLAGS \
         -DEFE_applyVariableOperator=${mode}_applyEFEVariableOperator
+    for unit in VectorArithmetic EntityQueries HitEntity TargetSelection AttackCollision TargetCollision SubEffect \
+                BonePosition BoneQuery BoneTransform EntityTransform Interpolation ModelColor ModelDraw Movement \
+                Palette ParentTransfer ParticleFlash ProjectedSprite Projection RadialWaves Ribbon RingTube Rotation ScreenSprite Trigonometry VectorGeometry; do
+        "$MIPS_CXX" "EFE/${unit}.cpp" -o "../compiled/${mode}EFE${unit}.lib" $FLAGS "-DEFE_ENTRY(name)=${mode}_##name"
+    done
     bindings=(
         -DEFE_loadNextFile=${mode}_loadNextEFEFile
         -DEFE_setupLoadedFile=${mode}_setupLoadedEFEFile
@@ -131,6 +135,7 @@ for mode in BTL STD VS; do
     "$MIPS_CXX" EFE/Frame.cpp -o "../compiled/${mode}EFEFrame.lib" $FLAGS "${bindings[@]}"
     "$MIPS_CXX" EFE/Initialize.cpp -o "../compiled/${mode}EFEInitialize.lib" $FLAGS "${bindings[@]}"
     "$MIPS_CXX" EFE/Sound.cpp -o "../compiled/${mode}EFESound.lib" $FLAGS "${bindings[@]}"
+    "$MIPS_CXX" EFE/UVAnimation.cpp -o "../compiled/${mode}EFEUVAnimation.lib" $FLAGS "-DEFE_ENTRY(name)=${mode}_##name"
     "$MIPS_CXX" EFE/SlotScript.cpp -o "../compiled/${mode}EFESlotScript.lib" $FLAGS "${bindings[@]}"
 done
 

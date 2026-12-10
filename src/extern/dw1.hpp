@@ -344,14 +344,6 @@ extern "C"
         }
     };
 
-    struct RGB5551
-    {
-        uint16_t red   : 5;
-        uint16_t green : 5;
-        uint16_t blue  : 5;
-        uint16_t alpha : 1;
-    };
-
     enum class DigimonType : int32_t
     {
         TAMER               = 0,
@@ -597,7 +589,7 @@ extern "C"
         int16_t currentMP;
         int16_t unk1;
         uint8_t unk2_1;
-        uint8_t unk2_2;
+        uint8_t isHit;
         int16_t vabId;
         uint8_t chargeMode;
         uint8_t field7_0x57;
@@ -759,6 +751,17 @@ extern "C"
         {
             if (instanceId < 0 || instanceId > 9) return nullptr;
             return table[instanceId];
+        }
+
+        /*
+         * Gets the index of an entity, or an empty optional if it is absent from the table.
+         */
+        constexpr dtl::optional<int32_t> getEntityIndex(const Entity* entity) const
+        {
+#pragma GCC unroll 1
+            for (int32_t i = 0; i < static_cast<int32_t>(table.size()); ++i)
+                if (table[i] == entity) return i;
+            return dtl::nullopt;
         }
 
         /*
@@ -1620,13 +1623,13 @@ extern "C"
 
     struct GameState
     {
-        dtl::array<uint8_t, 6> dailySingleCards;
-        dtl::array<uint8_t, 78> recycleItems;
-        dtl::array<ItemType, 128> bank;
-        dtl::array<uint8_t, 33> cards;
-        dtl::array<uint8_t, 100> triggers; // bitset
-        dtl::array<uint8_t, 256> pstats;
-        dtl::array<ScriptStackEntry, 8> scriptStack;
+        dtl::array<uint8_t, 6> dailySingleCards{};
+        dtl::array<uint8_t, 78> recycleItems{};
+        dtl::array<uint8_t, 128> bank{};
+        dtl::array<uint8_t, 33> cards{};
+        dtl::array<uint8_t, 100> triggers{}; // bitset
+        dtl::array<uint8_t, 256> pstats{};
+        dtl::array<ScriptStackEntry, 8> scriptStack{};
     };
 
     enum class ItemMenuType : uint8_t
@@ -1682,6 +1685,12 @@ extern "C"
         int16_t unk2;
     };
 
+    struct JukeboxEntry
+    {
+        uint8_t font;
+        uint8_t track;
+    };
+
     static_assert(sizeof(BirdraTarget) == 8);
     static_assert(sizeof(GameState) == 0x29C);
     static_assert(sizeof(ItemMenuBuyEntry) == 2);
@@ -1696,7 +1705,8 @@ extern "C"
     extern EvolutionPath EVO_PATHS_DATA[];
     extern EvoRequirements EVO_REQ_DATA[];
 
-    extern dtl::array<uint8_t*, 63> MUSIC_NAME_LIST;
+    extern dtl::array<JukeboxEntry, 63> JUKEBOX_ENTRIES;
+    extern uint8_t JUKEBOX_SELECTED_TRACK;
     extern dtl::array<BirdraTarget, 6> BIRDRA_TRANSPORT_TARGETS;
     extern uint8_t* ARRAY_SECTION_START;
     extern size_t ARRAY_SECTION_OFFSET;
@@ -1771,7 +1781,7 @@ extern "C"
     extern dtl::array<uint8_t*, 10> VHB_HEADER_ADDR;
     extern int32_t ACTIVE_MAP_SOUND_ID;
     extern CombatData* COMBAT_DATA_PTR;
-    extern CardEntry CARD_DATA[66];
+    extern dtl::array<CardEntry, 66> CARD_DATA;
     extern int16_t PLAYTIME_HOURS;
     extern int16_t PLAYTIME_MINUTES;
     extern int16_t MERIT;
@@ -1819,7 +1829,7 @@ extern "C"
     extern PoopPile WORLD_POOP[100];
     extern uint8_t CURRENT_POOP_ID;
     extern uint8_t PARTNER_AREA_RESPONSE;
-    extern TamerItem TAMER_ITEM;
+    extern TamerItem THROWN_ITEM;
     extern uint8_t PARTNER_STATE;
     extern uint8_t PARTNER_SUB_STATE;
     extern uint32_t IS_NATURAL_DEATH;
@@ -1866,6 +1876,7 @@ extern "C"
     extern uint8_t TEXTBOX_OPEN_TIMER;
     extern uint8_t SKIP_DAYTIME_TRANSITION;
     extern uint8_t ACTIVE_BGM_FONT;
+    extern uint8_t ACTIVE_BGM_TRACK;
     extern int32_t ACTIVE_FRAMEBUFFER;
     extern uint8_t GS_WORK_BASES[2][81920];
     extern GsOT GS_ORDERING_TABLE[2];
@@ -1886,6 +1897,7 @@ extern "C"
     extern EFEFlashData* EFE_FLASH_DATA;
     extern int32_t FLASH_INSTANCE;
     extern uint8_t* EFE_DATA_STACK;
+    extern int32_t EFE_HIT_ENTITY_INDEX;
     extern int32_t EFE_TARGET_INDEX;
     extern int32_t EFE_SCRIPT_RESULT;
     extern EFESubEffect* EFE_CURRENT_SUBEFFECT;
@@ -1911,7 +1923,7 @@ extern "C"
     extern int16_t CAMERA_X_PREVIOUS;
     extern int16_t CAMERA_Y_PREVIOUS;
     extern LocalMapObjectInstance LOCAL_MAP_OBJECT_INSTANCE[188];
-    extern int32_t LOADED_DIGIMON_MODELS[8];
+    extern dtl::array<DigimonType, 8> LOADED_DIGIMON_MODELS;
     extern CollisionCode NPC_COLLISION_STATE[8];
     extern uint8_t SELECTED_MEDAL;
     extern uint8_t MEDAL_SELECTOR_INDEX;
@@ -2018,7 +2030,6 @@ extern "C"
     extern int16_t TEXTBOX_ORIGIN_Z;
     extern uint8_t* ACTIVE_SCRIPT;
     extern uint16_t* SELECTION_POINTER;
-    extern dtl::array<const uint8_t*, 23> TOURNAMENT_NAME_LIST;
     extern int16_t TMP_TAMER_LEVEL;
     extern int16_t TMP_LIVES;
     extern int16_t BATTLES_STARTED;
@@ -2036,6 +2047,14 @@ extern "C"
     extern uint8_t SCRIPT_TEXTBOX_SPEAKER_MODE;
     extern uint32_t SCRIPT_SECTION_IS_EVENT;
     extern uint16_t ACTIVE_TALKED_TO_ENTITY;
+    extern dtl::array<uint8_t, 25000> MAPHEAD_SCRIPT_BUFFER;
+    extern dtl::array<uint32_t, 2048> SCRIPT_OFFSET_TABLE;
+    extern dtl::array<uint8_t, 16384> MAP_SCRIPT_BUFFER;
+    extern GameState GAME_STATE_DATA;
+    extern uint16_t SCRIPT_STACK_OFFSET;
+    extern uint8_t SCRIPT_SECTION;
+    // TODO: should be array to array<uint8_t, 64>, but we might want to get rid of it entirely
+    extern dtl::array<uint8_t, 64 * 21> TEXTBOX_LINES_BUFFER;
 
     // TODO can be relocated
     extern dtl::array<uint8_t, 2048> MEDAL_MESH;
@@ -2055,19 +2074,21 @@ extern "C"
     extern dtl::array<SVector, 177> CONDITION_FX_OFFSETS;
     extern uint16_t ACTIVE_MAP_SCRIPT;
 
-    void scriptUnloadModel(DigimonType type);
+    void tickMojyaTradeMenu(int32_t);
+    void renderMojyaTradeMenu(int32_t);
+    void updateMojyaTradeStrings();
+    void tickBirdraTransportWindow(int32_t);
+    void renderBirdraTransportWindow(int32_t);
+    void tickJukeboxMenu(int32_t);
+    void renderJukeboxMenu(int32_t);
+    void updateKeeperTextbox(int32_t side);
+    void tickItemKeeperWindow(int32_t);
+    void renderKeeperBoxLeft(int32_t);
+    void renderKeeperBoxRight(int32_t);
+    void tickCardMenu(int32_t);
+    void renderCardMenu(int32_t);
     void openSaveMachine();
     void gameClearSave();
-    void scriptLoadModel(DigimonType type);
-    void pushScriptStack(ScriptStackEntry* data);
-    void popScriptStack(ScriptStackEntry* data);
-    void resetBGM();
-    void scriptInstructionFBtoFF(uint32_t instruction);
-    void scriptInstruction10to27(uint32_t instruction);
-    void scriptInstruction28to3F(uint32_t instruction);
-    void scriptInstruction46to58(uint32_t instruction);
-    void scriptInstruction5Ato5F(uint32_t instruction);
-    void scriptInstruction64to7E(uint32_t instruction);
     void openMeritShop();
     void openMojyamonShop();
     void openRecycleShop();
@@ -2081,29 +2102,13 @@ extern "C"
     bool scriptTickMainMenu();
     void tickScriptedMovement(int32_t actorId);
     int16_t drawGlyph(uint16_t codepoint, uint32_t posX, uint32_t posY);
-    void scriptPauseGame(int32_t speaker);
     int32_t drawString2(const uint8_t* str, int32_t x, int32_t y, int32_t unused);
-    void setCardAmount(int32_t cardType, int32_t amount);
-    uint8_t* getScript(uint32_t scriptId);
-    uint8_t* getScriptSection(uint8_t* ptr, int32_t section);
-    void unsetTrigger(int32_t id);
     void tickMainMenu(int32_t instanceId);
     void renderMainMenu(int32_t instanceId);
-    void updateBGM();
-    void runMapHeadScript(uint8_t mapId);
-    void initializeLoadedNPCModels();
-    bool isTriggerSet(int32_t trigger);
-    void playBGM(uint8_t soundFont);
-    uint8_t getCardAmount(uint8_t cardId);
-    uint8_t readPStat(int32_t address);
-    void writePStat(int32_t address, uint8_t value);
     void clearTextSubArea(RECT* rect);
-    void setTrigger(uint32_t triggerId);
     void clearTextArea();
     void setTextColor(int32_t color);
-    void callScriptSection(int32_t scriptId, uint32_t scriptSection, uint32_t param);
     void initializeFontCLUT();
-    void initializeScripts();
     void initializeNamingBuffer(int32_t mode);
     int32_t newGameStateMachine();
 }
@@ -2121,7 +2126,6 @@ static_assert(sizeof(PartnerPara) == 0x84);
 static_assert(sizeof(Position) == 4);
 static_assert(sizeof(GlyphData) == 24);
 static_assert(sizeof(RGB8) == 3);
-static_assert(sizeof(RGB5551) == 2);
 static_assert(sizeof(EvolutionPath) == 11);
 static_assert(sizeof(NPCEntity) == 0x68);
 static_assert(sizeof(EvoSequenceData) == 0x34);

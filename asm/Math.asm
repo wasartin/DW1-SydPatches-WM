@@ -1,106 +1,5 @@
 .open "work/DIGIMON/SLUS_010.32",0x80090000
 .psx
-  
-;.org 0x800a47cc
-;  jal random
-;.org 0x800a5f10
-;  jal random
-;.org 0x800a6970
-;  jal random
-;.org 0x800a6e80
-;  jal random
-;.org 0x800a6f6c
-;  jal random
-;.org 0x800a72e4
-;  jal random
-;.org 0x800a74ec
-;  jal random
-;.org 0x800a74fc
-;  jal random
-;.org 0x800a8110
-;  jal random
-;.org 0x800a8484
-;  jal random
-;.org 0x800a8614
-;  jal random
-;.org 0x800acc0c
-;  jal random
-;.org 0x800b403c
-;  jal random
-;.org 0x800b4048
-;  jal random
-;.org 0x800b4d88
-;  jal random
-;.org 0x800b4f60
-;  jal random
-;.org 0x800b52a8
-;  jal random
-;.org 0x800b52c4
-;  jal random
-;.org 0x800b5438
-;  jal random
-;.org 0x800b5454
-;  jal random
-;.org 0x800c5694
-;  jal random
-;.org 0x800c56e8
-;  jal random
-;.org 0x800c59f0
-;  jal random
-;.org 0x800def60
-;  jal random
-;.org 0x800deff4
-;  jal random
-;.org 0x800df03c
-;  jal random
-;.org 0x800e32e0
-;  jal random
-;.org 0x800e6aec
-;  jal random
-;.org 0x800e6b78
-;  jal random
-;.org 0x800e8788
-;  jal random
-;.org 0x800e88f0
-;  jal random
-;.org 0x800ed054
-;  jal random
-;.org 0x800ed1e0
-;  jal random
-;.org 0x800ed2b0
-;  jal random
-;.org 0x800ed370
-;  jal random
-;.org 0x800ed524
-;  jal random
-;.org 0x800ed560
-;  jal random
-;.org 0x800f3cd4
-;  jal random
-;.org 0x800f44a4
-;  jal random
-;.org 0x800f44d0
-;  jal random
-;.org 0x800f5570
-;  jal random
-;.org 0x800f6958
-;  jal random
-;.org 0x800f6974
-;  jal random
-;.org 0x800f70ec
-;  jal random
-;.org 0x800fc1ec
-;  jal random
-;.org 0x800fc3b4
-;  jal random
-;.org 0x800fe588
-;  jal random
-;.org 0x80102d24
-;  jal random
-.org 0x80106e20
-  jal random
-.org 0x80106ee0
-  jal random
 
 ;.org 0x800adc6c
 ;  jal worldPosToScreenPos
@@ -142,10 +41,6 @@
 .org 0x8005cf74
   jal addWithLimit
 
-.org 0x80066678
-  jal findAABBHitEntity
-.org 0x8006ab58
-  jal findAABBHitEntity
 .org 0x80070d4c
   jal findAABBHitEntity
 
@@ -233,20 +128,6 @@
   jal sin
 .org 0x8005e4e8
   jal sin
-.org 0x80067138
-  jal sin
-.org 0x8006b4ec
-  jal sin
-.org 0x8006b664
-  jal sin
-.org 0x8006b680
-  jal sin
-.org 0x8006c0cc
-  jal sin
-.org 0x8006d414
-  jal sin
-.org 0x8006d430
-  jal sin
 .org 0x8006ef48
   jal sin
 .org 0x8006f2b4
@@ -254,12 +135,6 @@
 .org 0x80070254
   jal sin
 
-.org 0x800670f8
-  jal cos
-.org 0x8006b504
-  jal cos
-.org 0x8006c0e4
-  jal cos
 .org 0x8006f2f8
   jal cos
 .org 0x80070120
@@ -273,25 +148,9 @@
   jal atan
 .org 0x8005c42c
   jal atan
-.org 0x8006b038
-  jal atan
-.org 0x8006b0bc
-  jal atan
-.org 0x8006b494
-  jal atan
-.org 0x8006b570
-  jal atan
-.org 0x8006ce50
-  jal atan
 .org 0x8006e79c
   jal atan
 
-.org 0x8006d024
-  jal lerp
-.org 0x8006d040
-  jal lerp
-.org 0x8006d05c
-  jal lerp
 .org 0x8006eef0
   jal lerp
 .org 0x8006ef3c
@@ -323,10 +182,6 @@
 .org 0x800726f8
   jal lerp
 
-.org 0x8006715c
-  jal worldPosToScreenPos
-.org 0x8006c6e0
-  jal worldPosToScreenPos
 .org 0x8006e96c
   jal worldPosToScreenPos
 .org 0x8006e998
@@ -361,10 +216,6 @@
 .org 0x8006472c
   jal addWithLimit
 
-.org 0x8006ec70
-  jal findAABBHitEntity
-.org 0x80073164
-  jal findAABBHitEntity
 .org 0x800792ec
   jal findAABBHitEntity
 
@@ -492,20 +343,6 @@
   jal sin
 .org 0x8006632c
   jal sin
-.org 0x8006f730
-  jal sin
-.org 0x80073af8
-  jal sin
-.org 0x80073c70
-  jal sin
-.org 0x80073c8c
-  jal sin
-.org 0x800746d8
-  jal sin
-.org 0x800759f0
-  jal sin
-.org 0x80075a0c
-  jal sin
 .org 0x800774e8
   jal sin
 .org 0x80077854
@@ -513,12 +350,6 @@
 .org 0x800787f4
   jal sin
 
-.org 0x8006f6f0
-  jal cos
-.org 0x80073b10
-  jal cos
-.org 0x800746f0
-  jal cos
 .org 0x80077898
   jal cos
 .org 0x800786c0
@@ -540,16 +371,6 @@
   jal atan
 .org 0x80064414
   jal atan
-.org 0x80073644
-  jal atan
-.org 0x800736c8
-  jal atan
-.org 0x80073aa0
-  jal atan
-.org 0x80073b7c
-  jal atan
-.org 0x8007542c
-  jal atan
 .org 0x80076d78
   jal atan
 
@@ -567,12 +388,6 @@
   jal lerp
 .org 0x8005b4ec
   jal lerp
-.org 0x80075600
-  jal lerp
-.org 0x8007561c
-  jal lerp
-.org 0x80075638
-  jal lerp
 .org 0x80077490
   jal lerp
 .org 0x800774dc
@@ -588,10 +403,6 @@
 .org 0x80078760
   jal lerp
 
-.org 0x8006f754
-  jal worldPosToScreenPos
-.org 0x80074cec
-  jal worldPosToScreenPos
 .org 0x80076f38
   jal worldPosToScreenPos
 .org 0x80076f60
@@ -614,10 +425,6 @@
 .org 0x8005c334
   jal addWithLimit
 
-.org 0x80064d40
-  jal findAABBHitEntity
-.org 0x80069234
-  jal findAABBHitEntity
 .org 0x8006f3bc
   jal findAABBHitEntity
 
@@ -687,20 +494,6 @@
   jal sin
 .org 0x8005dd10
   jal sin
-.org 0x80065800
-  jal sin
-.org 0x80069bc8
-  jal sin
-.org 0x80069d40
-  jal sin
-.org 0x80069d5c
-  jal sin
-.org 0x8006a7a8
-  jal sin
-.org 0x8006bac0
-  jal sin
-.org 0x8006badc
-  jal sin
 .org 0x8006d5b8
   jal sin
 .org 0x8006d924
@@ -708,12 +501,6 @@
 .org 0x8006e8c4
   jal sin
 
-.org 0x800657c0
-  jal cos
-.org 0x80069be0
-  jal cos
-.org 0x8006a7c0
-  jal cos
 .org 0x8006d968
   jal cos
 .org 0x8006e790
@@ -735,16 +522,6 @@
   jal atan
 .org 0x8005c01c
   jal atan
-.org 0x80069714
-  jal atan
-.org 0x80069798
-  jal atan
-.org 0x80069b70
-  jal atan
-.org 0x80069c4c
-  jal atan
-.org 0x8006b4fc
-  jal atan
 .org 0x8006ce48
   jal atan
 
@@ -762,12 +539,6 @@
   jal lerp
 .org 0x8005a768
   jal lerp
-.org 0x8006b6d0
-  jal lerp
-.org 0x8006b6ec
-  jal lerp
-.org 0x8006b708
-  jal lerp
 .org 0x8006d560
   jal lerp
 .org 0x8006d5ac
@@ -783,10 +554,6 @@
 .org 0x8006e830
   jal lerp
 
-.org 0x80065824
-  jal worldPosToScreenPos
-.org 0x8006adbc
-  jal worldPosToScreenPos
 .org 0x8006d008
   jal worldPosToScreenPos
 .org 0x8006d030

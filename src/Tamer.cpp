@@ -1085,11 +1085,6 @@ extern "C"
         }
     }
 
-    void Tamer_startAnimation(int32_t animId)
-    {
-        startAnimation(&TAMER_ENTITY, animId);
-    }
-
     void initializeTamer(DigimonType type,
                          int32_t posX,
                          int32_t posY,
@@ -1128,26 +1123,6 @@ extern "C"
         setEntityRotation(0, TAMER_ENTITY.posData->rotation.x, rotation, TAMER_ENTITY.posData->rotation.z);
         setupEntityMatrix(0);
         startAnimation(&TAMER_ENTITY, 0);
-    }
-
-    void startFeedingItem(ItemType item)
-    {
-        if (TAMER_ITEM.type != ItemType::NONE) return;
-
-        TAMER_ITEM.type = item;
-        Tamer_setState(6);
-        Partner_setState(5);
-        removeObject(ObjectID::GAME_MENU, 0);
-        IS_IN_MENU = 0;
-        startGameTime();
-    }
-
-    void removeTamerItem()
-    {
-        if (TAMER_ITEM.type == ItemType::NONE) return;
-
-        removeObject(ObjectID::THROWN_ITEM, 0);
-        TAMER_ITEM.type = ItemType::NONE;
     }
 
     void initializeTamerWaypoints()
