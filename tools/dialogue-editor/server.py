@@ -20,6 +20,7 @@ ROOT = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, os.path.join(ROOT, "tools", "scripts"))
 import dw1context  # noqa: E402
 import dw1digimon  # noqa: E402
+import dw1npcs  # noqa: E402
 import dw1evolution  # noqa: E402
 import dw1script as d  # noqa: E402
 import dw1sprites  # noqa: E402
@@ -215,6 +216,8 @@ class Handler(SimpleHTTPRequestHandler):
                 return self.send_json(dw1evolution.build())
             if url.path == "/api/digimon":
                 return self.send_json(dw1digimon.build())
+            if url.path == "/api/npcs":
+                return self.send_json(dw1npcs.build())
             if url.path == "/api/search":
                 q = parse_qs(url.query).get("q", [""])[0]
                 return self.send_json(self.project.search(q) if len(q) >= 2 else [])

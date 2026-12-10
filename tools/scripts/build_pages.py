@@ -15,6 +15,7 @@ import shutil
 import sys
 
 import dw1digimon
+import dw1npcs
 import dw1evolution
 import dw1sprites
 
@@ -27,7 +28,7 @@ ABOUT = ('<div class="hint evo-about">Read-only copy. Data from Digimon World (U
 
 
 # static page name for each editor page
-PAGES = {"evolution.html": "index.html", "others.html": "others.html"}
+PAGES = {"evolution.html": "index.html", "others.html": "others.html", "npcs.html": "npcs.html"}
 
 
 def static_text(text):
@@ -62,7 +63,9 @@ def build(out_dir):
     write(os.path.join(out_dir, "digimon.json"), json.dumps(digimon, separators=(",", ":")))
     write(os.path.join(out_dir, "index.html"), page_html("evolution.html", '<div class="evo-tree"'))
     write(os.path.join(out_dir, "others.html"), page_html("others.html", '<div id="gallery"'))
-    for name in ("evolution.js", "others.js", "style.css"):
+    write(os.path.join(out_dir, "npcs.json"), json.dumps(dw1npcs.build(), separators=(",", ":")))
+    write(os.path.join(out_dir, "npcs.html"), page_html("npcs.html", '<table class="npc-table"'))
+    for name in ("evolution.js", "others.js", "npcs.js", "style.css"):
         write(os.path.join(out_dir, name), static_text(open(os.path.join(STATIC, name), encoding="utf-8").read()))
     shutil.rmtree(os.path.join(out_dir, "pictures"), ignore_errors=True)  # the old card art
     sprites = os.path.join(out_dir, "sprites")

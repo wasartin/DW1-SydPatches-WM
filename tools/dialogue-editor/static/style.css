@@ -492,3 +492,26 @@ a.chip:hover { border-color: var(--accent-2); }
 .pic.gal.none { font-size: 30px; }
 ul.plain { margin: 0; padding-left: 18px; }
 ul.plain li { margin: 2px 0; }
+
+/* NPC Battles page */
+.npc-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.npc-table th { position: sticky; top: 0; z-index: 2; background: var(--bg); text-align: left; font-weight: 600;
+  color: var(--muted); padding: 6px 8px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+.npc-table th.sortable { cursor: pointer; user-select: none; }
+.npc-table th.sortable:hover { color: var(--text); }
+.npc-table th.asc::after { content: " ▲"; font-size: 9px; }
+.npc-table th.desc::after { content: " ▼"; font-size: 9px; }
+.npc-table td { padding: 3px 8px; border-bottom: 1px solid rgba(255, 255, 255, 0.04); vertical-align: middle; }
+.npc-table tbody tr { cursor: pointer; }
+.npc-table tbody tr:hover { background: var(--panel); }
+.npc-table tbody tr.selected { background: var(--panel-2); box-shadow: inset 3px 0 0 var(--accent-2); }
+.npc-table tr.area-start td { border-top: 1px solid var(--line); }
+.npc-table .num { text-align: right; font-family: var(--mono); font-size: 12px; }
+.npc-table .who { display: flex; gap: 6px; align-items: center; white-space: nowrap; }
+.npc-table .who .count, .npc-table .area { color: var(--muted); }
+.npc-table .area { min-width: 110px; }
+.npc-table .moves { color: var(--muted); font-size: 12px; min-width: 240px; }
+.npc-move { margin: 0 0 10px; }
+.npc-move-head { display: flex; justify-content: space-between; margin-bottom: 4px; }
+.npc-move .chance { font-family: var(--mono); color: var(--accent); }
+.npc-legend { position: static; }  /* the table header sticks instead */

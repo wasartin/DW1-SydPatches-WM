@@ -11,11 +11,11 @@ The game has several entries for some Digimon (an NPC copy of a partner, a boss 
 """
 import json
 import os
-import struct
 import sys
 
 import dw1context
 import dw1evolution
+import dw1npcs
 import dw1sprites
 
 ROOT = dw1evolution.ROOT
@@ -24,37 +24,13 @@ NO_LEVEL = "No level"  # shown as its own group
 SPECIALTIES = {0: "Fire", 1: "Combat", 2: "Air", 3: "Nature", 4: "Ice", 5: "Machine", 6: "Filth"}  # dw1.hpp Special
 
 
-def placements(game):
-    """{Digimon id: [map names]} from the Digimon placed in the map files."""
-    out = {}
-    for m in game.maps:
-        path = os.path.join(game.dir, "MAP", f"MAP{m['id'] // 15 + 1}", m["file"] + ".MAP")
-        if not m["file"] or not os.path.exists(path):
-            continue
-        data = open(path, "rb").read()
-        header = 1 + (m["n8"] + m["n4"] + 1 if m["n8"] or m["n4"] else 0)
-        try:  # same layout as dw1context.Game.npcs
-            pos = struct.unpack_from("<I", data, header * 4)[0] + 60 * 2
-            count = struct.unpack_from("<h", data, pos)[0]
-            pos += 2
-            for _ in range(count):
-                typ = struct.unpack_from("<h", data, pos)[0]
-                waypoints = struct.unpack_from("<h", data, pos + 66)[0]
-                if m["name"] and m["name"] not in out.setdefault(typ, []):
-                    out[typ].append(m["name"])
-                pos += 84 + 6 * waypoints
-        except (struct.error, IndexError):
-            continue
-    return out
-
-
 def build():
     evolution = dw1evolution.build()["digimon"]
     _, items = dw1evolution.game_tables()
     slus = dw1sprites.Slus()
     data = slus.data
     base = slus.off(dw1evolution.DIGIMON_DATA)
-    placed = placements(dw1context.Game(EXTRACT, ROOT))
+    placed = dw1npcs.placements(dw1context.Game(EXTRACT, ROOT), slus)
     in_tree = {d["name"] for d in evolution if d["inTree"]}
 
     merged = {}

@@ -38,15 +38,17 @@ stat changes in `asm/EvoReqs.asm` and `asm/EvoGains.asm`.
 The Other Digimon tab lists the Digimon you meet but can't raise (Tentomon, Gekomon, Machinedramon and so on), with
 the maps they are placed on and what they drop.
 
-### Evolution and Other Digimon pages on GitHub Pages
+### Evolution, Other Digimon and NPC Battles pages on GitHub Pages
 
 - **[Evolution tree](https://wasartin.github.io/DW1-SydPatches-WM/)**: what evolves into what, and what each
   evolution takes.
 - **[Other Digimon](https://wasartin.github.io/DW1-SydPatches-WM/others.html)**: the Digimon you meet but can't
   raise, where they are and what they drop.
+- **[NPC Battles](https://wasartin.github.io/DW1-SydPatches-WM/npcs.html)**: the HP, stats, bits and moves of every
+  Digimon placed on a map, with how often each move is used.
 
-`make pages` writes a read-only copy of the Evolution and Other Digimon pages to `docs/` (the pages, their data as
-`evolution.json` and `digimon.json`, the sprites, no editing). `make pages-preview` builds it and serves it at http://localhost:8766 so you can check it first.
+`make pages` writes a read-only copy of the Evolution, Other Digimon and NPC Battles pages to `docs/` (the pages, their
+data as `evolution.json`, `digimon.json` and `npcs.json`, the sprites, no editing). `make pages-preview` builds it and serves it at http://localhost:8766 so you can check it first.
 
 To publish it from your own fork:
 
