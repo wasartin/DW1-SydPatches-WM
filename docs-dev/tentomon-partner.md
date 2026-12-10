@@ -32,12 +32,18 @@ Short version:
 None of these accessors check the index. With id 111 every one of them reads past the end of its table into the next
 table, the naming data or the fonts.
 
-Space: the data area `0x8011D190–0x8012344C` is full. The last symbol, `myfont7px`, runs to the end of the area.
-Padding all four tables out to row 111 adds about 3.8 KB (Raise +1260, Reqs +1372, Gains +630, Paths +539). So
-widening means moving the `RAISE_DATA … EVO_PATHS_DATA` block into a cave with free space. The block was set up to be
-moved: every user references it by label, including the overlay patches. From `syms.txt`, Cave3
-(`0x800D3078–0x800E9294`) looks like it has roughly 12 KB free after its last symbol. Confirm this with the
-`Empty space left` notices that armips prints during `make build` before deciding.
+Space: the data area `0x8011D190–0x8012344C` is full (56 bytes left). Padding all four tables out to row 111 adds
+about 3.8 KB (Raise +1260, Reqs +1372, Gains +630, Paths +539), so the widened tables (about 9 KB in all) have to move.
+The block was set up to be moved: every user references it by label, including the overlay patches.
+
+The `Empty space left` notices from `make build` (2026-12-09, `main` plus the milestone) show the code caves are
+nearly full (Cave3 1,500 bytes, Cave5 4,764), but two data areas in `asm/GameData.asm` are empty:
+
+- `0x80123860–0x80124C0C` ("override some menu data"): 5,036 bytes
+- `0x8012A84C–0x8012BBD0` (the vanilla evo reqs and stat gains, now unused): 4,996 bytes
+
+Neither holds all four widened tables, but split in two they fit: Raise + Gains (3,136 + 1,568 = 4,704 bytes) in one,
+Reqs + Paths (3,136 + 1,232 = 4,368 bytes) in the other. That also frees the 5.3 KB they use now.
 
 A compact alternative is to append only one row per table (index 67) and map 111 to 67 through one `partnerRow(type)`
 function. That saves the 3.8 KB, but the vanilla EVL_REL and TRN_REL code indexes `RAISE_DATA` and `EVO_GAINS_DATA`
@@ -248,7 +254,12 @@ Check by ear in OpenEmu: feed, praise and scold Tentomon and listen to its cries
 
 ## First milestone to test in OpenEmu
 
-Smallest change that puts Tentomon on screen as your partner, on a throwaway branch:
+**Status (2026-12-09, `dev/add-digimon`):** built and waiting to be tested in OpenEmu. Done as listed below, with two
+changes: the animation fallback is the real table (`getPartnerFallbackAnimation` in `src/Model.cpp`, mostly 37, a
+short flinch that doesn't move, for animations the game waits on), and the starter is forced in `src/Main.cpp` with a
+`TEST` comment, to remove later.
+
+Smallest change that puts Tentomon on screen as your partner:
 
 1. Add `constexpr DigimonType partnerDataType(DigimonType t) { return t == DigimonType::TENTOMON ?
    DigimonType::KUNEMON : t; }` and use it in `getRaiseData`, `getItemTakeDistance` and the three `EVO_*` lookups in

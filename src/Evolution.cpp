@@ -140,7 +140,7 @@ extern "C"
         DigimonType best  = DigimonType::INVALID;
         int32_t bestScore = 0;
 
-        for (auto target : EVO_PATHS_DATA[static_cast<uint32_t>(current)].to) {
+        for (auto target : EVO_PATHS_DATA[static_cast<uint32_t>(getPartnerDataType(current))].to) {
             if (target == 0xFF) continue;
             auto score = calculateRequirementScore(current, static_cast<DigimonType>(target), best);
 
@@ -159,7 +159,7 @@ extern "C"
         DigimonType best  = DigimonType::INVALID;
         int32_t bestScore = 0;
 
-        for (auto target : EVO_PATHS_DATA[static_cast<uint32_t>(current)].to) {
+        for (auto target : EVO_PATHS_DATA[static_cast<uint32_t>(getPartnerDataType(current))].to) {
             if (target == 0xFF) continue;
             auto score = calculateRequirementScore(current, static_cast<DigimonType>(target), best);
             if (score < 3) continue;
