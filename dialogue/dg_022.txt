@@ -1,0 +1,140 @@
+# SCN/DG.SCN script 22
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x00c2 textbox]
+My wing hurts.
+
+[0x00ee textbox]
+What happened?
+
+[0x0112 textbox]
+I injured my wing... Do you
+have anything to treat it?
+
+[0x018e textbox]
+Wow, it looks pretty bad!
+Hold on. Let me see.
+
+[0x0208 textbox]
+I don't have anything
+right now.
+
+[0x0294 textbox]
+This won't do.
+
+[0x02bc textbox]
+It's much better. Thank you.
+
+[0x030a textbox]
+Can you fly now?
+
+[0x0332 textbox]
+I don't think I can fly far.
+
+[0x037a textbox]
+There's a clinic in the city.
+You should go there.
+It's not far.
+
+[0x0402 textbox]
+I heard about the city.
+It's bigger than I thought.
+
+[0x0470 textbox]
+Go to the city and rest.
+
+[0x04a8 textbox]
+Thank you. Maybe
+I can help you someday.
+
+[0x053c textbox]
+Unimon joins the city!
+
+[0x057c textbox]
+I don't have anything to
+treat your wound.
+I'll get you something.
+
+[0x0608 textbox]
+I'm sorry, please hurry.
+
+[0x068c textbox]
+There are some strange
+drawings on the ground.
+
+[0x06f0 textbox]
+Is that one of those
+Mystery Circles?
+It still looks new.
+
+[0x0774 textbox]
+I see more of them now!
+I wonder if this is
+related to the UFO...?
+
+[0x080a textbox]
+Wow!? There are more
+of them than before!
+
+[0x0862 textbox]
+What does this mean?
+
+[0x0896 textbox]
+What?
+
+[0x08f8 textbox]
+Vademon's UFO appears.
+
+[0x092c textbox]
+A...an alien?!
+
+[0x0950 textbox]
+...
+
+[0x095e textbox]
+Are you... a Digimon?
+
+[0x0990 textbox]
+...
+
+[0x099e textbox]
+Well...
+
+[0x09b4 textbox]
+...
+
+[0x09ca textbox]
+Vademon holds a gun.
+
+[0x09fa textbox]
+No, stop!
+I'm not your enemy!
+
+[0x0a3c textbox]
+Vademon drops the gun.
+
+[0x0a70 textbox]
+Good you understand.
+
+[0x0aa0 textbox]
+{color:6}{tamer}{color:1} desperately
+tries to convince him.
+
+[0x0af4 textbox]
+...
+
+[0x0b02 textbox]
+Maybe he doesn't get it?
+
+[0x0b3a textbox]
+Okay.
+
+[0x0b8a textbox]
+Vademon joins the city!
+
+[0x0bc0 textbox]
+He...
+
+[0x0bd0 textbox]
+He can talk!

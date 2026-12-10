@@ -1,0 +1,33 @@
+# SCN/DG.SCN script 98
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x004e textbox]
+Shouldn't you go home?
+
+[0x0090 textbox]
+Go home!
+
+[0x00b6 textbox]
+You should go back!
+
+[0x010c textbox]
+Oh, it's so blinding!
+
+[0x014c textbox]
+{color:7}??? mon {color:1}
+He who seeks my help, the
+time has come! I give you
+the blessings of my wings!
+
+[0x0206 textbox]
+What the..? Where..?
+Whose voice..?
+
+[0x0252 textbox]
+Ugh!
+
+[0x0274 textbox]
+What was that?  The light is
+gone. There's nothing else
+here. That means it's above?!

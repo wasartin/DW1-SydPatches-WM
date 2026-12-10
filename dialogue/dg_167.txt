@@ -1,0 +1,36 @@
+# SCN/DG.SCN script 167
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0038 textbox]
+Oh, {color:6}{tamer}{color:1}and {color:10}{partner}{color:1},
+you are here.
+
+[0x0078 textbox]
+I'm a delivery man.
+I deliver anything.
+
+[0x00cc textbox]
+The only thing you can
+carry is yourself, right?
+
+[0x0132 textbox]
+Why don't I carry you guys?
+Great idea, Huh?
+
+[0x0190 textbox]
+I'll take you
+anyplace, anytime.
+I'll charge you, of course.
+
+[0x0222 textbox]
+Hey, {color:6}{tamer}{color:1}.
+
+[0x023c textbox]
+Sometimes I return to
+Gear Savanna to patrol.
+
+[0x029e textbox]
+I heard there are some shops
+along the beach in Gear
+Savanna. Did you see them?

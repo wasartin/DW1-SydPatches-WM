@@ -1,0 +1,67 @@
+# SCN/DG.SCN script 35
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x009a textbox]
+Ha! You're scared.
+
+[0x00d4 textbox]
+You'd better go home!
+
+[0x0114 textbox]
+Once you go in,
+you can't come out.
+
+[0x0170 textbox]
+Heh, heh!
+
+[0x0198 textbox]
+Wait.
+
+[0x01b8 textbox]
+You'll be possessed.
+
+[0x0202 textbox]
+Bakke-bakke?
+
+[0x0226 textbox]
+Looks like he's
+asking something.
+
+[0x0272 choice]
+?...Yes
+?...No
+
+[0x02a8 textbox]
+Bakke! Bakke bakke?
+
+[0x02d6 choice]
+Yes
+No
+
+[0x0300 textbox]
+Bakkeee...bakke bakke?
+
+[0x0338 choice]
+Yes
+No
+
+[0x035e textbox]
+Bakke bakke!
+Bakkeee bakke bakkeee!
+
+[0x03e8 textbox]
+Bakemon joins the city!
+
+[0x0422 textbox]
+I think it went OK.
+
+[0x046e textbox]
+Maybe I made him mad?
+
+[0x04ea textbox]
+Stopped by a weird
+black force!
+
+[0x0556 textbox]
+What?! My legs are...

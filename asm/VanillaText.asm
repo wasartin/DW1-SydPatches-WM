@@ -153,31 +153,6 @@
 
 .close
 
-.open "work/DIGIMON/DGET_REL.BIN",0x80080800
-.psx
-
-.org 0x80081324
-  jal renderString
-.org 0x80081744
-  jal renderString
-.org 0x8008177c
-  jal renderString
-.org 0x800817b8
-  jal renderString
-.org 0x800817f4
-  jal renderString
-.org 0x80081830
-  jal renderString
-.org 0x800818a0
-  jal renderString
-.org 0x80081a34
-  jal renderString
-
-.org 0x80080ac8
-  jal intToStringSJIS
-
-.close
-
 .open "work/DIGIMON/VS_REL.BIN",0x80052ae0
 .psx
 

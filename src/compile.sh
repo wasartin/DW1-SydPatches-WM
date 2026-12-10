@@ -65,6 +65,9 @@ FLAGS="-O3 -std=c++23 -T linker.ld -mabi=32 -march=r3000 -r -mel -nostdlib -mexp
     -o ../compiled/KAR.lib $FLAGS
 
 "$MIPS_CXX" MOV/Movie.cpp -o ../compiled/MOV.lib $FLAGS
+"$MIPS_CXX" ENDI/Ending.cpp -o ../compiled/ENDI.lib $FLAGS
+"$MIPS_CXX" EAB/MachinedramonArrival.cpp -o ../compiled/EAB.lib $FLAGS
+"$MIPS_CXX" DGET/TournamentSchedule.cpp -o ../compiled/DGET.lib $FLAGS
 
 # Native operand entries are emitted into their owning overlay.
 "$MIPS_CXX" BTL/EFEOperands.cpp -o ../compiled/BTLEFEOperands.lib $FLAGS

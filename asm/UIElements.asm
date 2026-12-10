@@ -285,19 +285,6 @@
 .close
 
 
-.open "work/DIGIMON/DGET_REL.BIN",0x80080800
-.psx
-
-.org 0x800816e4
-  jal renderSelectionCursor
-
-.org 0x80081640
-  jal renderVerticalLine
-.org 0x80081654
-  jal renderVerticalLine
-
-.close
-
 
 .open "work/DIGIMON/BTL_REL.BIN",0x80052ae0
 .psx

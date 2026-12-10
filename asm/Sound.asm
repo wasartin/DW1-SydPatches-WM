@@ -385,32 +385,6 @@
 .close
 
 
-.open "work/DIGIMON/DGET_REL.BIN",0x80080800
-.psx
-
-.org 0x8008139c
-  jal playSound
-.org 0x80081418
-  jal playSound
-.org 0x8008142c
-  jal playSound
-.org 0x80081474
-  jal playSound
-.org 0x800814b8
-  jal playSound
-.org 0x80081500
-  jal playSound
-.org 0x80081544
-  jal playSound
-.org 0x800815a4
-  jal playSound
-.org 0x800815b4
-  jal playSound
-.org 0x8008198c
-  jal playSound
-
-.close
-
 
 .open "work/DIGIMON/DOOA_REL.BIN",0x80080000
 .psx
@@ -454,18 +428,6 @@
 
 .close
 
-.open "work/DIGIMON/ENDI_REL.BIN",0x80060000
-.psx
-
-.org 0x800604d4
-  jal stopSound
-.org 0x80060460
-  jal playSound
-.org 0x80060d80
-  jal playSound
-
-.close
-
 .open "work/DIGIMON/EVL_REL.BIN",0x80060000
 .psx
 
@@ -488,24 +450,6 @@
 
 .org 0x80060e18
   jal waitForSoundBufferLoading
-
-.close
-
-.open "work/DIGIMON/EAB_REL.BIN",0x80060000
-.psx
-
-.org 0x800607f4
-  jal playSound2
-.org 0x80061518
-  jal playSound2
-.org 0x800607e8
-  jal stopSound
-.org 0x80060ba8
-  jal stopSound
-.org 0x80060bb4
-  jal playSound
-.org 0x800616bc
-  jal playSound
 
 .close
 

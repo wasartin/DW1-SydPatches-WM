@@ -1,0 +1,43 @@
+# SCN/DG.SCN script 107
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x006a textbox]
+During the last earthquake,
+the dirt and sand disappeared!
+
+[0x00ee textbox]
+The present time is
+{pstat:105}month, {pstat:106}day,
+{pstat:107}hours, {pstat:108}minutes.
+
+[0x016e textbox]
+{color:10}{partner}{color:1} is a Data
+Type Digimon, right?
+
+[0x01c6 textbox]
+{color:10}{partner}{color:1} is a Vaccine
+Type Digimon, right?
+
+[0x0224 textbox]
+{color:10}{partner}{color:1} is a Virus
+Type Digimon, right?
+
+[0x027c textbox]
+I am useful for many things.
+What do you want me to do?
+
+[0x02f2 choice]
+Change his Parameters
+Speed up time for us
+Change this into a store
+
+[0x038c choice]
+Make him most powerful
+Make him super weak
+Make him average
+
+[0x0416 choice]
+Make one hour pass
+Make six hours pass
+Make twenty four hours pass

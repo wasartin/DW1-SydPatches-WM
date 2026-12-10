@@ -1,0 +1,126 @@
+# SCN/DG.SCN script 149
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x009a textbox]
+There's no guard!
+
+[0x00f8 textbox]
+You can't get thru here.
+
+[0x0136 textbox]
+You can't get thru here.
+
+[0x01dc textbox]
+......
+
+[0x01f0 textbox]
+Wow, he's staring at us!
+Maybe he's suspicious
+about us.
+
+[0x0266 textbox]
+We should hide from them
+and wait, then come back.
+It's twelve o'clock.
+
+[0x030e textbox]
+This factory must be
+draining their waste to
+sewage. I must find out.
+
+[0x03d4 textbox]
+Can you move, please?
+
+[0x0412 textbox]
+You can't go thru here
+without a permit issued by
+the person in charge.
+
+[0x04a8 textbox]
+I'm in a hurry.
+
+[0x04ce textbox]
+Sorry, you gotta have
+a permit.
+
+[0x051c textbox]
+OK, if that's the way
+it is.
+
+[0x0580 textbox]
+So, what should we do?
+
+[0x05b4 choice]
+Time for shift change
+Let me thru or else
+No, nothing
+
+[0x0636 textbox]
+It's not the time for
+the shift change yet.
+
+[0x0694 choice]
+That's OK, don't worry.
+When is shift change?
+
+[0x0704 textbox]
+No, we have to follow
+the time strictly.
+
+[0x075e textbox]
+The shift changes are
+at midnight and noon.
+
+[0x07bc textbox]
+Oh, I see.
+
+[0x07e2 textbox]
+You can't threaten me.
+You have to get a permit.
+
+[0x084a choice]
+A permit? I got one.
+I'll give you permission!
+
+[0x08bc textbox]
+We can't give you a permit.
+You have to go thru
+proper channels.
+
+[0x0944 textbox]
+Wow, you're so strict!
+
+[0x097c textbox]
+Isn't it shift change yet?
+
+[0x09b8 textbox]
+...
+
+[0x09c6 textbox]
+Wow, he's staring at us!
+I guess he won't change
+the shift.
+
+[0x0a42 textbox]
+Let's come back later.
+Maybe we should hide from
+them and wait.
+
+[0x0aca textbox]
+Bopi bopi pooooo.
+
+[0x0b02 textbox]
+Geba geba!
+
+[0x0b2c textbox]
+Boobyo?
+
+[0x0b50 textbox]
+I'm satisfied!
+
+[0x0b82 textbox]
+This is part of my job.
+
+[0x0bc6 textbox]
+What's the problem?

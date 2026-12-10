@@ -1,0 +1,289 @@
+# SCN/DG.SCN script 218
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0020 textbox]
+What will you eat?
+
+[0x0060 textbox]
+What do you want to eat?
+
+[0x00ac textbox]
+......?
+
+[0x00c6 choice]
+Snow Shake: three hund bits
+Ice Cream:  seven hund bits
+Snow Cone:sixteen hund bits
+
+[0x0196 textbox]
+You don't have enough bits.
+
+[0x01e6 textbox]
+{color:10}{partner}{color:1} enjoyed
+a Snow Shake!
+
+[0x0252 textbox]
+MP went up ten!
+Speed went up one!
+
+[0x029c textbox]
+Happiness went up!
+Tiredness went down!
+
+[0x0302 textbox]
+{color:10}{partner}{color:1} isn't hungry.
+
+[0x0342 textbox]
+You don't have enough bits.
+
+[0x0392 textbox]
+{color:10}{partner}{color:1} enjoyed
+an Ice Cream!
+
+[0x03fe textbox]
+MP went up thirty!
+Speed went up two!
+
+[0x044e textbox]
+Happiness went up!
+Tiredness went down!
+
+[0x04b4 textbox]
+{color:10}{partner}{color:1} isn't hungry.
+
+[0x04f4 textbox]
+You don't have enough bits.
+
+[0x0544 textbox]
+{color:10}{partner}{color:1} enjoyed
+a Snow Cone!
+
+[0x05ae textbox]
+MP went up fifty!
+Speed went up two!
+
+[0x05fc textbox]
+Happiness went up!
+Discipline went up!
+Tiredness went down!
+
+[0x068a textbox]
+{color:10}{partner}{color:1} isn't hungry.
+
+[0x06b6 textbox]
+See you later!
+
+[0x06dc choice]
+Space Salad:fifteen hund bit
+UFO Soup:     four thous bit
+Galaxy Course:nine thous bit
+
+[0x07b2 textbox]
+You're short of bits.
+
+[0x07f6 textbox]
+{color:10}{partner}{color:1} enjoyed
+a Space Salad!
+
+[0x0864 textbox]
+HP went up ten!
+MP went up ten!
+Offensive Power went up one!
+
+[0x08e2 textbox]
+Defensive Power went up one!
+Speed went up one!
+Brains went up one!
+
+[0x096e textbox]
+Happiness went up!
+Discipline went up!
+Tiredness went down!
+
+[0x09fc textbox]
+{color:10}{partner}{color:1} is full.
+
+[0x0a32 textbox]
+You're short of bits.
+
+[0x0a76 textbox]
+{color:10}{partner}{color:1} enjoyed
+a UFO Soup!
+
+[0x0ade textbox]
+HP went up twenty!
+MP went up twenty!
+Offensive Power went up two!
+
+[0x0b68 textbox]
+Defensive Power went up two!
+Speed went up two!
+Brains went up two!
+
+[0x0bf4 textbox]
+Happiness went up!
+Discipline went up!
+Tiredness went down!
+
+[0x0c82 textbox]
+{color:10}{partner}{color:1} is full.
+
+[0x0cb8 textbox]
+You're short of bits.
+
+[0x0cfc textbox]
+{color:10}{partner}{color:1} enjoyed
+a Galaxy Course!
+
+[0x0d6e textbox]
+HP went up thirty!
+MP went up thirty!
+Offense Power went up three!
+
+[0x0df8 textbox]
+Defense Power went up three!
+Speed went up three!
+Brains went up three!
+
+[0x0e8c textbox]
+Happiness went up!
+Discipline went up!
+Tiredness went down!
+
+[0x0f1a textbox]
+{color:10}{partner}{color:1} is full.
+
+[0x0f3c textbox]
+See you guys later.
+
+[0x0f6c choice]
+Boiled Egg:   one thous bits
+Omelet:twenty five hund bits
+Egg Bowl:     six thous bits
+
+[0x1042 textbox]
+.......
+
+[0x106a textbox]
+{color:10}{partner}{color:1} enjoyed a
+Wonder Boiled Egg!
+
+[0x10f4 textbox]
+HP went up ten!
+Offensive Power went up one!
+Speed went up one!
+
+[0x117a textbox]
+Happiness went up!
+Tiredness went down!
+
+[0x1212 textbox]
+MP went up ten!
+Defensive Power went up one!
+Brains went up one!
+
+[0x129a textbox]
+Happiness went up!
+Tiredness went down!
+
+[0x1332 textbox]
+HP went up twenty!
+MP went up twenty!
+Offensive Power went up two!
+
+[0x13bc textbox]
+Defensive Power went up two!
+Speed went up two!
+Brains went up two!
+
+[0x144a textbox]
+Happiness went up!
+Discipline went up!
+Tiredness went down!
+
+[0x150a textbox]
+..........
+
+[0x1538 textbox]
+{color:10}{partner}{color:1} enjoyed a
+Wonder Egg Omelet!
+
+[0x15c2 textbox]
+HP went up twenty!
+Offensive Power went up two!
+Speed went up two!
+
+[0x164e textbox]
+Happiness went up!
+Discipline went up!
+Tiredness went down!
+
+[0x170e textbox]
+MP went up twenty!
+Defensive Power went up two!
+Brains went up two!
+
+[0x179c textbox]
+Happiness went up!
+Tiredness went down!
+
+[0x1834 textbox]
+HP went up thirty!
+MP went up thirty!
+Offense Power went up three!
+
+[0x18be textbox]
+Defense Power went up three!
+Speed went up three!
+Brains went up three!
+
+[0x1954 textbox]
+Happiness went up!
+Discipline went up!
+Tiredness went down!
+
+[0x1a14 textbox]
+..........
+
+[0x1a42 textbox]
+{color:10}{partner}{color:1} enjoyed a
+Wonder Egg Bowl!
+
+[0x1ac8 textbox]
+HP went up thirty!
+Offense Power went up thirty!
+Speed went up thirty!
+
+[0x1b5c textbox]
+Happiness went up!
+Discipline went up!
+Tiredness went down!
+
+[0x1c1c textbox]
+MP went up thirty!
+Defense Power went up three!
+Brains went up three!
+
+[0x1cae textbox]
+Happiness went up!
+Discipline went up!
+Tiredness has went up!
+
+[0x1d72 textbox]
+HP went up forty!
+MP went up forty!
+Offense Power went up four!
+
+[0x1df6 textbox]
+Defense Power went up four!
+Speed went up four!
+Brains went up four!
+
+[0x1e86 textbox]
+Happiness went up!
+Discipline went up!
+Tiredness went down.
+
+[0x1f34 textbox]
+..........

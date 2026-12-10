@@ -1,0 +1,27 @@
+# SCN/DG.SCN script 34
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x006e textbox]
+Today is your last day.
+
+[0x00b2 textbox]
+Don't stand behind me!
+
+[0x00f4 textbox]
+Since you've seen my face...
+
+[0x0142 textbox]
+I can't make a mistake!
+
+[0x0186 textbox]
+I'm sorry, but you'll lose!
+
+[0x01d2 textbox]
+I won't let you escape!
+
+[0x0216 textbox]
+No way, I'm not gonna lose!
+
+[0x0262 textbox]
+I'm done with you!

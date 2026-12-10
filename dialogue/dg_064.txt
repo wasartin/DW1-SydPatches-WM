@@ -1,0 +1,77 @@
+# SCN/DG.SCN script 64
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x005c textbox]
+Myotismon! What happened?
+
+[0x00b0 textbox]
+Bakke!
+
+[0x00c6 textbox]
+...
+
+[0x00ea textbox]
+I'll join you at the Arena.
+Some of my men may miss me.
+
+[0x0172 textbox]
+My men don't behave.
+So I'll take SkullGreymon.
+
+[0x01d8 textbox]
+SkullGreymon isn't the same.
+He listens to others now.
+
+[0x024e textbox]
+Myotismon, you alright?
+
+[0x02a8 textbox]
+Ugghh... It's you!
+You've rescued me again.
+
+[0x0306 textbox]
+What happened?
+
+[0x032a textbox]
+Have you seen Devimon?
+
+[0x035e textbox]
+I have. He's mean.
+
+[0x038a textbox]
+He runied my research
+with evil.
+
+[0x03da textbox]
+Your research
+on SkullGreymon?
+
+[0x0422 textbox]
+I was collecting bones and
+putting them together.
+I'll be more careful.
+
+[0x04b8 textbox]
+That Devimon is awful.
+
+[0x04ec textbox]
+I know him well.
+
+[0x0514 textbox]
+What?!
+
+[0x0528 textbox]
+He was always tricky,
+but never this bad.
+
+[0x0580 textbox]
+Maybe he's being
+brainwashed by someone.
+
+[0x05d8 textbox]
+Maybe.
+
+[0x05ec textbox]
+He could be part of your
+group if he was himself.

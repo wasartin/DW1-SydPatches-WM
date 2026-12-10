@@ -1,0 +1,78 @@
+# SCN/DG.SCN script 126
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0060 textbox]
+This is a Digimon Card Shop.
+
+[0x00a0 textbox]
+What's a Digimon Card?
+
+[0x00d4 textbox]
+Everyone's collecting them.
+You can't lose with them.
+
+[0x0146 textbox]
+Oh?
+
+[0x0158 textbox]
+I'll give you one free for
+starters. It's a good one.
+
+[0x01ca textbox]
+Hey! This card's about ME!
+
+[0x0206 textbox]
+Got a card of {color:6}{tamer}{color:1}!
+
+[0x0236 textbox]
+This is a Digimon Card Shop.
+
+[0x027e textbox]
+We have really cool cards
+in stock today.
+
+[0x02da choice]
+I'll buy a card
+I'll sell a card
+Quit
+
+[0x0348 choice]
+Buy a pack of three
+Buy one
+Quit
+
+[0x03a0 choice]
+Buy one
+Quit
+
+[0x03cc textbox]
+Five hundred bits for a pack.
+No telling what's inside.
+
+[0x0442 choice]
+I'll buy it
+No thanks
+
+[0x0488 textbox]
+Open the pack right away.
+
+[0x04e8 textbox]
+You want something else?
+
+[0x0526 textbox]
+Come again.
+
+[0x0552 textbox]
+This's a Recycled Goods shop.
+
+[0x0594 choice]
+I want a regular item
+I want a recycled item
+Next time
+
+[0x0676 textbox]
+Hey!?
+
+[0x0690 textbox]
+It's a shop!

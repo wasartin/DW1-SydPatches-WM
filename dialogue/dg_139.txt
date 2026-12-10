@@ -1,0 +1,28 @@
+# SCN/DG.SCN script 139
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x005a textbox]
+This costume seems different
+from others. It has some
+overpowering presence.
+
+[0x0130 textbox]
+There's a zipper on the back.
+
+[0x018e textbox]
+What happened, {color:10}{partner}{color:1}?!
+
+[0x01d4 textbox]
+What? Did you turn into
+another Digimon?
+It's kinda nice.
+
+[0x0250 textbox]
+ {color:10}{partner}{color:1},
+do you want to get in?
+
+[0x02ae textbox]
+No, you can't, {color:10}{partner}{color:1}.
+Only if you are limber
+and slippery, you can go in.

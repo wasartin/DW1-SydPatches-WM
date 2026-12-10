@@ -1,0 +1,48 @@
+# SCN/DG.SCN script 20
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0066 textbox]
+Are we gonna battle?
+Chicken?!
+
+[0x00b2 choice]
+Okay, let's fight
+Wait a minute
+
+[0x011e textbox]
+Oh no! I lost!
+
+[0x0152 textbox]
+He was pretty tough.
+
+[0x019a textbox]
+You're nice. I'm Mamemon.
+I'll go with you.
+
+[0x0200 textbox]
+Coming with us? Well, why
+don't you go to the city?
+
+[0x0272 textbox]
+OK. I'll go there.
+
+[0x02d6 textbox]
+Mamemon joins the city!
+
+[0x0320 textbox]
+Come back when
+you get tougher.
+
+[0x039c textbox]
+Daaaa!
+
+[0x03be textbox]
+Ha, ha, ha.
+
+[0x03ea textbox]
+Ugghh!
+
+[0x0410 textbox]
+East: Native Forest
+West: Gear Savanna

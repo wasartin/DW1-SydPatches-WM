@@ -1,0 +1,86 @@
+# SCN/DG.SCN script 113
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0094 textbox]
+Go straight ahead and
+make a right. He he he...
+
+[0x0108 textbox]
+Make a right and
+a quick left. He he...
+
+[0x016c textbox]
+You won't get out of
+this forest. He he he...
+
+[0x01dc textbox]
+I got lost!
+
+[0x0208 textbox]
+Lately, I've been tired.
+
+[0x024e textbox]
+You? No way!?
+
+[0x027e textbox]
+Be careful where you walk.
+
+[0x02cc textbox]
+Hey you!
+
+[0x0318 textbox]
+Hmm, you're something else!
+That was pretty good for
+so early in the morning.
+
+[0x03c2 textbox]
+Hey, hey, don't act like it's
+somebody else's business!
+
+[0x0438 textbox]
+I know! I know what you're
+talking about.
+
+[0x0490 textbox]
+I hear you're working
+hard for the island
+by gathering Digimons.
+
+[0x0520 textbox]
+So you know. Well,
+why don't you help me.
+
+[0x057a textbox]
+And, where am I supposed
+to do what?
+
+[0x05d2 textbox]
+Oh you just don't get it!
+You're supposed to work
+in the city, remember?!
+
+[0x066c textbox]
+Well, like they say...
+the early bird gets the bug.
+
+[0x06e2 textbox]
+That has nothing to do with
+anything! On top of that,
+it's a worm not a bug!
+
+[0x078a textbox]
+I'm just joking. Well,
+I'll see you in the city...
+
+[0x0830 textbox]
+Kokatorimon joins the city!
+
+[0x0876 textbox]
+Can we really trust him?
+I wonder...
+
+[0x08de textbox]
+Hey, a bird's feathers are
+fallen here. They are still
+fresh. Are we too late?

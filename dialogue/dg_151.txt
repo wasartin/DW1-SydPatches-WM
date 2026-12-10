@@ -1,0 +1,270 @@
+# SCN/DG.SCN script 151
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0026 textbox]
+It's all cool here.
+Good luck.
+
+[0x0078 textbox]
+I must help, too. I'll go
+back and forth between here
+and the city whenever I can.
+
+[0x0128 textbox]
+Andromon joins the city!
+
+[0x0176 textbox]
+Data repair is complete.
+Now, let's read data.
+
+[0x01e6 textbox]
+Please.
+
+[0x0200 textbox]
+One hundred years ago,
+Analog Humans appeared
+on Digimon island.
+
+[0x0286 textbox]
+Analog Humans and native
+Digimon fought very hard.
+
+[0x02f0 textbox]
+After ten years of battle,
+the Analog Humans were
+defeated and disappeared.
+
+[0x038c textbox]
+In the next ten years,
+mysteriously, the island's
+area almost doubled in size.
+
+[0x0438 textbox]
+So humans fought Digimon?
+
+[0x0476 textbox]
+I'm sorry. That's all the
+data we could recover.
+
+[0x04e6 textbox]
+Don't worry. This is 
+very important information.
+Now I know so much more.
+
+[0x0582 textbox]
+Is that right?
+
+[0x05ae textbox]
+These humans are probably the
+ones who caused confusion and
+trouble on the island.
+
+[0x065e textbox]
+Can humans live
+one hundred years?
+
+[0x06aa textbox]
+It seems that for humans,
+time is slow in this world.
+
+[0x071a textbox]
+I guess that's why I don't
+have to eat or sleep here.
+
+[0x078a textbox]
+One hundred years is a
+very long time. Those guys
+must be very tough.
+
+[0x081c textbox]
+Do you think they are
+hiding somewhere?
+
+[0x0872 textbox]
+I'll find them
+and do something.
+
+[0x08b8 textbox]
+Now I know why I'm here. 
+Since I'm human,
+I need to deal with them.
+
+[0x095e textbox]
+We're so sorry. We'll close
+the factory for a while.
+
+[0x09d6 textbox]
+Because of the trouble now,
+no one can say what's gonna
+happen. It's not your fault.
+
+[0x0a8a textbox]
+I think there's somebody
+controlling Giromon.
+
+[0x0aea textbox]
+Computers were destroyed and
+waste water started to leak.
+
+[0x0b62 textbox]
+That water made Digimons
+insane. I don't think
+it's a coincidence.
+
+[0x0bee textbox]
+These computers have some
+key importance.
+
+[0x0c46 textbox]
+It may be too late,
+but I think someone was
+trying to get us.
+
+[0x0cc8 textbox]
+What?!
+
+[0x0cdc textbox]
+I think there was some data
+regarding the island's past
+on these computers.
+
+[0x0d78 textbox]
+But due to the Giromon's
+riot, the data was destroyed.
+
+[0x0dec textbox]
+You've never seen the data?
+
+[0x0e2a textbox]
+No, but we might be able to
+repair some of it. I'll
+try to connect the data.
+
+[0x0eca textbox]
+I see, thank you.
+How long will it take?
+
+[0x0f22 textbox]
+It'll be a while. I'll
+reopen the town entrance,
+so come back again.
+
+[0x0fb2 textbox]
+Thanks. I'll be back.
+
+[0x0ff6 textbox]
+Have you finish
+repairing the data?
+
+[0x1044 textbox]
+It'll take a while longer.
+Come back again.
+
+[0x10a2 textbox]
+OK, I'll be back.
+
+[0x10ea textbox]
+Hey, hey!
+
+[0x1104 textbox]
+I have to apologize.
+
+[0x113c textbox]
+Do that later, you gotta stop
+the factory's machines now!
+
+[0x11ba textbox]
+Alright, I will.
+
+[0x11ee textbox]
+The factory's function has
+just stopped.
+
+[0x1246 textbox]
+Good, I'll check the sewer.
+Laters, dude.
+
+[0x12b2 textbox]
+I must apologize.
+
+[0x12dc textbox]
+We don't got time
+to discuss that now!
+
+[0x133e textbox]
+Our computer is perfect.
+
+[0x1376 textbox]
+Is the factory really safe?
+What can we do now?
+
+[0x13e8 textbox]
+OK, we gotta do something
+about the guards. We don't
+have any other way!
+
+[0x1482 textbox]
+How did you get into town?
+
+[0x14ca textbox]
+If you don't have any
+business here, leave now!
+
+[0x1546 textbox]
+We can talk about that later.
+I gotta check out
+the factory now.
+
+[0x15cc textbox]
+This is a life and death
+situation. Give me the okay!
+
+[0x163e textbox]
+I don't quite understand
+what you're trying to do.
+I can't give you permission.
+
+[0x16e4 textbox]
+There are Digimon about to
+fade away because of the
+waste water from the factory!
+
+[0x178e textbox]
+From the factory? No way!
+The waste water cleaning
+system is working fine.
+
+[0x182a textbox]
+How can you know it's working
+fine if we don't check?!
+
+[0x18a6 textbox]
+Our computer is perfect. In
+emergencies, the Net Keeper
+will shut down the system.
+
+[0x1952 textbox]
+Are you telling me that
+Net Keeper will always
+work correctly?
+
+[0x19de textbox]
+Net Keeper is another
+name for Giromon who is
+an Ultimate Digimon.
+
+[0x1a68 textbox]
+His judgement and ability
+are so perfect.
+
+[0x1ac2 textbox]
+He is a Digimon?! Oh no, we
+are in even more trouble now.
+Please, give me permission!
+
+[0x1b7c textbox]
+Leave! Now!
+
+[0x1ba2 textbox]
+Sigh...Rats!

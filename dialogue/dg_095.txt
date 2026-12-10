@@ -1,0 +1,66 @@
+# SCN/DG.SCN script 95
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0034 textbox]
+{color:5}Training: Moving Ice {color:1}
+
+[0x0068 choice]
+Begin
+Explain
+Quit
+
+[0x009e choice]
+Normal
+Bonus Try
+Quit
+
+[0x00da textbox]
+Pushing ice develops strength.
+
+[0x011c textbox]
+Max HP is greatly boosted.
+Defensive power is
+boosted, too.
+
+[0x0198 choice]
+Explain again
+Begin
+Quit
+
+[0x01f2 textbox]
+{color:7}Slot game {color:1}
+Use {color:6}{triangle} {color:1}to match
+three pictures.
+
+[0x0274 textbox]
+{color:5}Training: Icicle Fall {color:1}
+
+[0x02aa choice]
+Begin
+Explain
+Quit
+
+[0x02e2 choice]
+Normal
+Bonus Try
+Quit
+
+[0x0320 textbox]
+Train in catching
+a big icicle.
+
+[0x0364 textbox]
+Defensive Power is
+greatly boosted.
+Speed will also increase.
+
+[0x03e4 choice]
+Explain again
+Begin
+Quit
+
+[0x043e textbox]
+{color:7}Slot game {color:1}
+Use {color:6}{triangle} {color:1}to
+match three pictures

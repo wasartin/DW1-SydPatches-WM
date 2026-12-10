@@ -1,0 +1,44 @@
+# SCN/DG.SCN script 12
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0050 textbox]
+MP Vending Machine
+
+[0x0080 textbox]
+This machine recovers MP.
+
+[0x00b8 choice]
+Hund MP: two hund bits
+Thous MP:eighteen hund bits
+Don't use
+
+[0x0160 textbox]
+My MP level went back up!
+
+[0x019e textbox]
+I don't have enough bits.
+
+[0x01f6 textbox]
+My MP level went back up!
+
+[0x0234 textbox]
+I don't have enough bits.
+
+[0x0272 textbox]
+Forget about it.
+
+[0x02aa textbox]
+Oh, a bridge!
+
+[0x02d2 textbox]
+You gonna fight me?
+
+[0x030e textbox]
+You're quite a smart aleck!
+
+[0x035a textbox]
+Wha..Whatcha gonna do?!
+
+[0x039e textbox]
+I'm gonna tell on you!

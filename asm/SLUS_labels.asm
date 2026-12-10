@@ -496,7 +496,8 @@
 .definelabel TRN2_setupMpTraining, 0x800896b4
 
 // DGET_REL
-.definelabel DGET_initTournamentSchedule, 0x80081a80
+.definelabel TOURNAMENT_CUP_NAMES, 0x8013013c
+.definelabel TOURNAMENT_SCHEDULE, 0x80130198
 
 // DOO2_REL
 .definelabel DOO2_tickEggInput, 0x80071934
@@ -506,14 +507,13 @@
 .definelabel EVL_initEvoSequence, 0x8006309c
 
 // ENDI_REL
-.definelabel ENDI_tickEnding, 0x80060d00
+.definelabel ENDI_FADED_CLUT_BUFFER, 0x80134c1c
+.definelabel ENDI_BASE_CLUT_BUFFER, 0x80134c20
 
 // MURD_REL
 .definelabel MURD_tick, 0x8007d628
 
 // EAB_REL
-.definelabel EaB_tick, 0x80061530
-.definelabel EAB_startBuildup, 0x8006148c
 
 .definelabel EAB_MODEL_BUFFER, 0x80058000
 

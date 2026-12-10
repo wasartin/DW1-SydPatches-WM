@@ -1,0 +1,73 @@
+# SCN/DG.SCN script 130
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0036 textbox]
+I'm gonna get you!
+
+[0x0070 textbox]
+Oh Really!
+
+[0x00ce textbox]
+Who are you?
+
+[0x00ee choice]
+I came here to help you
+I'm not ready yet...
+
+[0x0158 textbox]
+Is somebody there?
+
+[0x018c textbox]
+You can't see?
+
+[0x01b4 textbox]
+I'm Whamon. Usually
+I live in the sea.
+
+[0x0206 textbox]
+I don't have eyes, but
+I can feel most things.
+
+[0x026c textbox]
+I'm human. My name is
+{color:6}{tamer}{color:1}.
+
+[0x02a6 textbox]
+This is {color:10}{partner}{color:1},
+my partner and he is {digimon:103}.
+
+[0x02f6 textbox]
+I feel some strong power.
+
+[0x0330 textbox]
+Will you listen to my story?
+There's a beach cave near
+here where I rest.
+
+[0x03c8 textbox]
+But, some mean guys kicked me
+out and I lost my important
+treasure there.
+
+[0x046a textbox]
+Mean guys, huh?
+Doesn't sound good.
+
+[0x04bc textbox]
+Please kick them out.
+I want you to help me
+get the cave back.
+
+[0x0540 choice]
+I'll help you
+Can't help right now
+
+[0x0592 textbox]
+I see.
+
+[0x05ae textbox]
+Then get on my back.
+
+[0x06c0 textbox]
+Let's go.

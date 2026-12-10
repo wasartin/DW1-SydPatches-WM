@@ -1,0 +1,65 @@
+# SCN/DG.SCN script 189
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x00a6 textbox]
+Did you bring something
+to treat the wound?
+
+[0x0104 textbox]
+Wait a second. Let me see...
+
+[0x014c textbox]
+My wing hurts!
+
+[0x0170 textbox]
+What happened?
+
+[0x0194 textbox]
+I hurt my wing. Do you got
+something to treat my wound?
+
+[0x020a textbox]
+It looks bad. Hold on.
+What should I do?
+
+[0x027c textbox]
+I got nothing right now.
+
+[0x02f8 textbox]
+No good. This won't do!
+
+[0x0346 textbox]
+It's much better. Thanks.
+
+[0x0386 textbox]
+Can you fly already?
+
+[0x03b6 textbox]
+I don't think I can fly far.
+
+[0x03f6 textbox]
+There's a clinic in city.
+You should go there.
+It isn't far from here.
+
+[0x048a textbox]
+I heard about the city.
+It's bigger than I thought.
+
+[0x04f8 textbox]
+Go to the city and rest.
+
+[0x0534 textbox]
+Thanks. Maybe
+I can help you someday.
+
+[0x05c2 textbox]
+Unimon joins the city!
+
+[0x0602 textbox]
+I'll bring something to cure
+your wound. Wait for me.
+
+[0x0678 textbox]
+Thanks. Please hurry!

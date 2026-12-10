@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Digimon World: Other Digimon</title>
+  <link rel="stylesheet" href="style.css?v=14">
+</head>
+<body data-static>
+  <header class="topbar">
+    <div class="brand">Digimon World <span>Digimon</span></div>
+    <nav class="tabs">
+      <a href="index.html">Evolution</a>
+      <a href="others.html" class="active">Other Digimon</a>
+      <a href="npcs.html">NPC Battles</a>
+    </nav>
+    <div class="status" id="status"></div>
+  </header>
+
+  <div class="layout evo-layout">
+    <!-- left: list and filters -->
+    <nav class="sidebar">
+      <div class="search">
+        <input id="search" type="search" placeholder="Find a Digimon, map or item…" autocomplete="off">
+        <label class="toggle"><input type="checkbox" id="showTree"> Include raisable Digimon</label>
+      </div>
+      <div class="list" id="list"></div>
+    </nav>
+
+    <!-- middle: sprite gallery by level -->
+    <main class="editor evo-main" id="main">
+      <div class="evo-legend">
+        <span class="hint">Digimon you meet in the game but can't raise: no Digimon evolves into them. Click one for
+          where it lives and what it drops.</span>
+      </div>
+      <div class="hint evo-about">Read-only copy. Data from Digimon World (USA) and the DW1-SydPatches tables, sprites rendered from the game's models. Fan project, not affiliated with Bandai Namco.</div>
+      <div id="gallery"></div>
+    </main>
+
+    <!-- right: details -->
+    <aside class="context" id="context">
+      <div class="empty small">Click a Digimon to see where it is and what it drops.</div>
+    </aside>
+  </div>
+
+  <script src="others.js?v=14"></script>
+</body>
+</html>

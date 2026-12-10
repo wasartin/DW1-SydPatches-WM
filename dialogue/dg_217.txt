@@ -1,0 +1,219 @@
+# SCN/DG.SCN script 217
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0020 textbox]
+Well, what are you going
+to order?
+
+[0x0080 textbox]
+What do you want to eat?
+
+[0x00cc textbox]
+Hey, what are you gonna eat?
+
+[0x0110 choice]
+Red Ramen: four hund bits
+Hot Curry: twelve hund bits
+Hot pot:thirty five hund bits
+
+[0x01e0 textbox]
+Looks like you
+don't have enough bits.
+
+[0x0246 textbox]
+{color:10}{partner}{color:1} enjoyed
+Red Hot Ramen!
+
+[0x02b4 textbox]
+Offensive Power went up one!
+Brains went up by one!
+
+[0x0320 textbox]
+Happiness went up!
+Tiredness went down!
+
+[0x0386 textbox]
+{color:10}{partner}{color:1} doesn't seem
+to be hungry.
+
+[0x03e0 textbox]
+Looks like you
+don't have enough bits.
+
+[0x0446 textbox]
+{color:10}{partner}{color:1} enjoyed
+Burning Hot Curry!
+
+[0x04bc textbox]
+Offensive Power went
+up by three!
+Brains went up by two!
+
+[0x0532 textbox]
+Happiness went up!
+Tiredness went down.
+
+[0x0598 textbox]
+{color:10}{partner}{color:1} doesn't seem
+to be hungry.
+
+[0x05f2 textbox]
+Looks like you
+don't have enough bits.
+
+[0x0658 textbox]
+{color:10}{partner}{color:1} enjoyed
+Lava Hot Pot!
+
+[0x06c4 textbox]
+Offensive Power
+went up by five!
+Brains went up by three!
+
+[0x073c textbox]
+Happiness went up!
+Discipline went down!
+Tiredness went down!
+
+[0x07ce textbox]
+{color:10}{partner}{color:1} doesn't seem
+to be hungry.
+
+[0x0814 textbox]
+Come back anytime.
+
+[0x0842 choice]
+Dragon Noodle:four hund bits
+Zaurus Pizza:one thous bits
+j.burger:twenty five hund bits
+
+[0x091a textbox]
+You don't have enough bits.
+
+[0x096a textbox]
+{color:10}{partner}{color:1} enjoyed
+Wild Dragon Noodle.
+
+[0x09e2 textbox]
+Defensive Power went up one!
+Speed went up by one!
+
+[0x0a4c textbox]
+Happiness went up!
+Tiredness went down.
+
+[0x0ab2 textbox]
+{color:10}{partner}{color:1} doesn't seem
+to be hungry.
+
+[0x0b0c textbox]
+You don't have enough bits.
+
+[0x0b5c textbox]
+{color:10}{partner}{color:1} enjoyed
+Zaurus Pizza!
+
+[0x0bc8 textbox]
+Defensive Power went
+up three!
+Speed went up two!
+
+[0x0c30 textbox]
+Happiness went up!
+Tiredness went down.
+
+[0x0c96 textbox]
+{color:10}{partner}{color:1} doesn't seem
+to be hungry.
+
+[0x0cf0 textbox]
+You don't have enough bits.
+
+[0x0d40 textbox]
+{color:10}{partner}{color:1} enjoyed a
+Jurassic Burger!
+
+[0x0db6 textbox]
+Defensive Power went
+went up by five!
+Speed went up three!
+
+[0x0e30 textbox]
+Happiness went up!
+Discipline went up!
+Tiredness went down.
+
+[0x0ebe textbox]
+{color:10}{partner}{color:1} doesn't seem
+to be hungry.
+
+[0x0f04 textbox]
+Oh, it's over already.
+
+[0x0f3a choice]
+T-bone Steak:one thous bits
+Dx-steak:twenty five hun bits
+Phantom steak:five thous bits
+
+[0x1012 textbox]
+You don't have enough bits.
+
+[0x1062 textbox]
+{color:10}{partner}{color:1} enjoyed
+T-bone steak!
+
+[0x10ce textbox]
+HP went up ten!
+Brains went up one!
+
+[0x111a textbox]
+Discipline went up
+Tiredness went down.
+
+[0x1180 textbox]
+{color:10}{partner}{color:1} doesn't seem
+to be hungry.
+
+[0x11da textbox]
+You don't have enough bits.
+
+[0x122a textbox]
+{color:10}{partner}{color:1} enjoyed
+a DX-bone Steak!
+
+[0x129c textbox]
+HP went up by thirty!
+Brains went up by two!
+
+[0x12fa textbox]
+Happiness went up!
+Discipline went up!
+Tiredness went down!
+
+[0x1388 textbox]
+{color:10}{partner}{color:1} doesn't seem
+to be hungry.
+
+[0x13e2 textbox]
+You don't have enough bits.
+
+[0x1432 textbox]
+{color:10}{partner}{color:1} enjoyed a
+Phantom-bone Steak!
+
+[0x14ae textbox]
+HP has went up fifty!
+Brains went up three!
+
+[0x150a textbox]
+Happiness went up!
+Discipline went up!
+Tiredness went down!
+
+[0x1598 textbox]
+{color:10}{partner}{color:1} doesn't seem
+to be hungry.
+
+[0x15de textbox]
+Come back again!

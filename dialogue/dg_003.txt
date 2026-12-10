@@ -1,0 +1,52 @@
+# SCN/DG.SCN script 3
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0062 textbox]
+Get away!
+
+[0x008a textbox]
+Get lost!
+
+[0x00b2 textbox]
+It's mine!
+
+[0x00dc textbox]
+I got it!
+
+[0x0114 textbox]
+{color:7}? ? ? {color:1}
+...
+
+[0x013c textbox]
+{color:7}? ? ? {color:1}. A flower.
+
+[0x0172 textbox]
+{color:7}? ? ? {color:1}
+I'm a flower.
+
+[0x01ae textbox]
+{color:7}? ? ? {color:1}
+I said I'm a flower!
+Aren't you listening!?
+
+[0x0262 textbox]
+I hate fighting.
+
+[0x028e textbox]
+In that case,
+come to the city.
+
+[0x02d6 textbox]
+It's peaceful there.
+
+[0x030a textbox]
+The city?
+
+[0x0322 textbox]
+Sounds like fun.
+I'm Palmon.
+You'll find me useful!
+
+[0x03cc textbox]
+Palmon joins the city!

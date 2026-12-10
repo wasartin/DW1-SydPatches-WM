@@ -1,0 +1,180 @@
+# SCN/DG.SCN script 103
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0020 textbox]
+I'm tired of training here.
+What should I do?
+
+[0x0082 textbox]
+What to do?
+
+[0x00a0 textbox]
+Where do you train?
+
+[0x00da textbox]
+Is that a training ground?
+
+[0x0116 textbox]
+I'm tired of training.
+I want to do live battle.
+
+[0x0180 choice]
+Maybe it's a training ground
+Maybe it's an Arena
+
+[0x01ee textbox]
+I'm tired of training.
+I want to do live battle.
+
+[0x0258 textbox]
+I want to go there.
+I'll train there.
+
+[0x02e2 textbox]
+Kabuterimon joins the city!
+
+[0x032a textbox]
+The Insectoid Warrior
+Tournament takes place here
+every year...
+
+[0x03ae textbox]
+...on days with two two's.
+The winner gets great stuff!
+
+[0x0422 textbox]
+But only Insectoid
+Digimon can enter.
+
+[0x0480 textbox]
+There's Kabuterimon,
+Kuragamon, Kunemon,
+and one other Insectoid.
+
+[0x0508 textbox]
+But, no Numemon.
+
+[0x052e textbox]
+On days with two two's, the
+Insectoid Warrior Contest
+takes place every year.
+
+[0x05ce textbox]
+You've won before, right?
+
+[0x060a textbox]
+There's Kabuterimon,
+Kuragamon, Kunemon,
+and one other Insectoid.
+
+[0x0692 textbox]
+That's HerculesKabuterimon.
+
+[0x06ce textbox]
+Hercules-Kabuterimon is
+super strong.
+
+[0x071e textbox]
+The contest winner can
+become Hercules-Kabuterimon
+and get Items.
+
+[0x07a6 textbox]
+You can enter Insectoid
+Warrior Contests many times.
+
+[0x0824 textbox]
+You're strong.
+There's nothing to teach you.
+
+[0x0886 textbox]
+We're researching Techniques.
+It's difficult to master
+hard Techniques.
+
+[0x091a textbox]
+If you have ability, you
+might master the Techniques.
+Want to master the hard ones?
+
+[0x09c8 choice]
+Of course!
+No, I don't
+
+[0x0a06 textbox]
+Then I'll try it.
+
+[0x0a3e textbox]
+You lack Defensive Power.
+Train more.
+
+[0x0aa0 textbox]
+You lack Speed.
+Train more.
+
+[0x0aee textbox]
+You lack HP.
+Train more.
+
+[0x0b2a textbox]
+You mastered a Technique.
+
+[0x0b64 textbox]
+You mastered the 'Bug'!
+
+[0x0bb4 textbox]
+{color:5}Training: Rock Pushing {color:1}
+
+[0x0bec choice]
+Begin
+Explain
+Quit
+
+[0x0c22 choice]
+Normal
+Bonus Try
+Quit
+
+[0x0c5e textbox]
+Get power by pushing
+on the rock. Maximum
+HP is boosted greatly.
+
+[0x0ce4 choice]
+Explain again
+Begin
+Quit
+
+[0x0d3e textbox]
+{color:7}Slot game {color:1}
+Use {color:6}{triangle} {color:1}to
+match three pictures.
+
+[0x0dc0 textbox]
+{color:5}Training: Striking {color:1}
+
+[0x0df0 choice]
+Begin
+Explain
+Quit
+
+[0x0e28 choice]
+Normal
+Bonus Try
+Quit
+
+[0x0e66 textbox]
+Using a dummy, strike at
+full force. Offensive Power
+is boosted greatly.
+
+[0x0efc choice]
+Explain again
+Begin
+Quit
+
+[0x0f56 textbox]
+{color:7}slot game {color:1}
+Use {color:6}{triangle} {color:1}to
+match three pictures.

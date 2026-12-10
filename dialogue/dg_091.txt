@@ -1,0 +1,80 @@
+# SCN/DG.SCN script 91
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x007c textbox]
+I'm gonna win!
+
+[0x00ae textbox]
+You'll never beat me!
+
+[0x00ee textbox]
+He he! I'm so sorry!
+
+[0x012c textbox]
+Are you ignoring me?
+
+[0x017a textbox]
+If you want to go thru,
+you must accept my challenge.
+
+[0x021c textbox]
+I let my guard down,
+but two on one isn't fair.
+
+[0x028a choice]
+Well, that maybe so
+Don't be a sore loser
+
+[0x02ea textbox]
+I never lose to anybody
+when it's a fair fight.
+
+[0x034e textbox]
+Let's fight one on one. Come
+back tomorrow at four O'clock.
+Only Digimon will fight.
+
+[0x03fe choice]
+Alright
+No thanks
+
+[0x0436 textbox]
+It's a promise then.
+See you tomorrow!
+
+[0x04e6 textbox]
+You came back, good.
+Today, we'll fight fair!
+
+[0x0550 textbox]
+You're late, but that gave
+me time to nurse my injury.
+Now let's go for it.
+
+[0x05f2 textbox]
+I'll just watch. Start!
+
+[0x0630 textbox]
+Go {color:10}{partner}{color:1}!
+
+[0x067e textbox]
+You're good! Who are you?
+
+[0x06b8 textbox]
+We're exploring and trying to
+save the island from danger.
+
+[0x0734 textbox]
+What?
+
+[0x0746 textbox]
+{color:6}{tamer}{color:1} tries so hard
+to convince him!
+
+[0x079a textbox]
+I'll help you. But, I'll
+have to see that city first.
+
+[0x0844 textbox]
+Garurumon joins the city!

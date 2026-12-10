@@ -303,77 +303,8 @@
 
 .close
 
-.open "work/DIGIMON/DGET_REL.BIN",0x80080800
-.psx
-
-.org 0x80080a6c
-  jal showMapHeadTextbox
-.org 0x80081bac
-  jal showMapHeadTextbox
-.org 0x80081bd8
-  jal showMapHeadTextbox
-
-.org 0x80081c18
-  jal showMapheadSelection
-
-.org 0x80080f54
-  jal showTextboxReady
-
-.org 0x8008112c
-  jal getScript
-
-.org 0x8008113c
-  jal getScriptSection
-
-.org 0x800809f0
-  jal readPStat
-.org 0x80080b74
-  jal readPStat
-.org 0x80080dec
-  jal readPStat
-.org 0x80081b5c
-  jal readPStat
-.org 0x80081b98
-  jal readPStat
-.org 0x80081bc4
-  jal readPStat
-
-.org 0x80081408
-  jal writePStat
-.org 0x80081af4
-  jal writePStat
-.org 0x80081c84
-  jal writePStat
-.org 0x80081c98
-  jal writePStat
-
-.org 0x80081074
-  jal isTriggerSet
-.org 0x800810b4
-  jal isTriggerSet
-.org 0x80081118
-  jal isTriggerSet
-.org 0x80081154
-  jal isTriggerSet
-.org 0x800811b0
-  jal isTriggerSet
-.org 0x80081abc
-  jal isTriggerSet
-
-.org 0x80081bb4
-  jal setTrigger
-.org 0x80081c40
-  jal setTrigger
-.org 0x80081c48
-  jal setTrigger
-.org 0x80081c50
-  jal setTrigger
-
-.org 0x80081be0
-  jal unsetTrigger
-
-.close
-
+// DGET_REL is replaced by the C++ port in asm/TournamentSchedule.asm and src/DGET/TournamentSchedule.cpp, which calls
+// these functions directly: no hooks into the vanilla overlay code.
 
 .open "work/DIGIMON/EVL_REL.BIN",0x80060000
 .psx

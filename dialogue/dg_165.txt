@@ -1,0 +1,127 @@
+# SCN/DG.SCN script 165
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0060 textbox]
+You came here at the perfect
+time! I have a big favor to
+ask that only you can do.
+
+[0x010c textbox]
+What is it?
+
+[0x012a textbox]
+It's the same evil
+I felt from Analogman
+and Machinedramon.
+
+[0x01a6 textbox]
+But I can't tell
+where it's coming from.
+
+[0x01fe textbox]
+Alright, leave it to me!
+
+[0x0236 textbox]
+Thank you. By the way...
+
+[0x0282 textbox]
+I heard that you
+beat Machinedramon!
+
+[0x02d2 textbox]
+Yeah, but I don't get it.
+It seemed like the
+curse of Analogman.
+
+[0x035a textbox]
+His grudge was so strong.
+Maybe we can have peace now.
+
+[0x03ce textbox]
+If Machinedramon returns,
+we can beat him again.
+
+[0x0436 textbox]
+You are trustworthy. Here's
+a sign of my gratitude.
+It grew in our Meat farm.
+
+[0x04d8 textbox]
+Woah! A {color:6}Chained
+Melon{color:1}?
+
+[0x0530 textbox]
+I have too many Items.
+
+[0x0570 textbox]
+I gladly accept, thank you!
+
+[0x05c8 textbox]
+Oh, you're back!
+This is something I can't
+ask anybody else.
+
+[0x0648 textbox]
+Okay. Do you mean
+Analogman is back?
+
+[0x0698 textbox]
+I felt his evil, but
+I can't tell where it is.
+
+[0x06fc textbox]
+Alright, leave it to me!
+I'll go find him and
+take care of it.
+
+[0x0780 textbox]
+Oh, thank you. By the way...
+
+[0x0800 textbox]
+You woke up. I'm so sorry.
+
+[0x086a textbox]
+What's this machine?
+
+[0x08a6 textbox]
+That's a {color:4}Save Machine
+for Memory Card Battle
+Data{color:1}.
+
+[0x0914 textbox]
+Using that machine, you can
+save your current partner's
+data for battle.
+
+[0x09aa textbox]
+All you have to do is press
+{color:6}{triangle} {color:1}and the machine
+will tell you what to do.
+
+[0x0a4e textbox]
+Do you want to use the
+{color:4}Save Machine for
+Memory Card Battle{color:1}?
+
+[0x0ace choice]
+Yes
+No
+
+[0x0b04 textbox]
+Sounds like Yuramon has
+gathered more rumors.
+
+[0x0b78 textbox]
+I heard Yuramon
+knows some new rumors.
+
+[0x0bda textbox]
+The city's starting to
+grow and change
+now that we're here.
+
+[0x0c5a textbox]
+{color:6}{tamer}{color:1}, you have a
+way different
+approach to adventure.

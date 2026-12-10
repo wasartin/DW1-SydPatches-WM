@@ -1,0 +1,87 @@
+# SCN/DG.SCN script 71
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0084 textbox]
+Well, I see your point.
+
+[0x00c8 textbox]
+Can you see its beauty?
+
+[0x010c textbox]
+Uggghhhh!!
+
+[0x0136 textbox]
+I'm desperate now!
+
+[0x0170 textbox]
+Shoooot! Awh heck.
+
+[0x01aa textbox]
+I have a tummy ache.
+
+[0x01e8 textbox]
+Vending Machine
+
+[0x0212 textbox]
+A vending machine with
+special prizes.
+Should I buy something?
+
+[0x0294 choice]
+Small Recovery:two hund bits
+Portable potty:five hund bits
+Don't buy
+
+[0x034c textbox]
+I don't got enough bits.
+
+[0x039e textbox]
+I don't got enough bits.
+
+[0x03ea textbox]
+I got too many Items.
+
+[0x041e textbox]
+A {color:6}Small Recovery
+Floppy{color:1}came out!
+
+[0x0496 textbox]
+I got too many Items.
+
+[0x04ca textbox]
+A {color:6}Portable Potty {color:1}
+came out!
+
+[0x0528 textbox]
+Alright, I won!
+
+[0x054e textbox]
+A {color:6}Double Floppy {color:1}
+came out!
+
+[0x05a2 textbox]
+I got too many Items.
+
+[0x05de textbox]
+MP Stand
+
+[0x05fa textbox]
+Can this machine recover MP?
+
+[0x0638 choice]
+Hund MP: two hund bits
+Thous MP:eighteen hund bits
+Don't use
+
+[0x06e2 textbox]
+Our MP level has recovered!
+
+[0x0724 textbox]
+I don't got enough bits.
+
+[0x077a textbox]
+Our MP level has recovered!
+
+[0x07bc textbox]
+I don't got enough bits.

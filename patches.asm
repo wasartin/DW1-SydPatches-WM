@@ -51,3 +51,6 @@
 .include "asm/Movie.asm"
 .include "asm/GameState.asm"
 .include "asm/VanillaTextbox.asm"
+.include "asm/Ending.asm"
+.include "asm/MachinedramonArrival.asm"
+.include "asm/TournamentSchedule.asm"

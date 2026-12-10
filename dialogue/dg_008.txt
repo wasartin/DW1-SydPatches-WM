@@ -1,0 +1,51 @@
+# SCN/DG.SCN script 8
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x004e textbox]
+Drill Tunnel
+
+[0x0084 choice]
+Normal
+Ogre mode
+
+[0x00ec textbox]
+Oh that jerk! How rude!
+
+[0x012e textbox]
+Huh?
+
+[0x015a textbox]
+{color:7}Market manager {color:1}
+I didn't know we'd have to
+pay to get thru!
+
+[0x01f6 textbox]
+{color:7}Market manager {color:1}
+Hey, aren't you... yes!
+Do something!
+
+[0x026c textbox]
+How are the Drimogemon
+inside?
+
+[0x02b0 textbox]
+{color:7}Market manager {color:1}
+I don't know.
+
+[0x02f6 textbox]
+I hope they are alright.
+Okay, here I go!
+
+[0x0362 textbox]
+{color:7}Market manager {color:1}
+Do something quick!
+
+[0x03f8 textbox]
+There's nothing more in
+the tunnel... Do we run
+thru it or what?
+
+[0x047e choice]
+Let's go thru!
+Let's not

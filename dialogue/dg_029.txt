@@ -1,0 +1,109 @@
+# SCN/DG.SCN script 29
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0116 textbox]
+I think we're finished moving
+out most of the dirt.
+
+[0x0182 textbox]
+Our job is going well.
+Thanks.
+Please wait a little more.
+
+[0x021e textbox]
+Thanks for your work.
+Here's your payment.
+
+[0x0296 textbox]
+I got five hund bits
+for work!
+
+[0x02d8 textbox]
+HP is up by fifty!
+Offense Power is up five!
+Defense Power is up five!
+
+[0x0396 textbox]
+Please dump the dirt
+outside the tunnel.
+
+[0x040a textbox]
+Take it from the pile of dirt.
+
+[0x0476 textbox]
+Are you going to carry dirt?
+
+[0x04b4 textbox]
+Your Digimon looks tired.
+Why don't you rest him first.
+
+[0x054c textbox]
+Are you going to carry dirt?
+
+[0x058c choice]
+Yes
+No
+
+[0x05b8 textbox]
+This is not a place for
+amateurs. Stay away,
+it's too dangerous.
+
+[0x065e textbox]
+This tunnel hasn't been
+opened yet. Don't get
+in our way.
+
+[0x06d8 textbox]
+I'm sorry. Do you know
+when it will be?
+
+[0x072e textbox]
+I don't know,
+it will take a while.
+
+[0x077c textbox]
+That's a problem.
+Can we help?
+
+[0x07c0 textbox]
+Are you trying to
+steal our fun?
+Maybe you can carry dirt.
+
+[0x083c textbox]
+What is it?
+
+[0x0866 textbox]
+I dug up that dirt.
+You can carry it out
+and dump it.
+
+[0x08de textbox]
+It's a hard job, so I'll
+pay you five hund bits
+for each round trip.
+
+[0x096e textbox]
+This will make digging go
+faster. I can make money,
+and it's good training.
+
+[0x0a0c choice]
+OK
+No thanks
+
+[0x0a3a textbox]
+Dirt Transport Job
+Use {color:6}{triangle} {color:1}to set a
+dirt box in front of dirt.
+Dump dirt outside tunnel.
+Once you finish a round,
+please tell Drimogemon.
+
+[0x0b66 textbox]
+Are you scared?
+
+[0x0bae textbox]
+Dirt box is added.

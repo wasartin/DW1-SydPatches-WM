@@ -207,35 +207,3 @@
   jal setInputRepeatMask
 
 .close
-
-.open "work/DIGIMON/DGET_REL.BIN",0x80080800
-.psx
-
-.org 0x80081380
-  jal isKeyDown
-.org 0x800813ac
-  jal isKeyDown
-.org 0x8008143c
-  jal isKeyDown
-.org 0x80081484
-  jal isKeyDown
-.org 0x800814c8
-  jal isKeyDown
-.org 0x80081510
-  jal isKeyDown
-.org 0x80081554
-  jal isKeyDown
-.org 0x80081960
-  jal isKeyDown
-
-.org 0x80081370
-  jal isXPressedAfterDialogue
-.org 0x80081950
-  jal isXPressedAfterDialogue
-
-.org 0x80081b0c
-  jal setInputRepeatMask
-.org 0x80081b44
-  jal setInputRepeatMask
-
-.close

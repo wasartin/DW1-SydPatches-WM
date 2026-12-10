@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Digimon World: NPC Battles</title>
+  <link rel="stylesheet" href="style.css?v=14">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Digimon World <span>Editor</span></div>
+    <nav class="tabs">
+      <a href="index.html">Dialogue</a>
+      <a href="evolution.html">Evolution</a>
+      <a href="others.html">Other Digimon</a>
+      <a href="npcs.html" class="active">NPC Battles</a>
+    </nav>
+    <div class="status" id="status"></div>
+  </header>
+
+  <div class="layout evo-layout">
+    <!-- left: list and filters -->
+    <nav class="sidebar">
+      <div class="search">
+        <input id="search" type="search" placeholder="Find a Digimon, area or move…" autocomplete="off">
+      </div>
+      <div class="list" id="list"></div>
+    </nav>
+
+    <!-- middle: sprite gallery by level -->
+    <main class="editor evo-main" id="main">
+      <div class="evo-legend npc-legend">
+        <span class="hint">The stats each Digimon placed on a map has in the map file. Villagers that never fight
+          have stats too, often a flat 100. Click a column to sort, a row for its moves.</span>
+      </div>
+      <table class="npc-table" id="table"></table>
+    </main>
+
+    <!-- right: details -->
+    <aside class="context" id="context">
+      <div class="empty small">Click a Digimon to see its moves.</div>
+    </aside>
+  </div>
+
+  <script src="npcs.js?v=14"></script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+# SCN/DG.SCN script 180
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x006c textbox]
+I don't feel well.
+
+[0x0098 textbox]
+Are you alright?
+
+[0x00c0 textbox]
+I don't feel good.
+
+[0x00ec textbox]
+Is this where you live?
+
+[0x0122 textbox]
+I feel sick. No energy.
+
+[0x0158 textbox]
+You look awful.
+
+[0x017e textbox]
+It's getting worse.
+
+[0x01ac textbox]
+I have to figure out why.
+
+[0x01e6 textbox]
+Where is this drainage
+coming from?
+I'm gonna check it out!
+
+[0x0282 textbox]
+What's this?
+
+[0x02b2 textbox]
+What happened, {color:10}{partner}{color:1}?!
+
+[0x02ea textbox]
+This fog stinks!
+
+[0x0312 textbox]
+It's weird, kinda nasty.
+
+[0x0350 textbox]
+Good, the sewer is
+back to normal.
+
+[0x039a textbox]
+He'll be alright now.
+I solved the problem.
+
+[0x040c textbox]
+Something's wrong!
+
+[0x0450 textbox]
+Da da da!
+
+[0x04bc textbox]
+I'm tired.
+What happened to you guys?
+
+[0x050e textbox]
+He sounds dumber!
+Maybe he regained his senses.
+
+[0x0574 textbox]
+Are you calling me dumb?
+How rude! My name is Numemon.
+
+[0x05e8 textbox]
+If you're not dumb,
+what are you?
+
+[0x0630 textbox]
+Excuse me, Numemon. Do you
+know who saved your life?
+
+[0x06a0 textbox]
+Huh? Do you want me to
+save your life? OK.
+
+[0x06fc textbox]
+Ugghh. He doesn't get it
+at all! Well, no matter.
+
+[0x0766 textbox]
+Hey, I'll be a savior. Cool!
+
+[0x07ae textbox]
+Please come to our city.
+Do you know where it is?
+
+[0x081c textbox]
+I know a little.
+
+[0x087c textbox]
+Numemon joins the city!
+
+[0x08ce textbox]
+Who is it?!
+
+[0x08ec textbox]
+Who are you?!
+
+[0x0984 textbox]
+I got a {color:4}Dimensional
+Key Chain{color:1}! I can now
+hold up to twenty Items!
+
+[0x0a46 textbox]
+I got a {color:4}Dimensional
+Key Chain{color:1}! I can now
+hold up to thirty Items!

@@ -273,21 +273,3 @@
   jal addScreenPolyFT4
 
 .close
-
-.open "work/DIGIMON/EAB_REL.BIN",0x80060000
-.psx
-
-.org 0x800603b4
-  jal renderTMDModel
-.org 0x80060604
-  jal renderTMDModel
-
-.close
-
-.open "work/DIGIMON/ENDI_REL.BIN",0x80060000
-.psx
-
-.org 0x80060cd0
-  jal renderFXParticle
-
-.close

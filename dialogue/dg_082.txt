@@ -1,0 +1,116 @@
+# SCN/DG.SCN script 82
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0042 textbox]
+This must be it!
+No matter how I look at it,
+it looks a plain meteorite.
+
+[0x00d8 choice]
+Crack it and check
+Leave it alone
+
+[0x0130 textbox]
+Hmmm
+
+[0x0146 textbox]
+Looks like a plain
+old meteorite to me.
+
+[0x019c textbox]
+{color:7}???mon {color:1}
+Sorry to look
+so plain and old.
+
+[0x0202 textbox]
+Wow!
+
+[0x0212 textbox]
+You're a Digimon?!
+Who are you?
+
+[0x0264 textbox]
+{color:7}???mon {color:1}
+My name is Meteormon.
+
+[0x02aa textbox]
+Do you know about
+the island's danger?
+
+[0x02fe textbox]
+I know nothing!
+
+[0x0324 textbox]
+You know nothing?! You sure
+you're not hiding something?
+
+[0x039c textbox]
+How rude! Alright!
+Why don't we battle
+to prove who is right!
+
+[0x041e textbox]
+Alright! Let's go for it.
+
+[0x0488 textbox]
+I give up. You're so strong.
+
+[0x04c8 textbox]
+Whatever you know, tell me
+about the island's danger.
+
+[0x0542 textbox]
+I was just born, so
+I don't know anything!
+
+[0x059e textbox]
+What?!
+
+[0x05ba textbox]
+The Meteorite Tribe is
+born in the sky and then
+falls to the ground.
+
+[0x064a textbox]
+Then we sleep for a long time.
+Actually, I was supposed to
+sleep much longer, but...
+
+[0x06fa textbox]
+Time goes much faster here.
+
+[0x0738 textbox]
+Probably. Anyway, I'll go
+check out the island.{raw:0000}?o
+See ya!
+
+[0x07f4 textbox]
+We couldn't find any clues.
+Let's get out fast.
+
+[0x086a textbox]
+We looked at it, and
+we can't tell anything.
+Let's crack it!
+
+[0x08f8 textbox]
+{color:7}???mon {color:1}
+Whadda ya think you're doing?
+You reckless clod!
+
+[0x0998 textbox]
+Huh? Who are you?!
+
+[0x09c4 textbox]
+Who am I? Who are you?!
+
+[0x0a70 textbox]
+I got a {color:4}Dimensional
+Key Chain{color:1}.
+I can carry twenty Items!
+
+[0x0b20 textbox]
+I got a {color:4}Dimensional
+Key Chain{color:1}.
+I can carry thirty Items!

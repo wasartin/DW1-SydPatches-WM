@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Digimon World Evolution Tree</title>
+  <link rel="stylesheet" href="style.css?v=14">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Digimon World <span>Editor</span></div>
+    <nav class="tabs">
+      <a href="index.html">Dialogue</a>
+      <a href="evolution.html" class="active">Evolution</a>
+      <a href="others.html">Other Digimon</a>
+      <a href="npcs.html">NPC Battles</a>
+    </nav>
+    <div class="status" id="status"></div>
+  </header>
+
+  <div class="layout evo-layout">
+    <!-- left: every Digimon in the tree, by level -->
+    <nav class="sidebar">
+      <div class="search">
+        <input id="search" type="search" placeholder="Find a Digimon or item…" autocomplete="off">
+        <label class="toggle"><input type="checkbox" id="showSpecial" checked> Show special evolutions</label>
+      </div>
+      <div class="list" id="list"></div>
+    </nav>
+
+    <!-- middle: the tree -->
+    <main class="editor evo-main" id="main">
+      <div class="evo-legend">
+        <span><i class="ln normal"></i>evolves into</span>
+        <span><i class="ln special"></i>special evolution</span>
+        <span>◆ evolution item · ★ special</span>
+        <span class="hint">Click a Digimon to see how to get it. Click empty space to clear.</span>
+      </div>
+      <div class="evo-tree" id="tree">
+        <svg class="evo-lines" id="lines"></svg>
+      </div>
+    </main>
+
+    <!-- right: how to get the selected Digimon -->
+    <aside class="context" id="context">
+      <div class="empty small">Click a Digimon to see what it evolves into and what it takes to get it.</div>
+    </aside>
+  </div>
+
+  <script src="evolution.js?v=14"></script>
+</body>
+</html>

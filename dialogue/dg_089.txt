@@ -1,0 +1,26 @@
+# SCN/DG.SCN script 89
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0072 textbox]
+Leave your valuables.
+
+[0x00b2 textbox]
+I'll cover you in ice!
+
+[0x00f4 textbox]
+You can't go right or left.
+
+[0x0140 textbox]
+I'll turn you
+into an ice sculpture!
+
+[0x019e textbox]
+I'll show you!
+
+[0x01d0 textbox]
+Wanna freeze to death?
+
+[0x0216 textbox]
+West: Misty Trees
+East: Iceberg Beach

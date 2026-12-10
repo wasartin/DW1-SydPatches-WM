@@ -1,0 +1,52 @@
+# SCN/DG.SCN script 39
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0020 textbox]
+Am I bothering you?
+
+[0x0090 textbox]
+{color:7}??? {color:1}
+Help me!
+
+[0x00ca textbox]
+I hear a voice from above.
+Anybody there?
+
+[0x012c textbox]
+{color:7}??? {color:1}
+Anybody there?
+
+[0x0162 textbox]
+Yes, there is.
+
+[0x018a textbox]
+{color:7}??? {color:1}
+Help me!
+The ground is bulging up.
+
+[0x01e8 textbox]
+You gotta be kidding.
+
+[0x0222 textbox]
+{color:7}??? {color:1}
+No, it's true.
+I hear some machinery noise.
+
+[0x029a textbox]
+A machine? It must be coming
+from Ogremon's hideout.
+
+[0x0312 textbox]
+{color:7}??? {color:1}
+You must have done
+something wrong there, no?
+
+[0x0386 textbox]
+I did many things. It could
+be the elevator.... I'll go
+back to the hideout and check.
+
+[0x0442 textbox]
+{color:7}??? {color:1}
+Thanks.

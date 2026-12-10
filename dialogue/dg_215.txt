@@ -1,0 +1,164 @@
+# SCN/DG.SCN script 215
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0020 textbox]
+Since my injury is healed,
+I want to work. Thanks
+for taking care of me.
+
+[0x00b6 textbox]
+I can predict the future
+of any creature and that's
+what I'll do.
+
+[0x013e textbox]
+If you're interested, please
+come to visit my shop.
+I won't charge you.
+
+[0x01d6 textbox]
+Are you interested in finding
+out your fortune?
+OK, let me look at it.
+
+[0x0268 textbox]
+Hmmm, oh... oh, wow!
+
+[0x029a textbox]
+Well, first of all...
+
+[0x0320 textbox]
+Overall, you have
+very good luck.
+
+[0x039e textbox]
+Overall, it looks quite good.
+
+[0x0424 textbox]
+Your overall luck is fair.
+
+[0x04a4 textbox]
+Your overall luck is
+not so good.
+
+[0x0532 textbox]
+Overall, it's not good.
+
+[0x059c textbox]
+Whatever you do,
+it will go well.
+
+[0x05ea textbox]
+You'll have a wonderful
+chance coming to you.
+
+[0x0650 textbox]
+You might have a
+memorable event.
+
+[0x069e textbox]
+You might find
+an unexpected thing.
+
+[0x06f0 textbox]
+Your question will be
+answered.
+
+[0x073a textbox]
+Your wallet will get fatter.
+
+[0x077e textbox]
+You might get good news
+from your friends.
+
+[0x07de textbox]
+Changing your mood may be
+good for you.
+
+[0x0838 textbox]
+Try going somewhere you
+don't usually go.
+
+[0x0896 textbox]
+You might have an
+interesting dream.
+
+[0x08ea textbox]
+Try not spending
+too much money.
+
+[0x0936 textbox]
+Your secret may be revealed.
+
+[0x097a textbox]
+Better to go to bed early.
+
+[0x09ba textbox]
+Guard your stuff well.
+
+[0x09f2 textbox]
+Your friend may get his
+frustration out on you.
+
+[0x0a5c textbox]
+Multiple disasters may fall.
+upon you...
+
+[0x0ab8 textbox]
+You might encounter a
+person you don't like.
+
+[0x0b1c textbox]
+A big loss may fall
+upon you...
+
+[0x0b76 textbox]
+Your lucky color is red.
+
+[0x0bbe textbox]
+Your lucky color is white.
+
+[0x0c0a textbox]
+Your lucky color is blue.
+
+[0x0c54 textbox]
+Your lucky color is black.
+
+[0x0ca0 textbox]
+Your lucky color is green.
+
+[0x0cec textbox]
+Your lucky color is gray.
+
+[0x0d36 textbox]
+Your lucky color is brown.
+
+[0x0d82 textbox]
+Your lucky color is yellow.
+
+[0x0dd0 textbox]
+Your lucky color is purple.
+
+[0x0e1e textbox]
+Your lucky color is gold.
+
+[0x0e5c textbox]
+Finally, about your
+compatibility with
+{color:10}{partner}{color:1}...
+
+[0x0ece textbox]
+It's a perfect match.
+
+[0x0f10 textbox]
+It's pretty good.
+
+[0x0f4a textbox]
+It's ok.
+
+[0x0f72 textbox]
+It's so so.
+
+[0x0fa0 textbox]
+It's not bad...

@@ -1,0 +1,64 @@
+# SCN/DG.SCN script 137
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0028 textbox]
+Uggh!
+
+[0x0060 textbox]
+What?
+
+[0x007e textbox]
+What?!
+
+[0x009e textbox]
+Oh Boss, we're in trouble!
+
+[0x00e2 textbox]
+What are you guys doing?
+
+[0x011e textbox]
+I'm impressed. You found
+the New Ogre Fortress!
+
+[0x018c textbox]
+Going to commit more crimes?
+
+[0x01d0 textbox]
+Of course! He he!
+
+[0x01fa textbox]
+I won't let you do that!
+You'd better get out
+of this cave!
+
+[0x0278 textbox]
+This time, it's different!
+
+[0x02c0 textbox]
+Boss, is that it?
+
+[0x02ee textbox]
+Yeah. Go!
+
+[0x033c textbox]
+What the?!
+
+[0x0360 textbox]
+Master WaruSeadramon!
+Go ahead and do it, please!
+
+[0x03ca textbox]
+He's your bodyguard, huh?
+
+[0x040c textbox]
+He he he! You're finished!
+
+[0x0490 textbox]
+Darn!
+
+[0x04a2 textbox]
+Ahhhhhh!
+
+[0x04c6 textbox]
+I won't let you get away!

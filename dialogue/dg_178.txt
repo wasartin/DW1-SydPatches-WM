@@ -1,0 +1,305 @@
+# SCN/DG.SCN script 178
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x00a8 textbox]
+You had perfect timing in
+coming here! I have a favor
+that only you can do.
+
+[0x0146 textbox]
+What is it?
+
+[0x0164 textbox]
+I just got the same evil
+feeling that Analogman
+and Machinedramon give.
+
+[0x01f8 textbox]
+I know where it comes from.
+
+[0x0236 textbox]
+Again? Ok, leave it to me!
+
+[0x0272 textbox]
+Thanks. By the way...
+
+[0x02b8 textbox]
+I heard you beat
+Machinedramon!
+
+[0x02fe textbox]
+Yeah, but I don't get it.
+It seemed like the curse
+of Analogman.
+
+[0x0386 textbox]
+His grudge was so strong.
+Maybe we can have peace now.
+
+[0x03fa textbox]
+If Machinedramon returns,
+we'll beat him again.
+
+[0x0460 textbox]
+You're trustworthy. This was
+growing in our Meat farm,
+it's for you.
+
+[0x04f0 textbox]
+Woah! A {color:6}Chained
+Melon{color:1}?
+
+[0x0548 textbox]
+I have too many Items.
+
+[0x0588 textbox]
+Thank you!
+
+[0x05be textbox]
+You're here!
+This is something I can't
+ask anybody else.
+
+[0x0636 textbox]
+Never fear, I'm here.
+Do you mean
+Analogman is back?
+
+[0x06a6 textbox]
+I can feel his evil, but
+I can't tell where it is.
+
+[0x0712 textbox]
+Leave it up to me! I'll find
+him and take care of it.
+
+[0x0784 textbox]
+Thank you.
+By the way...
+
+[0x07ea textbox]
+I'm back and I'm planning
+to rebuild File City with
+help from {color:10}{partner}{color:1}.
+
+[0x0882 textbox]
+I want to build
+shops that are useful
+to you and {color:10}{partner}{color:1}.
+
+[0x0900 textbox]
+You should explore Native
+Forest just outside the city.
+
+[0x099c textbox]
+You can have this. Good luck.
+
+[0x09de textbox]
+I got lots of Items!
+
+[0x0a26 textbox]
+To look up Items, press
+{color:5}{cross} {color:1}...
+
+[0x0a6a textbox]
+...then select 'Item'
+and look by using
+{color:6}{triangle} {color:1}.
+
+[0x0ae2 textbox]
+Sounds like Yuramon has
+gathered more rumors.
+
+[0x0b56 textbox]
+I hear Yuramon
+has some new rumors.
+
+[0x0bb2 textbox]
+The city is starting to
+grow and I hear it's
+changing now.
+
+[0x0c30 textbox]
+I will teach you about the
+common sense in our world.
+
+[0x0ca0 textbox]
+There are twenty four hours
+a day and there is morning,
+day and night.
+
+[0x0d32 textbox]
+You may feel
+the pace is quick.
+
+[0x0d76 textbox]
+There are thirty days a year.
+Month? What's that? Seasons?
+Can you eat that?
+
+[0x0e14 textbox]
+Of course we have money.
+The unit is a bit. You can
+never have too much money.
+
+[0x0eb6 textbox]
+When you say 'city' on
+this island, that means here.
+
+[0x0f24 textbox]
+But there are other
+small villages and towns.
+
+[0x0f84 textbox]
+On the clock, the yellow dot
+is hours and the needle is
+minutes.
+
+[0x100a textbox]
+Up is Midnight
+and Down is Noon.
+
+[0x1050 textbox]
+The red part on the left
+means late afternoon. It
+shows four - eight o'clock.
+
+[0x10f0 textbox]
+The purple part on the
+right is morning and it
+shows four - eight o'clock.
+
+[0x118a textbox]
+Digimon are active at
+certain times of day.
+
+[0x11e6 textbox]
+Most of them get up in the
+morning and sleep at night,
+but some are opposite.
+
+[0x1286 textbox]
+If you can't meet the
+Digimon you wish, try
+a different time of day.
+
+[0x1340 textbox]
+Talk to Tsunomon and
+Yuramon as often as you can.
+
+[0x13bc textbox]
+I'll tell you about
+the Tamer level.
+
+[0x140a textbox]
+With a high Tamer level,
+when your Digimon fades away,
+
+[0x147c textbox]
+your next Digimon will have
+better parameters.
+
+[0x14de textbox]
+In the beginning
+it won't go up much,
+
+[0x152e textbox]
+but keep steadily raising him
+and it will get better.
+
+[0x15b2 textbox]
+When you use your Finishing
+Technique, make sure to
+rapidly hit L and R buttons.
+
+[0x1658 textbox]
+When Finish Gauge is full,
+compared to when empty, the
+damage to enemy is double!
+
+[0x1704 textbox]
+I'll tell you about a
+Digimon's life.
+
+[0x1754 textbox]
+When Digimon gets hungry,
+he'll tell you.
+
+[0x17ac textbox]
+He also needs to go potty.
+Make sure he does it
+in the toilet.
+
+[0x182e textbox]
+Digimon get sleepy and
+need sleep, but you have to
+make him sleep.
+
+[0x18b8 textbox]
+Don't try to keep him up
+for too long.
+
+[0x190a textbox]
+He may get tired, sick
+or just get upset.
+He's kinda delicate.
+
+[0x198c textbox]
+Since Digimon are wild
+creatures, you should
+praise or scold them.
+
+[0x1a16 textbox]
+Whatever you do,
+pay attention to what
+your Digimon is doing.
+
+[0x1aba textbox]
+You woke up...
+I'm so sorry.
+
+[0x1b28 textbox]
+What's this machine?
+
+[0x1b64 textbox]
+Oh that? That is a
+{color:4}Save Machine for
+Memory Card Battle Data{color:1}.
+
+[0x1be6 textbox]
+Using that machine, you can
+save your current partner's
+data for battle.
+
+[0x1c7c textbox]
+Just press {color:6}{triangle} {color:1},
+and the machine will tell
+you what to do.
+
+[0x1d02 textbox]
+Do you want to use
+{color:4}Save Machine for
+Memory Card Battle Data{color:1}?
+
+[0x1d84 choice]
+Yes
+No
+
+[0x1dce textbox]
+I don't see Punimon, but
+I think I'll rest here.
+
+[0x1e3a textbox]
+{color:7}Punimon {color:1}
+I'm Punimon! Why don't you
+rest here a while?
+
+[0x1eb0 textbox]
+{color:7}Punimon {color:1}
+One hour rest recovers HP,
+MP and lowers Tiredness.
+
+[0x1f34 choice]
+Rest
+Don't rest

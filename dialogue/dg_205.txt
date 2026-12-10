@@ -1,0 +1,234 @@
+# SCN/DG.SCN script 205
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0010 textbox]
+Which shop would you want?
+
+[0x004c choice]
+Clinic
+Treasure Hunter
+Fortune Teller
+
+[0x00aa textbox]
+I changed it into a hospital.
+
+[0x0100 textbox]
+He doesn't feel well,
+does he? You have to take
+care of his health!
+
+[0x018c textbox]
+Let me treat him right away.
+Fee will be discounted
+to three hundred bits.
+
+[0x0242 textbox]
+You don't have enough bits?!
+Pay me what you can. Save
+your money for a rainy day.
+
+[0x02f6 textbox]
+Everything is OK now.
+Just be careful from now on.
+
+[0x0364 textbox]
+He doesn't look sick or
+injured. What do you need?
+
+[0x03d0 choice]
+Check him out
+Sell me Medicine
+Nothing
+
+[0x042c textbox]
+OK, let me look at
+how {color:10}{partner}{color:1} is doing.
+
+[0x048a textbox]
+Oh no. {color:10}{partner}{color:1}'s Tiredness
+is at a very dangerous level.
+He has to rest right now!
+
+[0x0540 textbox]
+{color:10}{partner}{color:1} has too much
+Tiredness. He should rest
+before it's too late.
+
+[0x05da textbox]
+{color:10}{partner}{color:1} seems to be a bit
+tired. He shouldn't push
+himself so much.
+
+[0x0664 textbox]
+{color:10}{partner}{color:1} is fine, but
+Tiredness can cause all kinds
+of bad things. Be careful.
+
+[0x06fe textbox]
+Well, how does he feel?
+
+[0x0742 textbox]
+Mentally, {color:10}{partner}{color:1} is at
+max relaxation. He'll
+live for a long time.
+
+[0x07da textbox]
+{color:10}{partner}{color:1}'s mental state is
+excellent. It's the sign
+of a healthy lifestyle.
+
+[0x0880 textbox]
+{color:10}{partner}{color:1} seems to be very
+relaxed. Did something
+nice happen to him?
+
+[0x0918 textbox]
+I don't think {color:10}{partner}{color:1} is
+feeling really stressed.
+I would say he's normal.
+
+[0x09be textbox]
+{color:10}{partner}{color:1} seems to be stressed
+a bit. Go easy on training.
+
+[0x0a40 textbox]
+{color:10}{partner}{color:1} has excess stress.
+He needs some fun.
+
+[0x0aac textbox]
+{color:10}{partner}{color:1} has too much stress
+and isn't happy. He shouldn't
+push himself so much.
+
+[0x0b4e textbox]
+{color:10}{partner}{color:1} has too much stress!
+If he goes on like this,
+he won't live long!
+
+[0x0be4 textbox]
+Hmmm.... This is the best
+I can do for {color:10}{partner}{color:1}.
+
+[0x0c40 textbox]
+Do you still need me
+for something?
+
+[0x0c8e choice]
+Check him out
+Sell me Medicine
+Nothing
+
+[0x0cee textbox]
+Hmmm, he should be fine.
+
+[0x0d26 choice]
+Bandage:    four hund bits
+Medicine: twelve hund bits
+Don't buy anything
+
+[0x0dca textbox]
+When he doesn't feel well,
+come to see me right away.
+
+[0x0e50 textbox]
+You have a lot of stuff.
+
+[0x0ea8 textbox]
+You don't have enough bits.
+I can't sell you that.
+
+[0x0f28 textbox]
+You have a lot of stuff.
+
+[0x0f80 textbox]
+You don't have enough bits.
+I can't sell you that.
+
+[0x0fee textbox]
+Do you still need me
+for something?
+
+[0x103c choice]
+Check him out
+Sell me Medicine
+Nothing
+
+[0x109c textbox]
+I changed jobs to become
+the Treasure Hunter.
+
+[0x1112 textbox]
+Do you have a request for
+Treasure Hunting? Do you
+want some information?
+
+[0x11ac choice]
+Want some info
+Don't need any info
+Never mind
+
+[0x121c textbox]
+There are two courses with
+different times and prices.
+
+[0x128e textbox]
+Reg:three day, one thous bits
+Spec:ten day, five thous bits
+
+[0x130a textbox]
+The chances of finding
+better treasure is higher
+with the Special Plan.
+
+[0x139e textbox]
+That's about it.
+So, what do you want to do?
+
+[0x13fe choice]
+Explain again
+Find treasure
+Nothing
+
+[0x145a textbox]
+Choose a plan!
+
+[0x147e choice]
+Reg:three day, one thous bits
+Spec:ten day, five thous bits
+Cancel
+
+[0x1518 textbox]
+OK then, goodbye.
+
+[0x1564 textbox]
+Alright, you'll get results
+in three days. Wish me luck.
+
+[0x1602 textbox]
+Alright, you'll get results
+in three days. Wish me luck.
+
+[0x1680 textbox]
+You don't have enough bits.
+I need some money to
+find treasure.
+
+[0x1734 textbox]
+{color:7}Sign {color:1}
+I'm looking for treasure
+right now. Please wait
+a while: Drimogemon.
+
+[0x17d6 textbox]
+You know what?
+We got some treasure.
+
+[0x1976 textbox]
+Empty your belongings!
+
+[0x19aa textbox]
+I got {color:6}{item:110}{color:1}!
+
+[0x1af2 textbox]
+Thanks for your business!

@@ -1,0 +1,116 @@
+# SCN/DG.SCN script 18
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x027a textbox]
+Trespasser Alert!
+
+[0x02a2 textbox]
+Trespasser Alert!
+
+[0x02ca textbox]
+I will shoot!
+
+[0x0346 textbox]
+Are you alright {color:10}{partner}{color:1}?!
+
+[0x0376 textbox]
+Let's go back.
+
+[0x03b2 textbox]
+Oh no! I gotta revive
+{color:10}{partner}{color:1}.
+
+[0x131c textbox]
+ !!! 
+
+[0x1364 textbox]
+It's amazing that you made it
+through the forest!
+
+[0x13cc textbox]
+I am Centarumon.
+I'm sorry for what I did.
+
+[0x1426 textbox]
+I didn't test you for fun.
+I want to work with you.
+
+[0x149a textbox]
+Go on. I'll stay in the
+city and wait for you.
+
+[0x1536 textbox]
+Centarumon joins the city!
+
+[0x1584 textbox]
+{color:10}{partner}{color:1}, I think
+we're getting pretty famous!
+
+[0x15e2 textbox]
+Let's keep it up!
+
+[0x1632 textbox]
+Missed!
+
+[0x1668 textbox]
+ !!! 
+
+[0x16b0 textbox]
+It's amazing that you made it
+through the forest!
+
+[0x1718 textbox]
+I am Centarumon.
+I'm sorry for what I did.
+
+[0x1772 textbox]
+I didn't test you for fun.
+I want to work with you.
+
+[0x17e6 textbox]
+Go on, I'll stay in the city.
+
+[0x1860 textbox]
+Centarumon joins the city!
+
+[0x18ae textbox]
+{color:10}{partner}{color:1}, I think
+we're getting pretty famous.
+
+[0x190c textbox]
+Let's keep it up!
+
+[0x195c textbox]
+Missed!
+
+[0x1992 textbox]
+ !!! 
+
+[0x19da textbox]
+It's amazing that you made it
+through the forest!
+
+[0x1a42 textbox]
+I am Centarumon.
+I'm sorry for what I did.
+
+[0x1a9c textbox]
+I didn't test you for fun.
+I want to work with you.
+
+[0x1b10 textbox]
+Go on, I'll stay in the city.
+
+[0x1b8a textbox]
+Centarumon joins the city!
+
+[0x1bd8 textbox]
+{color:10}{partner}{color:1}, I think
+we're getting pretty famous.
+
+[0x1c36 textbox]
+Let's keep it up!
+
+[0x1c86 textbox]
+Missed!

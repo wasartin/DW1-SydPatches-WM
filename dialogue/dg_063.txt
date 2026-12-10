@@ -1,0 +1,116 @@
+# SCN/DG.SCN script 63
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0042 textbox]
+Myotismon isn't here.
+
+[0x00b2 textbox]
+Uh... my Meat fridge key?
+
+[0x00f4 textbox]
+ ! 
+
+[0x0102 textbox]
+Someone came to help me?
+
+[0x013a textbox]
+Digimon? Are you ok?
+
+[0x016a textbox]
+Who are you? Give me food!
+
+[0x01a6 textbox]
+Hungry? What do you want?
+
+[0x01e0 textbox]
+Meat.
+
+[0x020c textbox]
+I got Meat!
+
+[0x022a textbox]
+Meat.
+
+[0x023c textbox]
+What?
+
+[0x0252 textbox]
+Meat? No, I don't got any.
+
+[0x028e textbox]
+Here.
+
+[0x02a4 textbox]
+A key?
+
+[0x02c4 textbox]
+I gotta get rid of something.
+
+[0x0312 textbox]
+I got a {color:6}Frige Key{color:1}!
+
+[0x0342 textbox]
+Okay...
+
+[0x0358 textbox]
+I don't have much time!
+
+[0x038c textbox]
+I'll bring something soon.
+Hang on little more.
+
+[0x03fc textbox]
+Phew!
+
+[0x041e textbox]
+I'm saved. Thanks so much.
+Sorry for the trouble.
+
+[0x0488 textbox]
+What happened?
+
+[0x04ac textbox]
+I'm Myotismon, master of
+this mansion.
+
+[0x0500 textbox]
+I'm {color:6}{tamer}{color:1}, a human from
+another world. This is
+my partner, {color:10}{partner}{color:1}.
+
+[0x0580 textbox]
+We're here to
+save the island.
+
+[0x05c4 textbox]
+Looks like we have lot to
+talk about. I welcome you.
+
+[0x0678 textbox]
+Wow!
+
+[0x0688 textbox]
+...
+
+[0x0696 textbox]
+Are you serious?
+
+[0x06c6 textbox]
+It's gone. Is this a dream?
+
+[0x0746 textbox]
+I think we took care of it.
+
+[0x078e textbox]
+What?
+
+[0x07a6 textbox]
+Huh? What?
+
+[0x07ca textbox]
+I passed out. I'm sorry.
+
+[0x084e textbox]
+The curse of Analogman!
+Don't worry, it'll be OK.

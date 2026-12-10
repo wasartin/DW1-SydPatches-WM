@@ -1,0 +1,132 @@
+# SCN/DG.SCN script 75
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0096 textbox]
+I've heard about you.
+
+[0x00d6 textbox]
+If you've heard about us
+and the city, why don't you
+come with me?
+
+[0x0166 textbox]
+I'm also thinking about the
+island's future. I've been
+searching for something.
+
+[0x0218 textbox]
+What are you looking for?
+
+[0x0252 textbox]
+Something that my ancestors
+left behind, but
+I don't know what it is.
+
+[0x02fe textbox]
+I see. If I find it,
+I'll let you know.
+
+[0x0354 textbox]
+I've been looking
+a long time.
+It won't be easy to find.
+
+[0x03cc textbox]
+But if you find it,
+I promise,
+I'll go to your city.
+
+[0x044c textbox]
+Is this it?
+
+[0x0474 textbox]
+Oh, that's it!
+
+[0x04b8 textbox]
+This is what my ancestors
+had written. Let me see.
+
+[0x0524 textbox]
+When danger comes to the
+island, go to the city.
+
+[0x0592 textbox]
+My ancestors say
+that I should go!
+
+[0x05de textbox]
+You are going to help us?
+
+[0x061e textbox]
+You can count on me!
+
+[0x0686 textbox]
+Leomon joins the city!
+
+[0x06ca textbox]
+I have to look for something.
+Excuse me, but I have to...
+
+[0x0756 textbox]
+{color:5}Training:
+Striking Special {color:1}
+
+[0x0796 choice]
+Begin
+Explain
+Quit
+
+[0x07ce choice]
+Normal
+Bonus Try
+Quit
+
+[0x080c textbox]
+Using a concrete bag,
+strike at full force.
+
+[0x0868 textbox]
+This will boost Offensive
+Power and Max HP.
+
+[0x08c4 choice]
+Explain again
+Begin
+Quit
+
+[0x091e textbox]
+{color:7}Slot Game {color:1}
+Use {color:6}{triangle} {color:1}to
+match three pictures.
+
+[0x09a0 textbox]
+{color:5}Training: 
+Savanna Course {color:1}
+
+[0x09de choice]
+Begin
+Explain
+Quit
+
+[0x0a16 choice]
+Normal
+Bonus Try
+Quit
+
+[0x0a54 textbox]
+Run around Savanna Course.
+
+[0x0a8e textbox]
+This will boost Speed greatly
+and boost Max HP also.
+
+[0x0afc choice]
+Explain again
+Begin
+Quit
+
+[0x0b56 textbox]
+{color:7}Slot Game {color:1}
+Use {color:6}{triangle} {color:1}to
+match three pictures.

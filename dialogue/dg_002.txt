@@ -1,0 +1,53 @@
+# SCN/DG.SCN script 2
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0060 textbox]
+I'm going to win!
+
+[0x0098 textbox]
+Okay, come on, boy!
+
+[0x00d4 textbox]
+What's going to happen next?
+
+[0x0122 textbox]
+No way it will work.
+
+[0x0168 textbox]
+I'm hungry.
+
+[0x0186 choice]
+Give food
+Don't give food
+
+[0x01de textbox]
+I don't have food now.
+
+[0x0266 textbox]
+Oops, I can't give you this.
+
+[0x02b8 textbox]
+That's good...
+
+[0x02de textbox]
+Let's fight!
+
+[0x032e textbox]
+This isn't good.
+What should I do?
+
+[0x0380 textbox]
+Come to the city and work
+off what you ate!
+
+[0x03e6 textbox]
+Okay, I'll do that. I'm an
+Insectoid-Digimon named
+Kunemon. Nice meeting you.
+
+[0x04c0 textbox]
+Kunemon joins the city!
+
+[0x0508 textbox]
+Bring some next time.

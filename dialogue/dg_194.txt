@@ -1,0 +1,44 @@
+# SCN/DG.SCN script 194
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0066 textbox]
+Taaa
+
+[0x0084 textbox]
+Let's ask for forgiveness.
+
+[0x00ce textbox]
+Forgiveness heals the heart.
+
+[0x011c textbox]
+Are you evil?
+
+[0x014c textbox]
+Follow me. Then...
+
+[0x0194 textbox]
+Ha ha ha!
+
+[0x01bc textbox]
+You!
+
+[0x01cc textbox]
+You will lose!
+
+[0x0220 textbox]
+I can't believe I was
+brain washed by him.
+
+[0x027c textbox]
+He's strong.
+Can you defeat him?
+Why are you doing this?
+
+[0x02f4 textbox]
+I'll fight for the island
+Let's settle this now.
+
+[0x035c textbox]
+We don't want a ruler,
+you're our only hope.

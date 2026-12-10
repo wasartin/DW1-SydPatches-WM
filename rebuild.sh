@@ -18,6 +18,9 @@ cp BUILD.XML ./work/BUILD.XML
 # Apply filesystem changes
 mv ./work/DIGIMON/ETCDAT/SYSTEM_W.TIM ./work/DIGIMON/STDDAT/SYSTEM_W.TIM
 
+# Rebuild map scripts from the editable dialogue files
+python3 tools/scripts/dw1script.py build ./extract/DIGIMON/SCN ./dialogue ./work/DIGIMON/SCN
+
 bash ./src/compile.sh
 
 # Apply patches

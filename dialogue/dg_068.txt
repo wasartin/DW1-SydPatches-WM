@@ -1,0 +1,55 @@
+# SCN/DG.SCN script 68
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x00ce textbox]
+Ha ha, touch me and
+you'll get shocked.
+
+[0x016a textbox]
+Don't you wanna be here?
+
+[0x01ee textbox]
+Wow, amazing! He's got guts.
+
+[0x022c textbox]
+You're gonna be somebody!
+Alright, I'll help you.
+
+[0x029a textbox]
+Won't you use your electric
+power for the city?
+
+[0x0300 textbox]
+City? What's that?
+Sounds familiar, but...
+
+[0x035a textbox]
+I'll help. I'm Elecmon,
+nice to meet you.
+
+[0x03ec textbox]
+Elecmon joins the city!
+
+[0x0432 textbox]
+Ugghh!
+
+[0x0454 textbox]
+Ahhh!
+
+[0x0474 textbox]
+You're dead meat!
+
+[0x04ac textbox]
+Not Bad.
+
+[0x04d2 textbox]
+You got poor taste.
+
+[0x050e textbox]
+You're cocky! I'll teach you.
+
+[0x057e textbox]
+This iron door is hard.
+If it doesn't open,
+we can't get in.

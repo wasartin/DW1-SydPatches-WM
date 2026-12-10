@@ -1,0 +1,34 @@
+# SCN/DG.SCN script 181
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x002e textbox]
+!
+
+[0x005e textbox]
+Are you {color:6}{tamer}{color:1}?
+
+[0x007e textbox]
+A skelton Digimon?!
+
+[0x00ac textbox]
+Are you {color:10}{partner}{color:1}?
+
+[0x00cc textbox]
+I don't feel life from him,
+but some evil.
+
+[0x0126 textbox]
+I wonder if he did
+something to Myotismon?!
+
+[0x0188 textbox]
+If you don't tell me...
+I'll attack you!
+
+[0x0208 textbox]
+I'll attack you!
+
+[0x0242 textbox]
+I gotta save Myotismon
+as soon as possible!

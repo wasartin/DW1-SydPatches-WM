@@ -1,0 +1,45 @@
+# SCN/DG.SCN script 55
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0034 textbox]
+I'll handle you!
+
+[0x006a textbox]
+I'll handle you!
+
+[0x00a0 textbox]
+I'll handle you!
+
+[0x0102 textbox]
+What does it say?
+
+[0x012c textbox]
+Return to the position
+where you got the points
+from the dumb one.
+
+[0x01d8 textbox]
+I used a {color:6}
+refrigerator key. {color:1}
+
+[0x0234 textbox]
+I don't see it.
+
+[0x025e textbox]
+There's a memo.
+
+[0x0284 textbox]
+Return to the position
+where you got the points
+from the dumb one.
+
+[0x0310 textbox]
+I should listen to this memo.
+
+[0x036a textbox]
+It's a refrigerator.
+
+[0x039a textbox]
+It's locked. I've never seen
+a locked fridge.

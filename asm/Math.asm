@@ -600,64 +600,6 @@
 
 .close
 
-.open "work/DIGIMON/EAB_REL.BIN",0x80060000
-.psx
-
-.org 0x80060330
-  jal sin
-.org 0x80060580
-  jal sin
-.org 0x80060910
-  jal sin
-.org 0x800609c4
-  jal sin
-
-.org 0x80060304
-  jal lerp
-.org 0x80060328
-  jal lerp
-.org 0x80060554
-  jal lerp
-.org 0x80060578
-  jal lerp
-.org 0x80060858
-  jal lerp
-.org 0x800608e8
-  jal lerp
-.org 0x80060908
-  jal lerp
-.org 0x800609b4
-  jal lerp
-.org 0x80060a40
-  jal lerp
-.org 0x80060a80
-  jal lerp
-.org 0x80060aa0
-  jal lerp
-.org 0x80061238
-  jal lerp
-.org 0x800613b0
-  jal lerp
-.org 0x800613d0
-  jal lerp
-.org 0x800613f0
-  jal lerp
-
-.org 0x800612e8
-  jal worldPosToScreenPos
-
-.close
-
-.open "work/DIGIMON/ENDI_REL.BIN",0x80060000
-.psx
-
-.org 0x800603fc
-  jal lerp
-.org 0x8006041c
-  jal lerp
-
-.close
-
 .open "work/DIGIMON/EVL_REL.BIN",0x80060000
 .psx
 

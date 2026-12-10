@@ -1,0 +1,96 @@
+# SCN/DG.SCN script 169
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0072 textbox]
+You're here, {color:6}{tamer}{color:1}!
+
+[0x009a textbox]
+We are treasure hunters.
+We find underground treasure
+using our digging skills.
+
+[0x013e textbox]
+Trust me to find treasure.
+
+[0x0196 textbox]
+Do you want me to find
+something? Do you want me to
+explain how we do it?
+
+[0x0230 choice]
+Explain
+Don't explain
+Never mind
+
+[0x0286 textbox]
+We have two plans with
+different days and prices.
+
+[0x02ee textbox]
+Reg:three day, one thous bits
+Spec:ten day, five thous bits
+
+[0x036a textbox]
+The chances of finding
+better treasure is higher
+with Special Plan.
+
+[0x03f6 textbox]
+That's about it.
+What do you want to do?
+
+[0x044e choice]
+Find treasure
+Explain again
+Never mind
+
+[0x04b0 textbox]
+Choose a plan!
+
+[0x04d4 choice]
+Reg:three day, one thous bits
+Spec:ten day, five thous bits
+Cancel
+
+[0x056e textbox]
+OK then, good bye.
+
+[0x05c4 textbox]
+You'll get our results in
+three days. Wish me luck.
+
+[0x066a textbox]
+You'll get our results in
+ten days. Wish me luck.
+
+[0x06ea textbox]
+You don't have enough bits.
+I need money to
+find treasure.
+
+[0x07a4 textbox]
+I'm looking for treasure
+right now. Please be patient.
+
+[0x082a textbox]
+You know what?
+We've got some treasure.
+
+[0x0b00 textbox]
+Empty your stuff!
+
+[0x0b32 textbox]
+I got a {color:6}{item:110}{color:1}!
+
+[0x0dae textbox]
+Thank you for coming!
+
+[0x0de8 textbox]
+Thanks for your business,
+{color:6}{tamer}{color:1}!
+
+[0x0e2a textbox]
+I just started to assist
+Drimogemon. I'm really good
+at looking for things.

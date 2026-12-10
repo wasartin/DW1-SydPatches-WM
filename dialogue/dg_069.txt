@@ -1,0 +1,66 @@
+# SCN/DG.SCN script 69
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0066 textbox]
+I'm gonna knock you out!
+
+[0x00ce textbox]
+Let's do it again.
+
+[0x00fa choice]
+OK
+No
+
+[0x0148 textbox]
+Just a little more...
+Come on, one more time!
+
+[0x01ae choice]
+OK
+No
+
+[0x020c textbox]
+I can't win!
+
+[0x0230 textbox]
+Why do you want to win?
+
+[0x026e textbox]
+What should I do?
+
+[0x0298 textbox]
+What do you mean?
+You don't have anything?
+
+[0x02f4 textbox]
+I've got lots of time.
+
+[0x032c textbox]
+If you have too much time,
+come to the city. There're
+all kinds of Digimon there.
+
+[0x03d6 textbox]
+Sounds good. I'll go.
+My name's Patamon.
+See ya later.
+
+[0x0482 textbox]
+Patamon joins the city!
+
+[0x04c8 textbox]
+That's not fun!
+
+[0x04f6 textbox]
+Are you coming?
+
+[0x052a textbox]
+You don't smell!
+
+[0x0560 textbox]
+Looks yummy.
+I'll gobble you up!
+
+[0x05b6 textbox]
+Ha ha, you're funny!

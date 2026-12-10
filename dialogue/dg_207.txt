@@ -1,0 +1,293 @@
+# SCN/DG.SCN script 207
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0044 textbox]
+Hi, do you need any Meat?
+
+[0x007c textbox]
+Oh, I haven't told you
+anything about this.
+
+[0x00d8 textbox]
+This is a Meat farm.
+We grow Meat for everyone.
+
+[0x013e textbox]
+You grow Meat on a farm?
+
+[0x0176 textbox]
+Yeah, why?
+
+[0x0192 textbox]
+Well... nothing
+
+[0x01b8 textbox]
+Jiji and I've decided to
+give you three pieces of
+Meat daily, {color:6}{tamer}{color:1}.
+
+[0x0242 textbox]
+Here's your Meat for today.
+
+[0x028e textbox]
+You got too much Meat.
+You don't need any today.
+
+[0x030a textbox]
+You got too much Meat. I'll
+take what you can't hold.
+
+[0x0380 textbox]
+I got three pieces
+of {color:6}Meat{color:1}!
+
+[0x03dc textbox]
+You got too many Items.
+
+[0x0414 textbox]
+I got three pieces of
+{color:6}Meat{color:1}!
+
+[0x0470 textbox]
+We harvested a lot of Meat
+today! We'll give you
+five pieces.
+
+[0x0508 textbox]
+You got too much Meat.
+
+[0x054c textbox]
+You got too much Meat. I'll
+take what you can't hold.
+
+[0x05c2 textbox]
+I got a five pieces of
+{color:6}Meat{color:1}!
+
+[0x0620 textbox]
+You got too many Items.
+
+[0x0658 textbox]
+I got five pieces of
+{color:6}Meat{color:1}!
+
+[0x0698 textbox]
+You'll get more tomorrow.
+
+[0x06e4 textbox]
+Here's today's Meat.
+
+[0x072a textbox]
+You got too much Meat.
+
+[0x076e textbox]
+You got too much Meat. I'll
+take what you can't hold.
+
+[0x07e4 textbox]
+I got {color:6}Meat{color:1}!
+
+[0x0820 textbox]
+You got too many Items.
+
+[0x0858 textbox]
+I got {color:6}Meat{color:1}!
+
+[0x087a textbox]
+I'll give you more tomorrow.
+
+[0x08c0 textbox]
+I thought I gave you
+today's Meat.
+
+[0x090a textbox]
+If you run out of food,
+go to Native Forest and
+find mushrooms.
+
+[0x09a2 textbox]
+Hi, {color:6}{tamer}{color:1}, I expanded
+my Meat farm.
+
+[0x09ea textbox]
+I'll give you three pieces
+of Giant Meat a day.
+
+[0x0a4e textbox]
+If you want extra,
+I'll sell it to you for
+five hund bits each.
+
+[0x0ad2 textbox]
+I'll be in charge of
+this farm for Tanemon.
+He's resting somewhere.
+
+[0x0b74 textbox]
+I harvested a lot of
+Meat today!
+
+[0x0bd2 textbox]
+You got too much Giant Meat.
+You don't need any today.
+
+[0x0c56 textbox]
+You got too much Giant Meat.
+You don't need any today.
+
+[0x0cce textbox]
+I got {color:6}Giant Meat{color:1}!
+
+[0x0d14 textbox]
+You got too many Items.
+
+[0x0d4c textbox]
+I got five pieces of
+{color:6}Giant Meat{color:1}!
+
+[0x0d98 textbox]
+I'll give you more tomorrow.
+
+[0x0dea textbox]
+Here's three pieces of
+Giant Meat for today.
+
+[0x0e60 textbox]
+You got too much Giant Meat.
+You don't need any today
+
+[0x0ee2 textbox]
+You got too much
+Giant Meat. I'll take
+what you can't hold.
+
+[0x0f64 textbox]
+I got {color:6}Giant Meat{color:1}!
+
+[0x0faa textbox]
+You got too many Items.
+
+[0x0fe2 textbox]
+I got three pieces of
+{color:6}Giant Meat{color:1}!
+
+[0x1036 textbox]
+I'll give you more tomorrow.
+Or you can buy more now.
+Five hund bits each?
+
+[0x10d2 choice]
+Buy
+Don't buy
+
+[0x1110 textbox]
+You need more money.
+
+[0x1150 textbox]
+You've got too many Items.
+
+[0x119c textbox]
+Do you want to buy more?
+
+[0x11d4 choice]
+Buy
+Don't buy
+
+[0x1202 textbox]
+See you tomorrow.
+
+[0x123e textbox]
+Heh, heh, heh!
+{color:6}{tamer}{color:1}, look!
+
+[0x128a textbox]
+We can grow lots of
+Sirloin. I'll give you
+three Sirloins a day.
+
+[0x1310 textbox]
+I also started to
+grow rare veggies!
+Buy as many as you want!
+
+[0x13a6 textbox]
+I feel good today,
+so I'll give you five pieces
+of Sirloin.
+
+[0x143a textbox]
+You got too much Sirloin.
+You don't need any today
+
+[0x14b6 textbox]
+You got too much Sirloin.
+
+[0x14f4 textbox]
+I got {color:6}Sirloin{color:1}!
+
+[0x1534 textbox]
+You got too many Items.
+
+[0x156c textbox]
+I got five pieces of
+{color:6}Sirloin{color:1}!
+
+[0x15b2 textbox]
+See you tomorrow!
+
+[0x15ee textbox]
+Here's today's portion of
+Sirloin times three!
+
+[0x1668 textbox]
+You got too much Sirloin.
+You don't need any today.
+
+[0x16e6 textbox]
+You got too much Sirloin.
+
+[0x1724 textbox]
+I got {color:6}Sirloin{color:1}!
+
+[0x1766 textbox]
+You got too many Items.
+
+[0x179e textbox]
+I got three pieces of
+{color:6}Sirloin{color:1}!
+
+[0x17ec textbox]
+It's not tomorrow yet!
+Do you want to buy veggies?
+
+[0x1858 choice]
+Buy
+Don't buy
+
+[0x1886 choice]
+Super Carrot: five hund bits
+Hawk Radish: five hund bits
+Don't buy
+
+[0x1930 textbox]
+You don't got enough money.
+
+[0x197e textbox]
+You got too many Items!
+
+[0x19ca textbox]
+You don't got enough money.
+
+[0x1a18 textbox]
+You got too many Items!
+
+[0x1a62 textbox]
+Do you want to buy more?
+
+[0x1a9a choice]
+Buy
+Don't buy
+
+[0x1ac8 textbox]
+See ya!

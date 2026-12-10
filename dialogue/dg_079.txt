@@ -1,0 +1,177 @@
+# SCN/DG.SCN script 79
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x009c textbox]
+It's the Speedy Time Zone
+beyond this point.
+Don't get too close.
+
+[0x012e textbox]
+There are two goals for me.
+One is to find the
+Island's danger.
+
+[0x01b2 textbox]
+The other is to get
+Digimon into the city.
+
+[0x0212 textbox]
+And your point is?
+
+[0x023e choice]
+Please help me
+Oh, never mind
+
+[0x0286 textbox]
+I can't. I gotta guard
+this forest.
+
+[0x02d4 textbox]
+Then, do you know anything
+about the island's danger?
+
+[0x0346 textbox]
+I know nothing. Wait up.
+
+[0x037c textbox]
+I remember a big rock
+falling from the sky
+not too long ago.
+
+[0x03fc textbox]
+Where did it fall?
+
+[0x0428 textbox]
+In Speedy Time Zone. On
+the other side of the forest.
+
+[0x04a2 textbox]
+Let me go! I may be able
+to find some clues!
+
+[0x0506 textbox]
+...
+
+[0x0512 textbox]
+If you insist.
+Go ahead and check it out.
+
+[0x057e textbox]
+Beyond this point,
+time goes twice as fast.
+Take enough food with you.
+
+[0x0610 textbox]
+You must also watch out
+for growing too old.
+
+[0x0672 textbox]
+You should check
+out other places.
+
+[0x06dc textbox]
+Beyond this point,
+time goes twice as fast.
+Take enough food with you.
+
+[0x076e textbox]
+You must also watch out for
+growing too old.
+
+[0x07dc textbox]
+Has anything happened?
+
+[0x0810 textbox]
+Not yet.
+
+[0x0828 textbox]
+According to my master,
+there's a secret passage.
+
+[0x0890 textbox]
+But I don't know where.
+
+[0x08da textbox]
+What is it?
+
+[0x08f8 textbox]
+Looks like a meteorite!
+It's nothing to worry about.
+
+[0x096c textbox]
+Sorry, but that's
+all I know.
+
+[0x09ae textbox]
+Thanks anyway.
+
+[0x09da textbox]
+Get this!
+
+[0x0a82 textbox]
+You're worthless!
+
+[0x0aac textbox]
+Master?!
+
+[0x0ac4 textbox]
+I can't believe
+you're still here!
+
+[0x0b1c textbox]
+Master? Who is he?
+
+[0x0b4c textbox]
+But Master, who will guard
+the Ancient Dino Region?
+
+[0x0bba textbox]
+This is a critical time
+for the island. Go to the
+city and help the others!
+
+[0x0c5c textbox]
+Yes sir!
+
+[0x0c7c textbox]
+Are you sure it's okay?!
+
+[0x0cba textbox]
+He is still young, but
+please put him to work.
+I will stand guard here.
+
+[0x0d54 textbox]
+Master...
+
+[0x0d74 textbox]
+{color:6}{tamer}{color:1}, that's the story,
+so can I go to the city?
+
+[0x0de4 textbox]
+You must work hard.
+
+[0x0e12 textbox]
+I will!
+Master, see you later!
+
+[0x0e92 textbox]
+Tyrannomon joins the city!
+
+[0x0ed6 textbox]
+I wonder what he can do?
+
+[0x0f1a textbox]
+It's been a while
+since I guarded this place.
+
+[0x0f7a textbox]
+You can pass thru anytime.
+
+[0x0fc2 textbox]
+It's been a while
+since I guarded this place.
+
+[0x1022 textbox]
+You can pass thru anytime.

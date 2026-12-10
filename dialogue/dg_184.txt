@@ -1,0 +1,178 @@
+# SCN/DG.SCN script 184
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x003e textbox]
+!!!
+
+[0x006c textbox]
+An egg!
+
+[0x0080 textbox]
+Could it be Machinedramon's?
+
+[0x00c8 textbox]
+Could be trouble!
+
+[0x015e textbox]
+Digitamamon joins the city!
+
+[0x01b8 textbox]
+!
+
+[0x01e2 textbox]
+He's there! I found him!
+
+[0x022a textbox]
+You're the boss!
+
+[0x0252 textbox]
+Nice to meet you.
+I'm Analogman.
+
+[0x029a textbox]
+I know all about you, but I
+didn't know you were a kid.
+
+[0x030e textbox]
+I can't believe a kid has
+been messing up my plan.
+
+[0x0378 textbox]
+I was so close to ruling
+the Net World.
+
+[0x03ce textbox]
+You're a grown up! Stop
+this, you're hurting everyone.
+
+[0x0442 textbox]
+I don't care if
+I'm hurting Digimon.
+
+[0x049a textbox]
+Digimon should obey
+humans like slaves.
+
+[0x04fa textbox]
+You're wrong! Digimon have
+hearts and minds!
+We're friends!
+
+[0x0578 textbox]
+Let's fight and see if
+slaves or friends are better.
+
+[0x060c textbox]
+Your turn, Machinedramon!
+
+[0x0698 textbox]
+We did it, {color:10}{partner}{color:1}!
+
+[0x06e0 textbox]
+No way!
+My most powerful slave!
+
+[0x0736 textbox]
+Look, you were wrong!
+
+[0x0772 textbox]
+Wow, wow...
+
+[0x07b4 textbox]
+If you leave the island
+alone and ask for forgiveness
+they will forgive you.
+
+[0x0854 textbox]
+I shouldn't have trusted
+Digimon. I'll do it myself.
+
+[0x08e2 textbox]
+What are you going to do?!
+
+[0x0926 textbox]
+{color:7}Analogman {color:1}
+I'm going to blow the island
+up and will escape to
+another world. Too bad kid!
+
+[0x0a12 textbox]
+Oh Noooo!!
+
+[0x0a3c textbox]
+{color:7}Analogman {color:1}
+You're done for now!
+
+[0x0a86 textbox]
+I'm sorry guys. There's
+nothing I can do now.
+
+[0x0af0 textbox]
+{color:7}??? {color:1}
+It's alright.
+
+[0x0b30 textbox]
+Huh?
+
+[0x0b56 textbox]
+{color:7}Analogman {color:1}
+It's not transferring!
+Something is wrong in the
+program. What's happening?!
+
+[0x0c18 textbox]
+I can hear everyone's voices!
+Who is there?
+
+[0x0c7e textbox]
+{color:7}Jijimon {color:1}
+I am sending our energy
+to you right now.
+
+[0x0cee textbox]
+{color:7}Tokomon {color:1}
+Can you hear our voices?
+
+[0x0d3c textbox]
+{color:7}Agumon {color:1}
+I guess we made it in time!
+
+[0x0d8e textbox]
+You all...
+
+[0x0dc4 textbox]
+{color:7}Analogman {color:1}
+No, this stupid thing! Help!
+Help me! Ahhhhhhh!!!
+
+[0x0ec4 textbox]
+He's gone! What happened?
+
+[0x0efe textbox]
+{color:7}Jijimon {color:1}
+I don't know. But...
+
+[0x0f4c textbox]
+Jijimon? It's gonna blow!
+Do something!
+
+[0x0fa2 textbox]
+{color:7}Jijimon {color:1}
+He should be here by now.
+
+[0x1032 textbox]
+Airdramon!
+
+[0x104e textbox]
+Hurry up, come on!
+
+[0x10ac textbox]
+Analogman is gone.
+
+[0x10d8 textbox]
+Peace has returned to
+File Island.
+
+[0x1124 textbox]
+And...

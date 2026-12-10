@@ -1,0 +1,55 @@
+# SCN/DG.SCN script 41
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0058 textbox]
+It's not going well!
+
+[0x0096 textbox]
+Did you say something?
+
+[0x00d8 textbox]
+I told you it's impossible.
+
+[0x0124 textbox]
+I don't have much confidence.
+
+[0x0174 textbox]
+Go easy on me.
+
+[0x01a6 textbox]
+Don't make fun of me!
+
+[0x01ee textbox]
+Elevator
+
+[0x0206 choice]
+Hit Rooftop
+Hit Up
+Don't get on
+
+[0x026e textbox]
+It doesn't do anything.
+
+[0x02ba textbox]
+There's a rock stuck in
+the machine. Maybe this is...
+
+[0x0334 textbox]
+I removed the rock!
+
+[0x0362 textbox]
+That should do it!
+
+[0x03fe textbox]
+It doesn't do anything.
+
+[0x044a textbox]
+There's a rock stuck in
+the machine. Maybe this is...
+
+[0x04bc textbox]
+I removed the rock!{raw:0000}?is is...
+
+[0x04fe textbox]
+That should do it.

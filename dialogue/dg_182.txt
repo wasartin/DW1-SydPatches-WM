@@ -1,0 +1,42 @@
+# SCN/DG.SCN script 182
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0056 textbox]
+We're here at last.
+
+[0x008c textbox]
+Are you the boss?
+
+[0x00ba textbox]
+I'm sorry, I'm not.
+I'm MetalGreymon!
+
+[0x0114 textbox]
+I'll deal with you later!
+Move!
+
+[0x015e textbox]
+I will not move for you.
+You won't get past me.
+
+[0x01c4 textbox]
+I want to save energy.
+Fighting him won't help me.
+
+[0x0230 textbox]
+I'm coming to get you!
+
+[0x0294 textbox]
+Huh? Where am I?
+
+[0x02bc textbox]
+You regained your senses!
+
+[0x02f6 textbox]
+I guess so...
+
+[0x0316 textbox]
+If you beat them
+maybe I'll see you again.
+Until then, I'm gone.

@@ -1,0 +1,101 @@
+# SCN/DG.SCN script 212
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0022 textbox]
+It seems {color:10}{partner}{color:1} has
+faded away...
+
+[0x0064 textbox]
+Before fading away, he gave
+birth to a Digitama. He will
+be reborn with his abilities.
+
+[0x0116 textbox]
+Which egg do you want?
+
+[0x0158 textbox]
+You can change the name
+{color:10}{partner}{color:1} if you want.
+
+[0x01b0 choice]
+I want a new name
+I'll keep his name
+
+[0x0214 textbox]
+Is {color:10}{partner}{color:1} okay?
+
+[0x0234 choice]
+I want another name
+Okay
+
+[0x02a0 textbox]
+Hey, don't get sick!
+
+[0x02ce textbox]
+With the small bit of life
+left, {color:10}{partner}{color:1} was able
+to survive.
+
+[0x0346 textbox]
+You must be careful.
+
+[0x0384 textbox]
+Oh my gosh!
+You're back after losing.
+
+[0x03d4 textbox]
+With the small bit of life
+left, {color:10}{partner}{color:1} was able
+to survive.
+
+[0x044c textbox]
+Maybe your things were stolen.
+
+[0x048e textbox]
+Those who lose a battle might
+have their things stolen.
+
+[0x0502 textbox]
+Stolen objects may be sold
+somewhere. Don't give up
+finding them!
+
+[0x059e textbox]
+Oh no! {color:10}{partner}{color:1}
+has lost all life.
+
+[0x05de textbox]
+Before fading away,
+{color:10}{partner}{color:1} gave
+birth to a Digitama.
+
+[0x0646 textbox]
+Due to the danger,
+Digitama did not inherit
+all abilities...
+
+[0x06d8 textbox]
+{color:4}Tamer Level
+has gone down! {color:1}
+
+[0x0726 textbox]
+If you want,
+you can change the name
+{color:10}{partner}{color:1}.
+
+[0x0780 choice]
+I want a new name
+I'll keep his name
+
+[0x0872 textbox]
+{color:10}{partner}{color:1} has digivolved!
+
+[0x08be textbox]
+{color:10}{partner}{color:1} has digivolved!
+
+[0x090a textbox]
+{color:10}{partner}{color:1} has digivolved!
+
+[0x095c textbox]
+{color:10}{partner}{color:1} has digivolved!

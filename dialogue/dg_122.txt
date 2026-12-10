@@ -1,0 +1,48 @@
+# SCN/DG.SCN script 122
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0020 textbox]
+Am I in the way?
+
+[0x0056 textbox]
+You saved me!
+
+[0x0078 textbox]
+So it was you.
+
+[0x009c textbox]
+This is perfect.
+
+[0x00cc textbox]
+What?
+
+[0x00e2 textbox]
+I was headed toward
+your city to put my talent
+to good use!
+
+[0x0160 textbox]
+What kind of talent?
+
+[0x0190 textbox]
+Oh, you don't know about me?
+I'm famous with Digimon
+as a know-it-all!
+
+[0x0224 textbox]
+Really?
+I've never heard of you.
+
+[0x026c textbox]
+I'm ready to go to the city.
+
+[0x02b4 textbox]
+Is she really
+going to be useful?
+
+[0x0302 textbox]
+See ya!
+
+[0x0350 textbox]
+Shellmon joins the city!

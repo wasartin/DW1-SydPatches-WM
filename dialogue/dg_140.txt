@@ -1,0 +1,149 @@
+# SCN/DG.SCN script 140
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x00b2 textbox]
+What is it?!
+
+[0x00e2 textbox]
+Oh, welcome back, Hagurumon!
+
+[0x0122 textbox]
+Hagurumon?!
+
+[0x0168 textbox]
+What's going on?!
+
+[0x01d8 textbox]
+{color:7}Toys {color:1}
+It's an old tale.
+A bad guy came from
+far away to this island.
+
+[0x0280 textbox]
+{color:7}Toys {color:1}
+The bad guys told Digimon:
+This island is ours.
+
+[0x030a textbox]
+{color:7}Toys {color:1}
+Digimon told them:
+That's not true. This island
+is for everybody.
+
+[0x03b8 textbox]
+{color:7}Toys {color:1}
+Because Digimons unified and
+challenged the bad guys, the
+bad guys were taught a lesson.
+
+[0x0494 textbox]
+{color:7}Toys {color:1}
+But the bad guys said:
+Wait, we'll get you later.
+...and they disappeared.
+
+[0x0554 textbox]
+{color:7}Toys {color:1}
+It's an old tale.
+
+[0x05b0 textbox]
+Hmmm, I feel joyous...
+Oh, wait up.
+
+[0x05fc textbox]
+That story from the song
+is an old tale of this
+island, isn't it?
+
+[0x0684 textbox]
+About the Digimon
+defeating the bad guys...
+
+[0x06e0 textbox]
+Hmmm, I wonder who the
+bad guys were in the story?
+
+[0x0750 textbox]
+Thanks for helping me.
+This is to show my gratitude.
+
+[0x07cc textbox]
+Monzaemon's Stuffed
+Animal joins the city!
+
+[0x0850 textbox]
+Wait, didn't WaruMonzaemon
+drop something?
+
+[0x08be textbox]
+Good luck!
+It's the house next door!
+
+[0x092a textbox]
+......
+
+[0x094c textbox]
+Are we going to listen
+to the chorus again?
+
+[0x09aa choice]
+Yes
+No
+
+[0x09cc textbox]
+Oh, Monzaemon!
+You're back alive!
+
+[0x0a16 textbox]
+Wow, what is it?
+
+[0x0a3e textbox]
+Go fight WaruMonzaemon!
+Quickly, everybody get
+moving! Quick, quick!
+
+[0x0ace textbox]
+Wait...wait! He's not the
+Monzaemon you all know.
+
+[0x0b38 textbox]
+Huh? What do you mean? But 
+he is a Monzaemon, right?
+
+[0x0bb2 textbox]
+Yeah, it's true that
+he's a Monzaemon.
+
+[0x0c0a textbox]
+A bad guy called WaruMonzaemon
+kidnapped my friends.
+
+[0x0c7a textbox]
+I think the only one who can
+defeat him is Monzaemon!
+
+[0x0cec textbox]
+Hmm, then we got to find that
+bad guy. Where is he?
+
+[0x0d5a textbox]
+He's next door. I'll unlock
+the seal at the door.
+
+[0x0dc2 textbox]
+So please go and see
+what you can do.
+
+[0x0e14 textbox]
+I see. Alright,
+I'll help you!
+
+[0x0e60 textbox]
+Thanks!
+
+[0x0e88 textbox]
+Thanks!
+
+[0x0eb0 textbox]
+Thanks!

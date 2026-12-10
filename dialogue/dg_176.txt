@@ -1,0 +1,144 @@
+# SCN/DG.SCN script 176
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x03b8 textbox]
+Welcome to my shop.
+
+[0x03e4 textbox]
+Look, {color:6}{tamer}{color:1}. This is
+my shop. I'm going to sell
+all kinds of Items.
+
+[0x046c textbox]
+I'll have more stuff soon.
+But I need Digimon who can
+help me here.
+
+[0x052c textbox]
+I'm gonna buy and sell
+Items. Come and visit me
+when you need my services.
+
+[0x05c6 textbox]
+We don't have much variety,
+but if I can find a helper,
+maybe I can do better.
+
+[0x069c textbox]
+I've decided
+to open a shop for Items.
+I hope you come here often.
+
+[0x0726 textbox]
+We are not well stocked yet,
+but we want to expand soon.
+Please bear with us for now.
+
+[0x080a textbox]
+{color:6}{tamer}{color:1}, {color:10}{partner}{color:1},
+I opened my Item shop.
+I think I'll do well!
+
+[0x087c textbox]
+With more Digimon in the
+city, we can get more stuff.
+
+[0x0920 textbox]
+{color:6}{tamer}{color:1}, I just started to
+help running this shop.
+Please buy lots of stuff!
+
+[0x09ea textbox]
+Welcome. Starting today,
+I'm going to work here.
+Please come here often.
+
+[0x0ab4 textbox]
+I have decided to help
+run this shop.
+Please come by anytime.
+
+[0x0b68 textbox]
+Oh, {color:6}{tamer}{color:1}. This is the
+perfect place for me.
+I will work hard here.
+
+[0x0e56 textbox]
+Hi, I'm busy all the time
+running this shop... Not!
+
+[0x0ec2 textbox]
+I'm kinda lazy and I won't
+be in the shop much. 
+But I got some cool stuff.
+
+[0x0f5e textbox]
+Yes! 'Training Manual'!
+With this, your training
+will get better!
+
+[0x0fe6 textbox]
+It's very valuable. I'll
+sell it for fifty thous bits.
+You'll regret not buying it.
+
+[0x1094 choice]
+Buy
+Don't buy
+
+[0x10d6 textbox]
+You don't have enough bits.
+
+[0x1126 textbox]
+Hmmm, you have lots of
+stuff with you.
+
+[0x1186 textbox]
+I got a
+{color:6}Training Manual{color:1}!
+
+[0x11c2 textbox]
+I won't give you a discount.
+
+[0x123a textbox]
+Are you having trouble
+because you've got
+too much stuff?
+
+[0x12b2 textbox]
+There is a place to find a
+key chain that connects your
+bag to another dimension.
+
+[0x135a textbox]
+It increases the number of
+Items you can carry.
+
+[0x13be textbox]
+Even if you've been to some
+place before, look again.
+
+[0x1432 textbox]
+I'll tell you the secret to
+Item buying.
+
+[0x1488 textbox]
+Press the Start button
+on the Item you want to
+get information for!
+
+[0x1514 textbox]
+Choose the Item with {color:6}{triangle}{color:1},
+and press {color:4}{square}{color:1}, if you
+want to buy a lot.
+
+[0x159e textbox]
+To raise or lower by ten, use
+Up or Down on Dir. Pad,
+while pressing {color:10}{circle}{color:1}.
+
+[0x1636 textbox]
+Oh, right after digivolution,
+try buying something.
+Something good should happen!

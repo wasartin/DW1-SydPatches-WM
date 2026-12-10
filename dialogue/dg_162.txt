@@ -1,0 +1,299 @@
+# SCN/DG.SCN script 162
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x00f8 textbox]
+I'm back!
+
+[0x0122 textbox]
+Thanks for inviting me.
+I hope we can work
+together {color:10}{partner}{color:1}.
+
+[0x01c6 textbox]
+{color:7}Tamer Level
+has gone up! {color:1}
+
+[0x020c textbox]
+{color:7}Congratulations!
+Here's a medal
+for you. {color:1}
+
+[0x026c textbox]
+I got a Machinedramon card!
+
+[0x0782 textbox]
+Have you seen
+the Lake Guardian?
+
+[0x07c8 textbox]
+If not, you should
+wait on the south side.
+
+[0x083e textbox]
+Get up very early and
+walk in the mist.
+Something good will happen!
+
+[0x08de textbox]
+Did you know there's
+a place in the north
+called Iceberg Beach?
+
+[0x0962 textbox]
+Rumor has it that a huge
+Digimon often appears
+at the beach.
+
+[0x09f4 textbox]
+Are the bandits defeated?
+I heard there is a gang
+of bandits.
+
+[0x0a8c textbox]
+Ever been to Great Canyon?
+
+[0x0ac6 textbox]
+Rumor has it that
+the bandits are there.
+
+[0x0b1e textbox]
+Are they bad guys?
+
+[0x0b4a textbox]
+They jump you and rob you.
+
+[0x0b86 textbox]
+Let's do something about it.
+
+[0x0bd8 textbox]
+Ever been to Great Canyon?
+
+[0x0c12 textbox]
+Rumor has it that there is an
+Invisible Bridge there.
+
+[0x0c96 textbox]
+I hear
+Machinedramon is back.
+
+[0x0cea textbox]
+You beat
+Machinedramon again.
+
+[0x0d2e textbox]
+I'll explain the city
+surroundings to you.
+
+[0x0d88 textbox]
+Native Forest
+surrounds the city.
+
+[0x0dd0 textbox]
+The Digimon around there
+aren't too strong.
+
+[0x0e2c textbox]
+To the west there's a
+Training Camp.
+
+[0x0e7a textbox]
+Tropical Jungle is
+east across the river.
+
+[0x0ed2 textbox]
+I don't know
+what's beyond that.
+
+[0x0f18 textbox]
+To the west there is a
+mountain and lake.
+
+[0x0f70 textbox]
+Go south and there is an ocean.
+
+[0x0fb4 textbox]
+There is a high mountain
+to the north.
+
+[0x1006 textbox]
+This city is the
+center of the island.
+
+[0x1058 textbox]
+I'll check the rumors.
+Come back and find out more.
+
+[0x10c8 textbox]
+Let's see what's around here.
+
+[0x1108 textbox]
+I don't like the toilet, but
+everything else seems Ok!
+
+[0x117e textbox]
+It looks pretty lively.
+
+[0x11b2 textbox]
+Don't I have to go back
+to Factorial Town?
+
+[0x120c textbox]
+My scheduling function is
+working. No problem.
+
+[0x1282 textbox]
+You came at the right time!
+
+[0x12be textbox]
+Look at this sculpture!
+What do you think?
+
+[0x1318 textbox]
+What a masterpiece.
+I amaze myself.
+
+[0x1364 textbox]
+What do you mean?
+You're making fun of me!
+
+[0x13be textbox]
+What were we talking about?
+Well, whatever.
+
+[0x141e textbox]
+What image did I have?
+When you figure it out,
+let me know.
+
+[0x14e2 textbox]
+sleeping...
+
+[0x1516 textbox]
+Have you heard? There is
+a strange plant growing
+in Tropical Jungle.
+
+[0x15b2 textbox]
+Oh yeah,
+
+[0x15c8 textbox]
+I planted a {color:6}Rain Plant
+{color:1}right there.
+
+[0x1618 textbox]
+It bears fruit every year
+around the fifteenth.
+You may take those.
+
+[0x16a4 textbox]
+For what?
+
+[0x16cc textbox]
+Oh, it feels good!
+Sun rays.
+
+[0x170e textbox]
+Oh, it feels good!
+Sun rays.
+
+[0x1766 textbox]
+Alright, this is great!
+
+[0x17be textbox]
+Oh, this is a...
+
+[0x17f6 textbox]
+Too many Items.
+
+[0x1822 textbox]
+I got a {color:6}Rain
+Plant Fruit{color:1}!
+
+[0x1902 textbox]
+I'll take you to the ocean.
+That's my job.
+
+[0x195c textbox]
+I'll take you to a place you
+can only go to by sea.
+
+[0x19c8 textbox]
+Well, then...
+
+[0x19ea textbox]
+Hmmm, where should we go?
+Factorial Town or maybe
+Beach Cave.
+
+[0x1a6c choice]
+Factorial Town
+Secret Beach Cave
+Nowhere
+
+[0x1b5a textbox]
+I found you!
+
+[0x1b88 textbox]
+Oh no, he's coming
+right for us!
+
+[0x1be2 textbox]
+I finally met you!
+I'm Greymon.
+Now let's settle things!
+
+[0x1c62 textbox]
+What?!
+
+[0x1c76 textbox]
+I got here by following
+the rumors about you.
+I want to fight you!
+
+[0x1d00 textbox]
+If I win,
+I want this street sign!
+
+[0x1d54 textbox]
+There's no sign.
+
+[0x1d7c textbox]
+I don't care,
+let's fight anyway!
+
+[0x1e08 textbox]
+Hey, you guys are good!
+But to finish your goal,
+you're still amateurs.
+
+[0x1ea6 textbox]
+Hmmm
+
+[0x1eb6 textbox]
+I'll stay and train you.
+You'll get much better!
+
+[0x1f56 textbox]
+Greymon joins the city!
+
+[0x200c textbox]
+Alright, I found you, {color:6}{tamer}{color:1}!
+
+[0x2048 textbox]
+Ambush!
+
+[0x205e textbox]
+My goal is to beat you.
+
+[0x2094 textbox]
+Those eyes! He must be
+brain washed!
+
+[0x2126 textbox]
+No matter what I do,
+I must defeat him.
+
+[0x218c textbox]
+What are you talking about?
+You gotta get treatment.

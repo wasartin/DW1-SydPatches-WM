@@ -1,0 +1,602 @@
+# SCN/MAPHEAD.SCN: dialogue shared by all maps
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x3b66 textbox]
+What are you going to do?
+
+[0x3b9e textbox]
+I don't have
+anything to sell.
+
+[0x3be0 textbox]
+Buy
+Sell
+See ya
+
+[0x3c04 textbox]
+Buy
+See ya
+
+[0x3c1e textbox]
+Come again.
+
+[0x3c3a textbox]
+That's too bad.
+
+[0x3c5e textbox]
+Bits {money}
+
+[0x3c70 textbox]
+Points {merit}
+
+[0x3c86 textbox]
+Shop.
+
+[0x3c96 textbox]
+Want to sell anything?
+
+[0x3cc8 textbox]
+Thanks.
+
+[0x3cdc textbox]
+Have anything else?
+
+[0x3d08 textbox]
+No.
+
+[0x3d14 textbox]
+I'll discount it {shopvalue}.
+
+[0x3d40 textbox]
+Welcome.
+
+[0x3d56 textbox]
+Come again.
+
+[0x3d72 textbox]
+Browsing isn't nice.
+
+[0x3da0 textbox]
+Going to buy something?
+
+[0x3dd4 textbox]
+Will you sell me it?
+
+[0x3e02 textbox]
+Thanks.
+
+[0x3e16 textbox]
+Need anything else?
+
+[0x3e42 textbox]
+I'll discount it {shopvalue}.
+
+[0x3e6e textbox]
+What do you want to do?
+
+[0x3ea2 textbox]
+Thanks.
+
+[0x3eb6 textbox]
+You just came to look?
+
+[0x3ee8 textbox]
+Choose.
+
+[0x3efc textbox]
+I'll buy anything from you.
+
+[0x3f38 textbox]
+Thanks.
+
+[0x3f4c textbox]
+Continue?
+
+[0x3f64 textbox]
+I'll give you a {shopvalue}discount.
+
+[0x3f9e textbox]
+What can I do for you?
+
+[0x3fd0 textbox]
+Thanks. Come again.
+
+[0x3ffc textbox]
+I hope you find something
+next time.
+
+[0x404a textbox]
+Which one do you like?
+
+[0x407c textbox]
+What do you want to sell?
+
+[0x40b4 textbox]
+Thanks.
+
+[0x40c8 textbox]
+Anything else?
+
+[0x40ea textbox]
+I'll give you a {shopvalue}discount.
+
+[0x4124 textbox]
+What I have is one of
+a kind.
+
+[0x4164 textbox]
+Come back.
+
+[0x417e textbox]
+Do you plan on buying
+something?
+
+[0x41c4 textbox]
+Get what you want.
+
+[0x41ee textbox]
+I don't accept junk.
+
+[0x421c textbox]
+Be careful.
+
+[0x4238 textbox]
+What else do you want?
+
+[0x426a textbox]
+I'll give you a
+discount of {shopvalue}.
+
+[0x42ac textbox]
+You're a customer!
+
+[0x42d6 textbox]
+Next time, buy more.
+
+[0x4304 textbox]
+You're stingy!
+
+[0x4326 textbox]
+Buy everything.
+
+[0x434a textbox]
+Sell me anything.
+
+[0x4372 textbox]
+Alright.
+
+[0x4388 textbox]
+What else do you have?
+
+[0x43ba textbox]
+I'll give you a {shopvalue}
+discount.
+
+[0x43f6 textbox]
+My Items are amazing!
+
+[0x4426 textbox]
+Come again.
+
+[0x4442 textbox]
+Go home.
+
+[0x4458 textbox]
+Which one is good?
+
+[0x4482 textbox]
+I'll sell you it.
+
+[0x44aa textbox]
+Are you serious?
+
+[0x44d0 textbox]
+Is there anything else?
+
+[0x4504 textbox]
+A discount? - {shopvalue}.
+
+[0x452a textbox]
+What do you think?
+
+[0x4554 textbox]
+Come again.
+
+[0x4570 textbox]
+Are you just looking?
+
+[0x45a0 textbox]
+What do you want?
+
+[0x45c8 textbox]
+Which one do you want?
+
+[0x45fa textbox]
+Thanks.
+
+[0x460e textbox]
+Is there more?
+
+[0x4630 textbox]
+I gave you a {shopvalue}discount.
+
+[0x4664 textbox]
+Now's your chance.
+
+[0x468e textbox]
+Come again.
+
+[0x46aa textbox]
+Are you messing
+with my business?
+
+[0x46f2 textbox]
+Which one do you want?
+
+[0x4724 textbox]
+What are you selling?
+
+[0x4754 textbox]
+Gracias.
+
+[0x476a textbox]
+What else can I do for you?
+
+[0x47a6 textbox]
+I'll give you a {shopvalue}discount.
+
+[0x47e0 textbox]
+Welcome!
+
+[0x47f6 textbox]
+Come again.
+
+[0x4812 textbox]
+You're not gonna buy?
+
+[0x4842 textbox]
+What do you want?
+
+[0x486a textbox]
+What do you want to sell?
+
+[0x48a2 textbox]
+Thanks.
+
+[0x48b6 textbox]
+Anything else?
+
+[0x48d8 textbox]
+I'll give you a {shopvalue}discount.
+
+[0x4912 textbox]
+{color:7}Coelamon {color:1}
+This is an Item shop.
+
+[0x495a textbox]
+{color:7}Coelamon {color:1}
+Come again.
+
+[0x498e textbox]
+{color:7}Coelamon {color:1}
+Window Shopping?
+
+[0x49cc textbox]
+{color:7}Coelamon {color:1}
+What do you want?
+
+[0x4a0c textbox]
+{color:7}Coelamon {color:1}
+Which do you want to sell?
+
+[0x4a5e textbox]
+{color:7}Coelamon {color:1}
+Thanks.
+
+[0x4a8a textbox]
+{color:7}Coelamon {color:1}
+Anything else?
+
+[0x4ac4 textbox]
+{color:7}Coelamon {color:1}
+Well, {color:10}{partner}{color:1}is still
+young, so I'll give you
+a {shopvalue}bit discount.
+
+[0x4b7c textbox]
+Look what we got today.
+
+[0x4bb0 textbox]
+We don't have any more.
+
+[0x4be4 textbox]
+This is a {digimon:249}card.
+
+[0x4c0a textbox]
+This is a {digimon:249}card.
+
+[0x4c30 textbox]
+This is a {digimon:249}that
+I don't have yet.
+
+[0x4c78 textbox]
+A {digimon:249}card!
+
+[0x4c8e textbox]
+Another {digimon:249}card.
+
+[0x4cb0 textbox]
+I didn't have the card.
+
+[0x4ce4 textbox]
+Which card do you want
+to sell?
+
+[0x4d5a textbox]
+You want 'Merit' too?
+What are you going to do?
+
+[0x4dbe textbox]
+Show a Digimon card
+Use Merit points
+See ya
+
+[0x4e1a textbox]
+Give it
+Cancel
+
+[0x4e3c textbox]
+OK
+Cancel
+
+[0x4e54 textbox]
+Are you sure?
+
+[0x4e74 textbox]
+What did you bring?
+
+[0x4ea0 textbox]
+What do you want?
+
+[0x4ec8 textbox]
+This is very rare!
+If you give me this it'll
+be {shopvalue}points.
+
+[0x4f3e textbox]
+This is very rare!
+If you give me this it'll be
+{shopvalue}points.
+
+[0x4fb4 textbox]
+This is very good stuff.
+It's worth {shopvalue}points.
+
+[0x5012 textbox]
+This is very common.
+It's worth about {shopvalue}points.
+
+[0x5074 textbox]
+This isn't good. I'll give 
+you {shopvalue}points for it.
+
+[0x50f2 textbox]
+Do you have any business
+at the Item Keeper?
+
+[0x5150 textbox]
+Yes
+No
+
+[0x5162 textbox]
+Come to this shop
+when you need it.
+
+[0x51ae textbox]
+Use {color:6}{triangle} {color:1}to move Items.
+Use {color:10}{circle} {color:1}to move by tens
+and {color:4}{square} {color:1}to move all.
+
+[0x523a textbox]
+Items Stored
+
+[0x5258 textbox]
+Items in Hand
+
+[0x52fe textbox]
+Which one do you want?
+
+[0x5330 textbox]
+Help me on my next request.
+
+[0x536c textbox]
+{music:249}, right?
+
+[0x5384 textbox]
+Why don't you request a
+number that will make me hot?
+
+[0x53f4 textbox]
+Where should I take you?
+
+[0x542a textbox]
+I think that going yourself
+may be the best way.
+
+[0x5490 textbox]
+Are you sure? Once you go,
+I can't take you back.
+
+[0x54f8 textbox]
+I know
+Cancel
+
+[0x5518 textbox]
+I'm a collector. If you got
+a thing I want, I'll trade.
+
+[0x558c textbox]
+What will you give me?
+
+[0x55be textbox]
+I'll trade all the time,
+so bring whatever you got.
+
+[0x562a textbox]
+You'll really give me {item:249}?
+
+[0x5660 textbox]
+Yeah
+Well..., no
+
+[0x5686 textbox]
+Thanks!
+
+[0x569a textbox]
+Too many Items.
+
+[0x56be textbox]
+I want You have
+
+[0x56e2 textbox]
+{color:7}Jijimon {color:1}
+I'm Jijimon. Tell me
+about yourself.
+
+[0x5746 textbox]
+{color:7}Jijimon {color:1}
+Do you have a Digivice?
+
+[0x5790 textbox]
+{color:6}{tamer}{color:1}
+Yes
+No
+
+[0x57aa textbox]
+{color:7}Jijimon {color:1}
+I see.
+
+[0x57d2 textbox]
+{color:7}Jijimon {color:1}
+Next question. Which do you
+like better, day or night?
+
+[0x585a textbox]
+{color:6}{tamer}{color:1}
+Day
+Night
+
+[0x587a textbox]
+{color:7}Jijimon {color:1}
+I see.
+
+[0x58a2 textbox]
+{color:7}Jijimon {color:1}
+Do you have friends?
+
+[0x58e6 textbox]
+{color:6}{tamer}{color:1}
+Yes
+No
+
+[0x5900 textbox]
+{color:7}Jijimon {color:1}
+Alright.
+
+[0x592c textbox]
+{color:7}Jijimon {color:1}
+What's your name?
+
+[0x596a textbox]
+{color:7}Jijimon {color:1}
+{color:6}{tamer}{color:1}, right?
+
+[0x599c textbox]
+{color:6}{tamer}{color:1}
+Yes
+No
+
+[0x59b6 textbox]
+{color:7}Jijimon {color:1}
+What's your Digimon's name?
+
+[0x5a08 textbox]
+{color:7}Jijimon {color:1}
+{color:10}{partner}{color:1}, right?
+
+[0x5a3a textbox]
+{color:7}Jijimon {color:1}
+Good Name.
+
+[0x5a6a textbox]
+{color:7}Jijimon {color:1}
+That's all the questions
+I have. See ya later!
+
+[0x5b04 textbox]
+Is it OK?
+Yes No
+
+[0x5b2a textbox]
+Tournament Schedule
+
+[0x5b56 textbox]
+Do you want to enter?
+- {cup:3}- ?
+
+[0x5b94 textbox]
+{color:10}{partner}{color:1}is going to
+enter - {cup:3}-?
+Are you sure?
+
+[0x5bea textbox]
+Enter
+Don't enter
+
+[0x5c12 textbox]
+Penalty
+
+[0x5c26 textbox]
+You can't enter yet. Come
+between ten am and eleven pm
+on tournament day.
+
+[0x5cbe textbox]
+{move:243}was not passed on.
+
+[0x5cf2 textbox]
+You're entered in today's
+- {cup:3}- Tournament, right?
+
+[0x5d62 textbox]
+Darn! I forgot that we
+entered today's
+ - {cup:3}- Tournament!
+
+[0x5df2 textbox]
+Grade
+
+[0x5e02 textbox]
+Version
+
+[0x5e16 textbox]
+Character
+
+[0x5e2e textbox]
+Special
+
+[0x5e42 textbox]
+Total
+
+[0x5e52 textbox]
+Trading card
+
+[0x5e88 textbox]
+It's {color:6}{item:200}{color:1}!
+
+[0x5ea4 textbox]
+But we got too many Items.
+
+[0x6040 textbox]
+Hold on tight!

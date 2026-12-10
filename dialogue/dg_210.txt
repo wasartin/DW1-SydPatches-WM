@@ -1,0 +1,87 @@
+# SCN/DG.SCN script 210
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x00bc textbox]
+I was waiting for you,
+{color:6}{tamer}{color:1}.
+Finally, this day has come
+
+[0x0130 textbox]
+What happened?
+
+[0x0154 textbox]
+The entrance to Mt. Infinity
+appeared.
+
+[0x01a8 textbox]
+What? Really? Where?
+
+[0x01d8 textbox]
+It's beyond the falls
+of the city.
+
+[0x0224 textbox]
+Gosh, it's so close!
+
+[0x0254 textbox]
+The way I see it, the last
+enemy is on Mt. Infinity.
+
+[0x02c4 textbox]
+So it's the Last Dungeon.
+I'll do it!
+
+[0x0316 textbox]
+Good luck! But don't be
+hasty. Don't make a move
+until you're fully prepared.
+
+[0x03ce textbox]
+On the other side of the
+waterfall, in the city, is
+the entrance to Mt. Infinity.
+
+[0x0478 textbox]
+The way I see it, the last
+enemy is on Mt. Infinity.
+
+[0x04e6 textbox]
+Go there fully prepared!
+
+[0x051c textbox]
+In any case...
+
+[0x0546 textbox]
+The prosperity rate of
+the current city is {pstat:1}.
+
+[0x05b4 textbox]
+It's far from
+how it used to look.
+
+[0x060e textbox]
+It's finally taking shape.
+
+[0x0658 textbox]
+It's developing well.
+
+[0x0698 textbox]
+It's becoming a fine city.
+
+[0x06e2 textbox]
+You've done a fine job.
+Splendid!
+
+[0x073a textbox]
+There's nothing more I need
+to say. It's fantastic!
+
+[0x07be textbox]
+{color:7}Tamer Level
+has gone up! {color:1}
+
+[0x0808 textbox]
+{color:7}Congratulations!
+Here's a medal
+for your great work! {color:1}

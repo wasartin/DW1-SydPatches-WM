@@ -202,45 +202,6 @@
 
 .close
 
-.open "work/DIGIMON/DGET_REL.BIN",0x80080800
-.psx
-
-.org 0x80080a58
-  jal registerTextbox
-.org 0x80080be8
-  jal registerTextbox
-.org 0x80080efc
-  jal registerTextbox
-
-.org 0x80081970
-  jal triggerBoxCloseFlag
-.org 0x80081b04
-  jal triggerBoxCloseFlag
-.org 0x80081b4c
-  jal triggerBoxCloseFlag
-.org 0x80081b54
-  jal triggerBoxCloseFlag
-.org 0x80081c38
-  jal triggerBoxCloseFlag
-.org 0x80081cac
-  jal triggerBoxCloseFlag
-
-.org 0x80080a40
-  jal createTextbox
-.org 0x80080bcc
-  jal createTextbox
-.org 0x80080ee4
-  jal createTextbox
-
-.org 0x800809fc
-  jal setupBoxOrigin
-.org 0x80080b80
-  jal setupBoxOrigin
-.org 0x80080df8
-  jal setupBoxOrigin
-
-.close
-
 
 .open "work/DIGIMON/TRN_REL.BIN",0x80088800
 .psx

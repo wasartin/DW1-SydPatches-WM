@@ -1,0 +1,24 @@
+# SCN/DG.SCN script 52
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0036 textbox]
+I used the
+{color:6}Mansion Key{color:1}!
+
+[0x009a textbox]
+It doesn't open.
+It's locked.
+
+[0x0114 textbox]
+It doesn't open.
+It's locked.
+There's no key hole.
+
+[0x01b6 textbox]
+I used the
+{color:6}Mansion Key{color:1}!
+
+[0x021a textbox]
+It doesn't open.
+It's locked.

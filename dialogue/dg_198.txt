@@ -1,0 +1,50 @@
+# SCN/DG.SCN script 198
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x0064 textbox]
+This's the last one.
+
+[0x00a2 textbox]
+We are here at last!
+
+[0x00e0 textbox]
+Pathway is clear!
+
+[0x0118 textbox]
+Let's make it easy.
+
+[0x0154 textbox]
+This is the last chance!
+
+[0x019a textbox]
+Are you really going?
+
+[0x01f0 textbox]
+How scary! I feel it
+in my bones.
+
+[0x023a textbox]
+...
+
+[0x0248 textbox]
+Why doesn't he attack me?
+
+[0x0282 textbox]
+...
+
+[0x0290 textbox]
+Don't you need to fight?
+
+[0x02c8 choice]
+We should hurry up and go.
+We have to test our skills.
+
+[0x0348 textbox]
+Let's go, {color:10}{partner}{color:1}!
+
+[0x039c textbox]
+...
+
+[0x03de textbox]
+Did we win?

@@ -1,0 +1,146 @@
+# SCN/DG.SCN script 70
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x00ac textbox]
+I'm here again.
+
+[0x00da textbox]
+Bye!
+
+[0x00fa textbox]
+If we go on like this, we'll
+just repeat ourselves.
+
+[0x0168 textbox]
+Maybe I should wait here.
+
+[0x01c4 textbox]
+Who is it?
+
+[0x01e0 textbox]
+No way.
+
+[0x0206 textbox]
+Ahhh!
+
+[0x0228 textbox]
+Wait up!
+
+[0x027a textbox]
+Not again! Wait!
+
+[0x02d6 textbox]
+Not again! Wait!
+
+[0x0332 textbox]
+Not again! Wait!
+
+[0x038e textbox]
+Not again! Wait!
+
+[0x04c6 textbox]
+Maybe I'll wait.
+
+[0x04ec choice]
+Wait
+Go
+
+[0x0524 textbox]
+Alright, {color:10}{partner}{color:1},
+get rid of Biyomon!
+
+[0x05aa textbox]
+He went to the wrong place!
+
+[0x0612 textbox]
+Maybe I'll wait.
+
+[0x0638 choice]
+Wait
+Go
+
+[0x0670 textbox]
+Alright, {color:10}{partner}{color:1},
+get rid of Biyomon!
+
+[0x06f6 textbox]
+He went to the wrong place!
+
+[0x075c textbox]
+Maybe I'll wait.
+
+[0x0782 choice]
+Wait
+Go
+
+[0x07ba textbox]
+Alright, {color:10}{partner}{color:1},
+get rid of Biyomon!
+
+[0x0840 textbox]
+He went to the wrong place!
+
+[0x08a6 textbox]
+Maybe I'll wait.
+
+[0x08cc choice]
+Wait
+Go
+
+[0x0904 textbox]
+Alright, {color:10}{partner}{color:1},
+get rid of Biyomon!
+
+[0x098a textbox]
+He went to the wrong place!
+
+[0x09ea textbox]
+The ambush is a success!
+
+[0x0a26 textbox]
+Help me out!
+
+[0x0a4a textbox]
+Don't panic. We're not
+the bad guys here.
+
+[0x0aac textbox]
+Are you the famous
+Digimon kidnapper?
+
+[0x0b02 textbox]
+I think everyone has
+the wrong idea.
+
+[0x0b5e textbox]
+{color:6}{tamer}{color:1} tried
+to convince them.
+
+[0x0ba0 textbox]
+I see. It's my mistake.
+
+[0x0bd6 textbox]
+I'll go to the city.
+
+[0x0c66 textbox]
+Biyomon joins the city!
+
+[0x0cc4 textbox]
+Come and get me!
+
+[0x0cfa textbox]
+You're brave!
+
+[0x0d2a textbox]
+Wow!
+
+[0x0d48 textbox]
+I'm first!
+
+[0x0d72 textbox]
+I'm strong.
+You can't handle me!
+
+[0x0dc8 textbox]
+Don't get mad if I win.

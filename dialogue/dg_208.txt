@@ -1,0 +1,121 @@
+# SCN/DG.SCN script 208
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x002e textbox]
+Shell Newspaper Eigth
+Alien Digimon Appears:
+We have found the UFO.
+The creature showed its body
+and spoke unknown words.
+Is the creature an Alien?
+Will it appear again?
+
+[0x018a choice]
+Back
+Stop
+
+[0x01bc textbox]
+Shell Newspaper Seven
+Myotismon Denies His
+Retirement:
+In an interview,
+he denied the rumors.
+He is still working hard.
+He loves his fans.
+He also announced that
+his pupil, SkullGreymon,
+will make his debut.
+
+[0x0368 choice]
+Back
+Forward
+Stop
+
+[0x03d0 textbox]
+Shell Newspaper Six
+Myotismon to Retire?:
+Rumor is that popular and 
+able Myotismon will retire.
+No one at the arena has
+seen him. His career is at
+its end. He is too old.
+
+[0x0544 choice]
+Back
+Forward
+Stop
+
+[0x05b4 textbox]
+Shell Newspaper Five
+Hidden Treasure:
+A cool shop in Gear Savanna.
+This shop is only open from
+first to fifteenth each year.
+The shop manager is proud of
+his rare Items.
+
+[0x0710 choice]
+Back
+Forward
+Stop
+
+[0x0794 textbox]
+Shell Newspaper Four
+A Legendary Digimon?:
+Rumor is that there is
+a cold weather Digimon
+in Freezeland. Mr. M was
+saved by this monster. It
+looked like a big snowball.
+Digimon who are not use to
+the cold, be careful!
+
+[0x094e choice]
+Back
+Forward
+Stop
+
+[0x09aa textbox]
+Shell Newspaper Three
+A Guardian for the Lake?:
+Lake Guardian is at
+Dragon Eye Lake.
+The Digimon-like creature
+was called by someone.
+Can this Guardian make
+wishes come true?
+
+[0x0b10 choice]
+Back
+Forward
+Stop
+
+[0x0b80 textbox]
+Shell Newspaper Two
+A UFO!:
+A report says the UFO
+is near Mt. Panorama.
+The UFO looks like a
+silver dish with light
+coming from the bottom.
+Is it an alien?
+More information to come.
+
+[0x0cf8 choice]
+Back
+Forward
+Stop
+
+[0x0d48 textbox]
+Shell Newspaper One
+Bandits Are Gone!:
+{color:6}{tamer}{color:1} found the
+hide out, led by Ogremon.
+However, Ogremon is 
+loose and people
+are still worried.
+
+[0x0e70 choice]
+Forward
+Stop

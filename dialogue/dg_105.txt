@@ -1,0 +1,70 @@
+# SCN/DG.SCN script 105
+# Edit the lines under each [offset kind] header; every line is one line in the text box.
+# Tags: {tamer} {partner} {color:N} {item:N} {digimon:N} {money} ... {raw:hex} keeps unknown bytes.
+
+[0x00ae textbox]
+What do you want?!
+
+[0x00e8 textbox]
+Wow!
+
+[0x0104 textbox]
+...? ...!
+
+[0x011e textbox]
+What? Now?!
+Okay, let's fight!
+
+[0x0196 textbox]
+I lost. Rats!
+
+[0x01bc textbox]
+I should invite him
+to the city.
+
+[0x0206 textbox]
+Uh, excuse me.
+
+[0x022c textbox]
+Could you...
+come to the city...?
+
+[0x027e textbox]
+What? City?!
+
+[0x029c textbox]
+You mean that...old place?
+
+[0x02dc textbox]
+Well...
+
+[0x02f0 textbox]
+Uh......
+
+[0x0306 textbox]
+Uhm.........
+
+[0x0332 textbox]
+Well, okay.
+I'm Agumon.
+Nice meeting you.
+
+[0x03c6 textbox]
+Agumon joins the city!
+
+[0x0408 textbox]
+Alright, it pays to try.
+I'll keep on asking!
+
+[0x0478 textbox]
+This is my territory!
+
+[0x04b8 textbox]
+What?!
+
+[0x04da textbox]
+Now's my chance!
+
+[0x0810 textbox]
+I just can't get away
+from this guy!
