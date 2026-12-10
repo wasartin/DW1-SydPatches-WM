@@ -150,8 +150,12 @@ static uint32_t startSound(int32_t vabId, int32_t prog, uint32_t note)
     return mask;
 }
 
+/*
+ * The bank of field sounds (SOUND/VHB/VLALL.VHB) a partner uses. Banks are shared by groups: 1 is every Rookie.
+ */
 static int32_t getSoundBank(DigimonType type)
 {
+    if (type == DigimonType::TENTOMON) return 1; // not in the table, which stops at id 65
     if (type < DigimonType::BOTAMON || type > DigimonType::METALETEMON) return 15;
 
     return DIGIMON_VLALL_SOUND_ID[static_cast<size_t>(type)];
@@ -401,7 +405,7 @@ extern "C"
     int32_t loadVLALL(int16_t type, uint8_t* buffer)
     {
         readVBALLSection(4, type);
-        auto soundId = (type < 1 || type > 65) ? 15 : DIGIMON_VLALL_SOUND_ID[type];
+        auto soundId = getSoundBank(static_cast<DigimonType>(type));
 
         SOUND_BUFFERS[3].buffer = buffer;
         addFileReadRequestSection("SOUND\\VHB\\VLALL.VHB",

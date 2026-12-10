@@ -717,6 +717,9 @@ int32_t main()
                 initFonts();
                 initializeTamer(DigimonType::TAMER, 0, 0, 0, 0, 0, 0);
                 auto starter = readPStat(0xfe) == 0 ? DigimonType::AGUMON : DigimonType::GABUMON;
+                // TEST: start every new game with Tentomon, to try it as a partner. Remove once it can be raised
+                // through evolution (docs-dev/tentomon-partner.md).
+                starter = DigimonType::TENTOMON;
                 initializePartner(starter, 0, 0, 0, 0, 0, 0);
                 setDigimonRaised(starter);
                 initializeMap();

@@ -62,3 +62,14 @@ pose of its first animation frame, with its own texture, at 24, 32 and 48 pixels
 and an outline. The look (size, angle, light, colors) is set by the constants at the top of that script.
 
 Only these two pages are exported. The dialogue page is left out because it would publish the game's script text.
+
+### Work in progress: Tentomon as a partner
+
+Tentomon, an NPC-only Rookie in the original game, is being made a partner you can raise. For now a test build starts
+every new game with Tentomon, borrowing Kunemon's raise and evolution data, with substitute animations for the ones its
+model lacks.
+
+![Tentomon arriving as the new partner at the start of a new game](docs-dev/images/tentomon-partner.png)
+
+The plan, and what is left to do, is in [docs-dev/tentomon-partner.md](docs-dev/tentomon-partner.md).
+`tools/scripts/dw1anim.py` lists a model's animations and renders them as GIFs or frame sheets.

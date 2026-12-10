@@ -232,9 +232,20 @@ constexpr DigimonData* getDigimonData(DigimonType type)
     return &DIGIMON_DATA[static_cast<uint32_t>(type)];
 }
 
+/*
+ * The Digimon whose partner data rows (raise and evolution tables) a Digimon uses. The tables stop at id 66, so
+ * Tentomon (111) borrows Kunemon's rows until it has its own. See docs-dev/tentomon-partner.md.
+ */
+constexpr DigimonType getPartnerDataType(DigimonType type)
+{
+    if (type == DigimonType::TENTOMON) return DigimonType::KUNEMON;
+
+    return type;
+}
+
 constexpr RaiseData* getRaiseData(DigimonType type)
 {
-    return &RAISE_DATA[static_cast<uint32_t>(type)];
+    return &RAISE_DATA[static_cast<uint32_t>(getPartnerDataType(type))];
 }
 
 constexpr Item* getItem(ItemType type)

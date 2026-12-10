@@ -13,7 +13,10 @@ constexpr dtl::array<uint8_t, 67> itemTakeDistance = {
 
 constexpr uint8_t getItemTakeDistance(DigimonType type)
 {
-    return itemTakeDistance[static_cast<uint32_t>(type)];
+    auto index = static_cast<uint32_t>(type);
+    if (index >= itemTakeDistance.size()) return 10; // non-partner Digimon, like Tentomon
+
+    return itemTakeDistance[index];
 }
 
 struct DigimonSprite

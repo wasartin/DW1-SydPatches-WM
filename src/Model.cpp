@@ -525,6 +525,45 @@ namespace
         }
     }
 
+    /*
+     * The animation to play when a partner's model lacks the one the code asks for. Without a substitute,
+     * startAnimation does nothing, and partner states that wait for an animation to end (eating, sleeping, the
+     * toilet, being scolded) never finish. Substitutes for those must end and stay in place, so they don't loop or
+     * move the Digimon. The entity keeps the requested animId, so the code that checks it still works.
+     *
+     * Tentomon (an NPC model) only has 0 1 2 4 19 33-37 40-44 46-50. 37 is a short flinch that doesn't move,
+     * 42 the victory dance. See docs-dev/tentomon-partner.md, and tools/scripts/dw1anim.py to view them.
+     */
+    uint32_t getPartnerFallbackAnimation(DigimonType type, uint32_t animId)
+    {
+        if (type != DigimonType::TENTOMON) return animId;
+
+        switch (animId) {
+            case 3: return 2;   // tired walk: walk
+            case 5: return 42;  // happy: victory dance
+            case 7: return 19;  // unhappy: unhappy loop
+            case 8: return 37;  // eat (18 frames, the food is taken at frame 11)
+            case 9: return 37;  // sleeping
+            case 10: return 37; // toilet
+            case 11: return 37; // lie down, praised
+            case 12: return 37; // scolded, after pooping
+            case 13: return 37; // refuse item
+            case 14: return 1;  // sick or injured: tired idle
+            case 15: return 19; // hungry
+            case 16: return 19; // needs the toilet
+            case 17: return 1;  // sleepy
+            case 18: return 1;  // tired
+            case 21: return 37; // scripts
+            case 22: return 37;
+            case 23: return 0;
+            case 24: return 0;
+            case 25: return 0; // scolded variant, loops
+            case 27: return 0;
+            case 28: return 37;
+            default: return animId; // the ids no model has (6, 20, 26, 38, 39, 45...) stay as they are
+        }
+    }
+
 } // namespace
 
 extern "C"
@@ -1082,6 +1121,9 @@ extern "C"
         if (entity == nullptr) return;
 
         auto animOffset = entity->animPtr[animId];
+
+        if (animOffset == 0 && entity == &PARTNER_ENTITY)
+            animOffset = entity->animPtr[getPartnerFallbackAnimation(entity->type, animId)];
 
         if (animOffset == 0) return;
 
