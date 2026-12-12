@@ -18,6 +18,13 @@ Tools like VS Code should be able to run and open it.
 Once you've setup the devcontainer, run the `extract.sh <pathToDW1ROM>`/`extract.bat <pathToDW1ROM>` from within the project, to extract the US Version of the original game to use a base files.
 After that you can run `rebuild.sh` from within the devcontainer and wait for it to build a `DigimonWorldPatched.bin/cue` that contains the patched version.
 
+### Choose your starting Rookie
+
+After you name your partner on a new game, Jijimon asks if you remember your Rookie. Say yes to pick any of the nine
+Rookies (Agumon, Gabumon, Patamon, Elecmon, Biyomon, Kunemon, Palmon, Betamon, Penguinmon); say no to get the one his
+earlier questions chose, like the original game. Each Rookie starts with one of its own weak moves.
+Jijimon's lines are in [dialogue/newgame.txt](dialogue/newgame.txt); the code is in `src/NewGameRookie.cpp`.
+
 ### Make shortcuts
 
 Run `make` to list them. The common ones:

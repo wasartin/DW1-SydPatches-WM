@@ -602,6 +602,12 @@ extern "C"
                               uint32_t* usePreviousSelection,
                               uint16_t sectionId)
     {
+        const auto* text = sectionId == 0xFF ? getShopkeeperLine(line) : resolveMapHeadEntry(sectionId, line);
+        showSelectionText(text, speaker, selectionCount, usePreviousSelection);
+    }
+
+    void showSelectionText(const uint8_t* text, int32_t speaker, int32_t selectionCount, uint32_t* usePreviousSelection)
+    {
         if (speaker == 0xFE) {
             CURRENT_DIALOGUE_OWNER = 0xFF;
             speaker                = 0xFD;
@@ -609,11 +615,8 @@ extern "C"
         else
             setDialogueOwner(speaker);
 
-        auto backup = SCRIPT_POINTER;
-        if (sectionId == 0xFF)
-            SCRIPT_POINTER = getShopkeeperLine(line);
-        else
-            SCRIPT_POINTER = resolveMapHeadEntry(sectionId, line);
+        auto backup     = SCRIPT_POINTER;
+        SCRIPT_POINTER  = const_cast<uint8_t*>(text);
         SELECTION_COUNT = selectionCount;
         if (*usePreviousSelection == 0) {
             *usePreviousSelection = 1;
@@ -643,10 +646,17 @@ extern "C"
 
     void showMapheadTextbox(int32_t line, int32_t speaker, int32_t textboxId, int32_t sectionId)
     {
+        showTextboxText(sectionId == 0xFF ? getShopkeeperLine(line) : resolveMapHeadEntry(sectionId, line),
+                        speaker,
+                        textboxId);
+    }
+
+    void showTextboxText(const uint8_t* text, int32_t speaker, int32_t textboxId)
+    {
         if (textboxId == 0 && speaker != 0xFE) setDialogueOwner(speaker);
 
         auto backup    = SCRIPT_POINTER;
-        SCRIPT_POINTER = sectionId == 0xFF ? getShopkeeperLine(line) : resolveMapHeadEntry(sectionId, line);
+        SCRIPT_POINTER = const_cast<uint8_t*>(text);
         if (speaker == 0xFE) speaker = 0xFF;
 
         showTextboxReady(textboxId, speaker);

@@ -21,6 +21,10 @@ mv ./work/DIGIMON/ETCDAT/SYSTEM_W.TIM ./work/DIGIMON/STDDAT/SYSTEM_W.TIM
 # Rebuild map scripts from the editable dialogue files
 python3 tools/scripts/dw1script.py build ./extract/DIGIMON/SCN ./dialogue ./work/DIGIMON/SCN
 
+# New-game Rookie question text, compiled into the C++ code
+mkdir -p ./src/generated
+python3 tools/scripts/dw1newgame.py ./dialogue/newgame.txt ./src/generated/NewGameText.hpp
+
 bash ./src/compile.sh
 
 # Apply patches

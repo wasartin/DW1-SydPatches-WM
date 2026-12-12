@@ -14,6 +14,9 @@ extern "C"
                               int32_t selectionCount,
                               uint32_t* usePreviousSelection,
                               uint16_t sectionId);
+    // Like showMapheadTextbox/showMapheadSelection, for a text anywhere in memory (encoded like a script text)
+    void showTextboxText(const uint8_t* text, int32_t speaker, int32_t textboxId);
+    void showSelectionText(const uint8_t* text, int32_t speaker, int32_t selectionCount, uint32_t* usePreviousSelection);
     uint32_t showTextbox(int32_t id, uint32_t speaker);
     uint32_t showTextboxReady(int32_t textboxId, int32_t speaker);
     uint8_t scriptIdToEntityId(uint8_t scriptId);

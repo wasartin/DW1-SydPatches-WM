@@ -1,0 +1,63 @@
+# New-game intro: Jijimon asks which Rookie the trainer remembers, right after the partner is named.
+# Read by tools/scripts/dw1newgame.py, which turns it into src/generated/NewGameText.hpp at build time.
+# Same text format as the other dialogue files; every line is one line in the text box (4 at most).
+# Choice boxes: the first line is the speaker, then one line per answer.
+# {digimon:254} shows the Rookie picked so far (its type is kept in PStat 0xFE).
+# The pages must list the Rookies in the order of ROOKIES in src/NewGameRookie.cpp, two per page, then More.
+
+[remember]
+{color:7}Jijimon {color:1}
+One more thing. Do you
+remember your Rookie?
+
+[rememberChoice]
+{color:6}{tamer}{color:1}
+Yes
+No
+
+[forgot]
+{color:7}Jijimon {color:1}
+That's alright.
+I'll remember for you.
+
+[which]
+{color:7}Jijimon {color:1}
+Which one was it?
+
+[page0]
+{color:6}{tamer}{color:1}
+Agumon
+Gabumon
+More...
+
+[page1]
+{color:6}{tamer}{color:1}
+Patamon
+Elecmon
+More...
+
+[page2]
+{color:6}{tamer}{color:1}
+Biyomon
+Kunemon
+More...
+
+[page3]
+{color:6}{tamer}{color:1}
+Palmon
+Betamon
+More...
+
+[page4]
+{color:6}{tamer}{color:1}
+Penguinmon
+More...
+
+[confirm]
+{color:7}Jijimon {color:1}
+{color:10}{digimon:254}{color:1}, right?
+
+[confirmChoice]
+{color:6}{tamer}{color:1}
+Yes
+No

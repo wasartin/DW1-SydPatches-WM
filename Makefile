@@ -11,7 +11,7 @@ DIALOGUE := dialogue
 SCN      := extract/DIGIMON/SCN
 
 .DEFAULT_GOAL := help
-.PHONY: help setup extract build rebuild editor play open verify dialogue-verify dialogue-extract \
+.PHONY: help setup extract build rebuild editor play open verify dialogue-verify newgame-verify dialogue-extract \
         context check clean clean-tests pages pages-preview
 
 help: ## Show this list
@@ -65,10 +65,13 @@ open: ## Open the last built disc in OpenEmu without building
 editor: ## Start the dialogue and evolution editor at http://localhost:8765
 	$(PYTHON) tools/dialogue-editor/server.py --port $(PORT)
 
-verify: dialogue-verify ## Run the self-checks
+verify: dialogue-verify newgame-verify ## Run the self-checks
 
 dialogue-verify: ## Check that the dialogue tool round-trips every script of the original game
 	$(PYTHON) tools/scripts/dw1script.py verify $(SCN)
+
+newgame-verify: ## Check that the new-game Rookie question text (dialogue/newgame.txt) encodes
+	$(PYTHON) tools/scripts/dw1newgame.py dialogue/newgame.txt
 
 dialogue-extract: ## Re-extract dialogue/ from the original game (overwrites your edits, needs FORCE=1)
 	@if [ "$(FORCE)" != 1 ]; then \
