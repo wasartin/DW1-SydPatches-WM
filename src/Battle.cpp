@@ -180,6 +180,12 @@ namespace
 
             for (auto& move : entity->stats.moves) {
                 if (move == 0xFF) continue;
+                // a slot outside the 16 move animations would read another Digimon's move list; saves made before
+                // initializePartner emptied the spare slots have 0 there, so clear it like an unknown move
+                if (move < 46 || move >= 46 + 16) {
+                    move = 0xFF;
+                    continue;
+                }
                 auto tech = entityGetTechFromAnim(entity, move);
                 if (tech == 0xFF) {
                     move = 0xFF;

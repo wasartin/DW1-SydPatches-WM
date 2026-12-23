@@ -1926,15 +1926,33 @@ extern "C"
         PARTNER_PARA.timesBeingSick    = 0;
         PARTNER_ENTITY.lives           = 3;
 
-        if (type == DigimonType::AGUMON) {
-            PARTNER_ENTITY.stats.moves[0] = 0x2E;
-            learnMove(2);
-        }
-        if (type == DigimonType::GABUMON) {
-            PARTNER_ENTITY.stats.moves[0] = 0x30;
-            learnMove(0x2B);
+        // starting move of each Rookie you can begin with: an index into its own move list (DigimonData::moves).
+        // Agumon (Spit Fire) and Gabumon (Sonic Jab) are vanilla, the others pick a weak move they learn anyway.
+        constexpr struct
+        {
+            DigimonType type;
+            uint8_t moveIndex;
+        } STARTING_MOVES[] = {
+            {DigimonType::AGUMON, 0},     // Spit Fire
+            {DigimonType::GABUMON, 2},    // Sonic Jab
+            {DigimonType::PATAMON, 0},    // Sonic Jab
+            {DigimonType::ELECMON, 3},    // Static Elect
+            {DigimonType::BIYOMON, 0},    // Spit Fire
+            {DigimonType::KUNEMON, 0},    // Static Elect
+            {DigimonType::PALMON, 0},     // Poison Claw
+            {DigimonType::BETAMON, 0},    // Static Elect
+            {DigimonType::PENGUINMON, 3}, // Ice Needle
+        };
+        constexpr uint8_t FIRST_MOVE_ANIM = 46; // move animations start here, see entityGetTechFromAnim
+        for (const auto& start : STARTING_MOVES) {
+            if (start.type != type) continue;
+            PARTNER_ENTITY.stats.moves[0] = FIRST_MOVE_ANIM + start.moveIndex;
+            learnMove(getDigimonData(type)->moves[start.moveIndex]);
         }
 
+        // vanilla empties the two other slots too; without it they keep a 0, which battles read as a real move
+        PARTNER_ENTITY.stats.moves[1] = 0xFF;
+        PARTNER_ENTITY.stats.moves[2] = 0xFF;
         PARTNER_ENTITY.stats.moves[3] = 0xFF;
         for (int32_t i = 0; i < 16; i++) {
             auto move = getDigimonData(type)->moves[i];

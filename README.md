@@ -18,6 +18,13 @@ Tools like VS Code should be able to run and open it.
 Once you've setup the devcontainer, run the `extract.sh <pathToDW1ROM>`/`extract.bat <pathToDW1ROM>` from within the project, to extract the US Version of the original game to use a base files.
 After that you can run `rebuild.sh` from within the devcontainer and wait for it to build a `DigimonWorldPatched.bin/cue` that contains the patched version.
 
+### Choose your starting Rookie
+
+After you name your partner on a new game, Jijimon asks if you remember your Rookie. Say yes to pick any of the nine
+Rookies (Agumon, Gabumon, Patamon, Elecmon, Biyomon, Kunemon, Palmon, Betamon, Penguinmon); say no to get the one his
+earlier questions chose, like the original game. Each Rookie starts with one of its own weak moves.
+Jijimon's lines are in [dialogue/newgame.txt](dialogue/newgame.txt); the code is in `src/NewGameRookie.cpp`.
+
 ### Make shortcuts
 
 Run `make` to list them. The common ones:
@@ -37,6 +44,13 @@ The editor's Evolution tab shows the evolution tree, what each evolution needs, 
 stat changes in `asm/EvoReqs.asm` and `asm/EvoGains.asm`.
 The Other Digimon tab lists the Digimon you meet but can't raise (Tentomon, Gekomon, Machinedramon and so on), with
 the maps they are placed on and what they drop.
+
+### Sharing a build with someone on Windows
+
+`make patch DISC='/path/to/Digimon World (USA).bin'` builds the game and makes `DigimonWorldPatch.zip`. Send them that
+zip: they drag their own US disc file onto `patch.bat` and get the patched game, with nothing to install. The zip only
+holds the differences, so it needs the same original disc file you built with. Don't share the built `.bin`, it is the
+whole game.
 
 ### Evolution, Other Digimon and NPC Battles pages on GitHub Pages
 

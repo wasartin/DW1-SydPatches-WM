@@ -21,6 +21,7 @@
 #include "ItemFunctions.hpp"
 #include "Map.hpp"
 #include "MapObjects.hpp"
+#include "NewGameRookie.hpp"
 #include "Model.hpp"
 #include "ParticleFX.hpp"
 #include "Partner.hpp"
@@ -432,6 +433,7 @@ namespace
         fadeFromBlack(20);
         writePStat(0xfe, 0);
         writePStat(0xf3, 0xff);
+        resetRookieQuestion();
         loadNewGameScene();
 
         auto result = false;
@@ -443,7 +445,7 @@ namespace
             libgs_GsClearOt(0, 0, ACTIVE_ORDERING_TABLE);
             processInput();
             tickTextboxHandling(1);
-            if (readPStat(0xf3) == 0) result = newGameStateMachine();
+            if (readPStat(0xf3) == 0 && !tickRookieQuestion()) result = newGameStateMachine();
             tickObjects();
             renderObjects();
             libgpu_AddPrim(ACTIVE_ORDERING_TABLE->origin + 0x20, &DR_OFFSETS[ACTIVE_FRAMEBUFFER]);
@@ -716,7 +718,7 @@ int32_t main()
                 loadStackedTIMFile("\\ETCDAT\\ETCTIM.BIN");
                 initFonts();
                 initializeTamer(DigimonType::TAMER, 0, 0, 0, 0, 0, 0);
-                auto starter = readPStat(0xfe) == 0 ? DigimonType::AGUMON : DigimonType::GABUMON;
+                auto starter = getStarterRookie();
                 initializePartner(starter, 0, 0, 0, 0, 0, 0);
                 setDigimonRaised(starter);
                 initializeMap();
