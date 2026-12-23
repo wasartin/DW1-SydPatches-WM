@@ -1950,6 +1950,9 @@ extern "C"
             learnMove(getDigimonData(type)->moves[start.moveIndex]);
         }
 
+        // vanilla empties the two other slots too; without it they keep a 0, which battles read as a real move
+        PARTNER_ENTITY.stats.moves[1] = 0xFF;
+        PARTNER_ENTITY.stats.moves[2] = 0xFF;
         PARTNER_ENTITY.stats.moves[3] = 0xFF;
         for (int32_t i = 0; i < 16; i++) {
             auto move = getDigimonData(type)->moves[i];
