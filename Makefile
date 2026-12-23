@@ -11,7 +11,7 @@ DIALOGUE := dialogue
 SCN      := extract/DIGIMON/SCN
 
 .DEFAULT_GOAL := help
-.PHONY: help setup extract build rebuild editor play open verify dialogue-verify newgame-verify dialogue-extract \
+.PHONY: help setup extract build rebuild patch editor play open verify dialogue-verify newgame-verify dialogue-extract \
         context check clean clean-tests pages pages-preview
 
 help: ## Show this list
@@ -50,6 +50,11 @@ build: ## Build DigimonWorldPatched.bin/.cue (code, patches and dialogue)
 	@echo "Built $(IMAGE).bin and $(IMAGE).cue"
 
 rebuild: build ## Same as build
+
+patch: ## Build, then make a patch zip for Windows players: make patch DISC='/path/to/Digimon World (USA).bin'
+	@if [ ! -f "$(DISC)" ]; then echo "Usage: make patch DISC='/path/to/Digimon World (USA).bin'" >&2; exit 1; fi
+	$(MAKE) build
+	$(PYTHON) tools/scripts/dw1patch.py "$(DISC)" $(IMAGE).bin DigimonWorldPatch.zip
 
 play: build open ## Build, then open the disc in OpenEmu
 

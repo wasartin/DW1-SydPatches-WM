@@ -45,6 +45,13 @@ stat changes in `asm/EvoReqs.asm` and `asm/EvoGains.asm`.
 The Other Digimon tab lists the Digimon you meet but can't raise (Tentomon, Gekomon, Machinedramon and so on), with
 the maps they are placed on and what they drop.
 
+### Sharing a build with someone on Windows
+
+`make patch DISC='/path/to/Digimon World (USA).bin'` builds the game and makes `DigimonWorldPatch.zip`. Send them that
+zip: they drag their own US disc file onto `patch.bat` and get the patched game, with nothing to install. The zip only
+holds the differences, so it needs the same original disc file you built with. Don't share the built `.bin`, it is the
+whole game.
+
 ### Evolution, Other Digimon and NPC Battles pages on GitHub Pages
 
 - **[Evolution tree](https://wasartin.github.io/DW1-SydPatches-WM/)**: what evolves into what, and what each
